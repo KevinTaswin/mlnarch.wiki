@@ -13,7 +13,7 @@
    - `wpeutil reboot`
 4. Tunggu sampai Windows termuat agar dapat mengenali semua perubahan yang terjadi
 
-## Instalasi Arch Linux
+## Instalasi
 1. Mulai ulang perangkat ke ISO Arch Linux. Tunggu sampai sepenuhnya masuk ke Terminal
 2. `lsblk` untuk mendapatkan daftar penyimpanan terhubung
 3. `fdisk /dev/sda` untuk mengonfigurasi penyimpanan terpasang
@@ -171,7 +171,7 @@
     - `umount -a`
     - `reboot`
 
-## Pascainstalasi Arch Linux
+## Pascainstalasi
 1. Alamat IP statik Ethernet
 
     - `nano /etc/resolv.conf`
