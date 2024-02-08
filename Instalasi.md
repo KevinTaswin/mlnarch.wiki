@@ -267,13 +267,3 @@
 12. Otomatis mulai layanan kecepatan kipas selalu maksimum saat penyalaan mesin
 
     - `systemctl enable --now setfanspeed.service`
-
-## Kiat & Trik
-- Menghapus entri boot dari Pengaturan Firmware EFI
-
-    - `bcfg boot dump -b`
-    - `bcfg boot rm XX`
-    - `reset -c`
-
-      > Tips: Ubah **XX** dengan nomor entri yang ingin dihapus.
-- Pencadangan folder server Minecraft
