@@ -57,6 +57,6 @@
 
 - `dmesg`
 
-### 2.11 Periksa Jumlah Total Ukutran Direktori Saat Ini
+### 2.11 Periksa Ukuran Total Direktori Saat Ini
 
 - `du -sh --block-size=M`
