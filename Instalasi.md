@@ -75,6 +75,98 @@
 
     - `pacman -S linux linux-headers nano sudo openssh lvm2 grub efibootmgr tmux jre-openjdk-headless`
 
-      > Tips: Jika dirasa kecepatan unduh lambat, coba pisahkan instalasi dua paket terakhir.
-      > Tips: 
-13. 
+      > Tips: Jika dirasa kecepatan unduh lambat, coba pisahkan instalasi dua paket terakhir. Paket opsional:
+      > - Deteksi sistem operasi lain di GRUB bootloader: `dosfstools`, `mtools`, `os-prober`
+      > - Buat WLAN untuk bekerja: `linux-firmware`
+      > - Lainnya: `intel-ucode`, `base-devel`, `git`
+
+13. Izinkan mengakses root melalui OpenSSH dengan `nano /etc/ssh/sshd_config`
+    <details open>
+      <summary>Sebelum</summary>
+
+      ```
+      33:  #PermitRootLogin prohibit-password
+      ```
+    </details>
+    <details open>
+      <summary>Sesudah</summary>
+
+      ```
+      33:  PermitRootLogin yes
+      ```
+    </details>
+14. Otomatis mulai OpenSSH saat mesin dinyalakan
+
+    - `systemctl enable sshd`
+15. Tambahkan modul LVM dengan `nano /etc/mkinitcpio.conf`
+    <details open>
+      <summary>Sebelum</summary>
+
+      ```
+      52:  HOOKS=(base udev autodetect modconf kms keyboard keymap consolefont block filesystems fsck
+      ```
+    </details>
+    <details open>
+      <summary>Sesudah</summary>
+
+      ```
+      52:  HOOKS=(base udev autodetect modconf kms keyboard keymap consolefont block lvm2 filesystems fsck
+      ```
+    </details>
+16. Kompilasikan kernel
+
+    - mkinitcpio -p linux
+17. Atur kata sandi root
+
+    - `passwd`
+18. Buat pengguna baru non root
+
+    - `useradd -m -g users -G wheel kevintaswin`
+19. Atur kata sandi untuk pengguna baru
+
+    - `passwd kevintaswin`
+20. Izinkan pengguna baru untuk mengakses perintah istimewa dengan `EDITOR=nano visudo`
+    <details open>
+      <summary>Sebelum</summary>
+
+      ```
+      108:  #%wheel ALL=(ALL:ALL) ALL
+      ```
+    </details>
+    <details open>
+      <summary>Sesudah</summary>
+
+      ```
+      108:  %wheel ALL=(ALL:ALL) ALL
+      ```
+    </details>
+21. Buat folder dan pasang EFI
+
+    - `mkdir /boot/EFI`
+    - `mount /dev/sda1 /boot/EFI`
+22. Instal pemuat boot berbasis EFI
+
+    - `grub-install --target=x86_64-efi --bootloader-id="Arch Linux" --recheck`
+23. Instankan proses hitung mundur dengan `nano /etc/default/grub`
+    <details open>
+      <summary>Sebelum</summary>
+
+      ```
+      4:  GRUB_TIMEOUT=5
+      ```
+    </details>
+    <details open>
+      <summary>Sesudah</summary>
+
+      ```
+      4:  GRUB_TIMEOUT=0
+      ```
+    </details>
+24. Finalisasikan pembuatan GRUB
+
+    - `grub-mkconfig -o /boot/grub/grub.cfg`
+25. Mulai ulang sepenuhnya ke Arch Linux yang baru saja dikonfigurasi
+
+    - `exit`
+    - `umount -a`
+    - `reboot`
