@@ -95,7 +95,7 @@
       33:  PermitRootLogin yes
       ```
     </details>
-14. Otomatis mulai OpenSSH saat mesin dinyalakan
+14. Otomatis mulai OpenSSH saat penyalaan mesin
 
     - `systemctl enable sshd`
 15. Tambahkan modul LVM dengan `nano /etc/mkinitcpio.conf`
@@ -165,8 +165,86 @@
 24. Finalisasikan pembuatan GRUB
 
     - `grub-mkconfig -o /boot/grub/grub.cfg`
-25. Mulai ulang sepenuhnya ke Arch Linux yang baru saja dikonfigurasi
+25. Mulai ulang sepenuhnya ke sistem operasi Arch Linux yang baru saja dikonfigurasi
 
     - `exit`
     - `umount -a`
     - `reboot`
+
+## Pascainstalasi Arch Linux
+1. Alamat IP statik Ethernet
+
+    - `nano /etc/resolv.conf`
+
+        ```
+        nameserver 8.8.8.8
+        nameserver 9.9.9.9
+        ```
+    - `nano /etc/systemd/network/eno2.network`
+
+        ```
+        [Match]
+        Name=eno2
+
+        [Network]
+        Address=192.168.1.253/24
+        Gateway=192.168.1.1
+        ```
+2. Terapkan IP statik sekarang juga dan otomatis saat penyalaan mesin
+
+    - `systemctl enable --now systemd-networkd`
+3. Uji koneksi internet
+
+    - `ping -c 3 google.com`
+4. Ubah nama host sistem
+
+    - `hostnamectl hostname MabarMinecraft`
+5. Ubah bahasa sistem dengan `nano /etc/locale.gen`
+    <details open>
+      <summary>Sebelum</summary>
+
+      ```
+      171:  #en_US.UTF-8 UTF-8
+      ```
+    </details>
+    <details open>
+      <summary>Sesudah</summary>
+
+      ```
+      171:  en_US.UTF-8 UTF-8
+      ```
+    </details>
+
+6. Terapkan perubahan bahasa sekarang juga
+
+    - `locale-gen`
+7. Ubah zona waktu sistem
+
+    - `timedatectl set-timezone Asia/Jakarta`
+8. Hapus berkas penginstal paket
+
+    - `pacman -Scc`
+9. Buat virtual memori sebesar 26 GB
+
+    - `dd if=/dev/zero of=/swapfile bs=1M count=25296 status=progress`
+    - `chmod 600 /swapfile`
+    - `mkswap /swapfile`
+    - `echo '/swapfile none swap sw 0 0' | tee -a /etc/fstab`
+    - `mount -a`
+    - `swapon -a`
+    - `free -m`
+10. Sepenuhnya matikan logging Journald dengan `nano /etc/systemd/journald.conf`
+    <details open>
+      <summary>Sebelum</summary>
+
+      ```
+      20:  Storage=auto
+      ```
+    </details>
+    <details open>
+      <summary>Sesudah</summary>
+
+      ```
+      20:  Storage=none
+      ```
+    </details>
