@@ -79,7 +79,6 @@
       > - Deteksi sistem operasi lain di GRUB bootloader: `dosfstools`, `mtools`, `os-prober`
       > - Buat WLAN untuk bekerja: `linux-firmware`
       > - Lainnya: `intel-ucode`, `base-devel`, `git`
-
 13. Izinkan mengakses root melalui OpenSSH dengan `nano /etc/ssh/sshd_config`
     <details open>
       <summary>Sebelum</summary>
@@ -190,7 +189,7 @@
         Address=192.168.1.253/24
         Gateway=192.168.1.1
         ```
-2. Terapkan IP statik sekarang juga dan otomatis saat penyalaan mesin
+2. Terapkan alamat IP statik sekarang juga dan otomatis saat penyalaan mesin
 
     - `systemctl enable --now systemd-networkd`
 3. Uji koneksi internet
@@ -214,7 +213,6 @@
       171:  en_US.UTF-8 UTF-8
       ```
     </details>
-
 6. Terapkan perubahan bahasa sekarang juga
 
     - `locale-gen`
