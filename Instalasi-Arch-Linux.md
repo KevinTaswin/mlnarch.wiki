@@ -1,7 +1,7 @@
 ## Prasyarat
 - Unduh [ISO Arch Linux](https://archlinux.org/download/)
 
-## Menyiutkan Partisi 
+## Partisi 
 1. Mulai ulang perangkat ke [Unduh ISO Media Instalasi Windows](https://aka.ms/DownloadWindows) atau Pengelola Penyimpanan Live Windows PE
 2. Buka Command Prompt dengan menekan Shift + F10 atau salah satu opsi pada daftar
 3. Ketikkan `diskpart` untuk mengalokasikan sebagian penyimpanan untuk Arch Linux. Jika perlu sesuaikan perintah-perintah berikut ini
