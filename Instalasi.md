@@ -11,7 +11,6 @@
    - `shrink desired=35840 minimum=35840`
    - `exit`
    - `wpeutil reboot`
-
 4. Tunggu sampai Windows termuat agar dapat mengenali semua perubahan yang terjadi
 
 ## Instalasi Arch Linux
@@ -49,17 +48,33 @@
    - `mkdir /mnt/etc`
    - `genfstab -U -p /mnt >> /mnt/etc/fstab`
 8. Hanya unduh paket satu per satu dengan `nano /etc/pacman.conf`
-    <details>
+    <details open>
       <summary>Sebelum</summary>
 
       ```
       37:  #ParallelDownloads = 5
       ```
     </details>
-    <details>
+    <details open>
       <summary>Sesudah</summary>
 
       ```
       37:  ParallelDownloads = 1
       ```
     </details>
+9. Pastikan internet terhubung
+
+    - `ping -c 3 google.com`
+10. Mulai mengunduh dan menginstal sistem seminimum mungkin
+
+    - `pacstrap -i /mnt base`
+11. Beralih Terminal ke sistem yang baru diinstal
+
+    - `arch-chroot /mnt`
+12. Instal paket penunjang
+
+    - `pacman -S linux linux-headers nano sudo openssh lvm2 grub efibootmgr tmux jre-openjdk-headless`
+
+      > Tips: Jika dirasa kecepatan unduh lambat, coba pisahkan instalasi dua paket terakhir.
+      > Tips: 
+13. 
