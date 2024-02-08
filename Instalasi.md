@@ -75,7 +75,7 @@
 
     - `pacman -S linux linux-headers nano sudo openssh lvm2 grub efibootmgr tmux jre-openjdk-headless`
 
-      > Tips: Jika dirasa kecepatan unduh lambat, coba pisahkan instalasi dua paket terakhir. Paket opsional:
+      > Tips: Jika dirasa kecepatan unduh lambat, coba pisahkan instalasi dua paket terakhir di atas. Berikut daftar paket opsional:
       > - Deteksi sistem operasi lain di GRUB bootloader: `dosfstools`, `mtools`, `os-prober`
       > - Buat WLAN untuk bekerja: `linux-firmware`
       > - Lainnya: `intel-ucode`, `base-devel`, `git`
