@@ -219,7 +219,7 @@
 7. Ubah zona waktu sistem
 
     - `timedatectl set-timezone Asia/Jakarta`
-8. Hapus berkas penginstal paket
+8. Hapus berkas penginstal paket tidak terpakai
 
     - `pacman -Scc`
 9. Buat virtual memori sebesar 26 GB
@@ -246,7 +246,7 @@
       20:  Storage=none
       ```
     </details>
-11. Layanan kecepatan kipas selalu maksimum setiap saat
+11. Atur layanan kecepatan kipas selalu maksimum setiap saat
 
     - `nano /usr/lib/systemd/system/setfanspeed.service`
 
