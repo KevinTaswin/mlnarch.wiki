@@ -1,0 +1,65 @@
+## Prasyarat
+- Unduh [ISO Arch Linux](https://archlinux.org/download/)
+
+## Menyiutkan Partisi 
+1. Mulai ulang perangkat ke [Unduh ISO Media Instalasi Windows](https://aka.ms/DownloadWindows) atau Pengelola Penyimpanan Live Windows PE
+2. Buka Command Prompt dengan menekan Shift + F10 atau salah satu opsi pada daftar
+3. Ketikkan `diskpart` untuk mengalokasikan sebagian penyimpanan untuk Arch Linux. Jika perlu sesuaikan perintah-perintah berikut ini
+
+   - `sel dis 0`
+   - `sel par 5`
+   - `shrink desired=35840 minimum=35840`
+   - `exit`
+   - `wpeutil reboot`
+
+4. Tunggu sampai Windows termuat agar dapat mengenali semua perubahan yang terjadi
+
+## Instalasi Arch Linux
+1. Mulai ulang perangkat ke ISO Arch Linux. Tunggu sampai sepenuhnya masuk ke Terminal
+2. `lsblk` untuk mendapatkan daftar penyimpanan terhubung
+3. `fdisk /dev/sda` untuk mengonfigurasi penyimpanan terpasang
+
+   - `n` untuk memilih nomor partisi yang ingin dikonfigurasi
+   - `5` nomor partisi dipilih
+   - Tekan Enter dua kali untuk mengonfirmasi Sektor Pertama dan Sektor Terakhir
+   - `t` untuk mengubah tipe berkas sistem
+   - `5` untuk mengubah tipe berkas sistem untuk partisi nomor 5
+   - `44` untuk memilih tipe berkas sistem LVM
+   - `w` untuk menerapkan perubahan di atas
+4. Menyiapkan penyimpanan volume LVM
+
+   - `pvcreate --dataalignment 1m /dev/sda5`
+   - `vgcreate volgroup0 /dev/sda5`
+   - `lvcreate -L 28GB volgroup0 -n lv_root`
+   - `lvcreate -l 100%FREE volgroup0 -n lv_home`
+   - `modprobe dm_mod`
+   - `vgscan`
+   - `vgchange -ay`
+5. Format volume logikal
+
+   - `mkfs.ext4 /dev/volgroup0/lv_root`
+   - `mkfs.ext4 /dev/volgroup0/lv_home`
+6. Pasang volume logikal
+
+   - `mount /dev/volgroup0/lv_root /mnt`
+   - `mkdir /mnt/home`
+   - `mount /dev/volgroup0/lv_home /mnt/home`
+7. Buat Tabel Berkas Sistem
+
+   - `mkdir /mnt/etc`
+   - `genfstab -U -p /mnt >> /mnt/etc/fstab`
+8. Hanya unduh paket satu per satu dengan `nano /etc/pacman.conf`
+    <details>
+      <summary>Sebelum</summary>
+
+      ```
+      37:  #ParallelDownloads = 5
+      ```
+    </details>
+    <details>
+      <summary>Sesudah</summary>
+
+      ```
+      37:  ParallelDownloads = 1
+      ```
+    </details>
