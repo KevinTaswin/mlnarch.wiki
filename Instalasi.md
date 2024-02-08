@@ -248,3 +248,32 @@
       20:  Storage=none
       ```
     </details>
+11. Layanan kecepatan kipas selalu maksimum setiap saat
+
+    - `nano /usr/lib/systemd/system/setfanspeed.service`
+
+        ```
+        [Unit]
+        Description=Set maximum fan speed RPM
+
+        [Service]
+        ExecStart=/bin/bash -c 'echo 0 > /sys/devices/platform/asus-nb-wmi/hwmon/hwmon[[:print:]]*/pwm1_enable'
+        KillMode=process
+        Restart=always
+
+        [Install]
+        WantedBy=multi-user.target
+        ```
+12. Otomatis mulai layanan kecepatan kipas selalu maksimum saat penyalaan mesin
+
+    - `systemctl enable --now setfanspeed.service`
+
+## Kiat & Trik
+- Menghapus entri boot dari Pengaturan Firmware EFI
+
+    - `bcfg boot dump -b`
+    - `bcfg boot rm XX`
+    - `reset -c`
+
+      > Tips: Ubah **XX** dengan nomor entri yang ingin dihapus.
+- Pencadangan folder server Minecraft
