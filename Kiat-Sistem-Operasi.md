@@ -1,4 +1,4 @@
-### 5.1 Menghapus Entri Boot dari Pengaturan Firmware EFI (Melalui EFI Shell)
+### Menghapus Entri Boot dari Pengaturan Firmware EFI (Melalui EFI Shell)
 
 - `bcfg boot dump -b`
 - `bcfg boot rm XX`
@@ -6,29 +6,29 @@
   > Ubah **XX** menjadi nomor entri yang ingin dihapus.
 - `reset -c`
 
-### 5.2 Pencadangan Keseluruhan Server Minecraft
+### Pencadangan Keseluruhan Server Minecraft
 - `sudo tar -cvf mlnarc-serv_YYYYMMDD_HHMMSS.tar papermc/`
 
   > Gunakan utilitas `stat` untuk mendapatkan detik spesifik kapan pencadangan selesai diarsipkan menjadi tar.
-### 5.3 Penarikan Keseluruhan Berkas Pencadangan
+### Penarikan Keseluruhan Berkas Pencadangan
 
 - `scp kevintaswin@192.168.1.253:/home/user/mlnarc-serv_YYYYMMDD_HHMMSS.tar C:\Users\User\Downloads`
-### 5.4 Pendorongan Keseluruhan Berkas Server Minecraft
+### Pendorongan Keseluruhan Berkas Server Minecraft
 
 - `scp C:\Users\User\Downloads\mlnarc-serv_YYYYMMDD_HHMMSS.tar kevintaswin@192.168.1.253:/home/user/`
-### 5.5 Pemulihan Keseluruhan Server Minecraft
+### Pemulihan Keseluruhan Server Minecraft
 
 - `tar -xvf mlnarc-serv_YYYYMMDD_HHMMSS.tar`
-### 5.6 Beralih Sesi Terminal
+### Beralih Sesi Terminal
 
 - `tmux`
 - `tmux attach -t 0`
 
    > Gunakan `tmux list-sessions` untuk mendapatkan daftar sesi yang aktif.
-### 5.7 Hapus Alamat IP Dinamis
+### Hapus Alamat IP Dinamis
 
 - `ip addr del ALAMAT-IP-SAAT-INI KARTU-ANTARMUKA-JARINGAN`
-### 5.8 Setelan Utilitas **top**
+### Setelan Utilitas **top**
 
 - `top -d 1` Ubah kecepatan pembaruan informasi sumber daya menjadi satu detik.
 
@@ -47,17 +47,17 @@
           ioW    =   I/O Bytes Write
           %CUC   =   Utilization
           ```
-### 5.9 Mendiagnosis Kurangnya Modul Kernel
+### Mendiagnosis Kurangnya Modul Kernel
 
 - `dmesg`
-### 5.10 Tampilkan Sisa Penyimpanan Keseluruhan
+### Tampilkan Sisa Penyimpanan Keseluruhan
 
 - `df -BM`
-### 5.11 Tampilkan Ukuran Total Direktori Saat Ini
+### Tampilkan Ukuran Total Direktori Saat Ini
 
 - `cd papermc/`
 - `du -sh --block-size=M`
-### 5.12 Prioritaskan Proses Java
+### Prioritaskan Proses Java
 
 - `top`
 
