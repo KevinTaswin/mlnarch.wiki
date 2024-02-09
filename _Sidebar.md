@@ -1,10 +1,10 @@
 ## mlnarch
 - [Beranda](https://github.com/KevinTaswin17/mlnarch/wiki)
-- [Instalasi Sistem Operasi](https://github.com/KevinTaswin17/mlnarch/wiki/2.-Instalasi-Sistem-Operasi)
-   - [2.1](https://github.com/KevinTaswin17/mlnarch/wiki/2.-Instalasi-Sistem-Operasi#prasyarat) Prasyarat
-   - [2.2](https://github.com/KevinTaswin17/mlnarch/wiki/2.-Instalasi-Sistem-Operasi#partisi) Partisi
-   - [2.3](https://github.com/KevinTaswin17/mlnarch/wiki/2.-Instalasi-Sistem-Operasi#instalasi) Instalasi
-   - [2.4](https://github.com/KevinTaswin17/mlnarch/wiki/2.-Instalasi-Sistem-Operasi#pascainstalasi) Pascainstalasi
+- [Instalasi Sistem Operasi](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Sistem-Operasi)
+   - [2.1](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Sistem-Operasi#prasyarat) Prasyarat
+   - [2.2](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Sistem-Operasi#partisi) Partisi
+   - [2.3](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Sistem-Operasi#instalasi) Instalasi
+   - [2.4](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Sistem-Operasi#pascainstalasi) Pascainstalasi
 - [Instalasi Server Minecraft](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Server-Minecraft)
    - [3.1](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Server-Minecraft#prasyarat) Prasyarat
    - [3.2](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Server-Minecraft#instalasi-perangkat-lunak-server-minecraft) Instalasi Perangkat Lunak Server Minecraft
