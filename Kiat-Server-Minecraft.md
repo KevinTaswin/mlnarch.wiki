@@ -30,7 +30,7 @@ Mengingat pemain Bedrock terkait setidaknya sudah mencoba bergabung satu kali da
 - Plugin Hide Pro: `pl-hide-pro:plhide reload`
 - MyCommand: `mycommand:mycmd-reload commands`
 - CMI: `cmi reload`
-### Daftar Perintah Yang Diperbolehkan
+### Daftar Perintah Diizinkan
 - Beralih status AFK pribadi: `/afk`
 - Periksa status AFK pemain lain:  `/afkecheck [NamaPemainLain]`
 - Manipulasi Dudukan Baju Zirah: `/armorstand`
