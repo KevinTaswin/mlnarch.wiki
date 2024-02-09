@@ -294,6 +294,7 @@ Mengingat pemain Bedrock terkait setidaknya sudah mencoba bergabung satu kali da
    ```
    /warp
    ```
+   ```
    /warp [NamaLokasiWarp]
 - Periksa harga jual barang dipegang:
 
