@@ -32,7 +32,7 @@
    - [4.21](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#mulai-server-dan-tunggu-nlogin-membuat-berkas-konfigurasinya) Mulai Server dan Tunggu NLogin Membuat Berkas Konfigurasinya
    - [4.22](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsnloginconfigyml) plugins/nLogin/config.yml
    - [4.23](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#cabut-akses-op-sementara) Cabut Akses OP Sementara
-   - [4.24](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#buka-penyunting-izin-luckperms-dengan-lp-editor) Buka Penyunting Izin LuckPerms dengan lp editor
+   - [4.24](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#perizinan-dan-pemberbolehan-perilaku-dan-perintah) Perizinan dan Pemberbolehan Perilaku dan Perintah
    - [4.25](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginspl-hide-proconfigyml) plugins/Pl-Hide-Pro/config.yml
 - [Kiat Sistem Operasi](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi)
    - [5.1](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#menghapus-entri-boot-dari-pengaturan-firmware-efi-melalui-efi-shell) Menghapus Entri Boot dari Pengaturan Firmware EFI (Melalui EFI Shell)
