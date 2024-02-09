@@ -101,5 +101,5 @@ Mengingat pemain Bedrock terkait setidaknya sudah mencoba bergabung satu kali da
 - Cegah pemain lain berinteraksi di area tertentu (rumah, base, tempat berharga):
    - Dapatkan **Kapak Penyeleksi** untuk mulai menyeleksi wilayah pribadi: `/worldedit:/wand`
    - Namai wilayah pribadi yang sudah diseleksi: `/worldguard:region define [Contoh: rumah]` atau `/worldguard:rg define [Contoh: rumah]` atau `/rg define [Contoh: rumah]`
-   - Perluas wilayah pribadi dari bawah bedrock (-64) sampai langit teratas (320): `/worldedit:/ex` atau `/worldedit:/expand`
+   - Perluas wilayah pribadi secara vertikal dari bawah bedrock (-64) sampai langit teratas (320): `/worldedit:/ex vert` atau `/worldedit:/expand vert`
 - Periksa wilayah yang pernah dibuat pribadi: `/worldguard:regions`
