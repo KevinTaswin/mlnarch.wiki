@@ -1131,6 +1131,7 @@ Aliases:
    cmi.command.sit
    cmi.command.solve
    cmi.command.stats
+   cmi.command.stats.others
    cmi.command.status
    cmi.command.suicide
    cmi.command.toast
