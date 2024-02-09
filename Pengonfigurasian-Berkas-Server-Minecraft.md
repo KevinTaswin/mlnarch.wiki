@@ -975,7 +975,8 @@ Aliases:
 ### Cabut Akses OP Sementara
 - `deop KevinTaswin`
 
-### Buka Penyunting Izin LuckPerms dengan `lp editor`
+### Perizinan dan Pemberbolehan Perilaku dan Perintah
+- Akses Penyunting Izin LuckPerms dengan `lp editor`
 - Izin Grup **default**:
    
    ```yml
@@ -1086,6 +1087,7 @@ Aliases:
    cmi.command.bbroadcast
    cmi.command.checkaccount
    cmi.command.checkexp
+   cmi.command.checkexp.others
    cmi.command.cplaytime
    cmi.command.dback
    cmi.command.dispose
