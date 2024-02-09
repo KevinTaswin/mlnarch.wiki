@@ -1,17 +1,14 @@
 ## mlnarch
 - [Beranda](https://github.com/KevinTaswin17/mlnarch/wiki)
 - [Instalasi Sistem Operasi](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Sistem-Operasi)
-
    - [2.1](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Sistem-Operasi#prasyarat) Prasyarat
    - [2.2](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Sistem-Operasi#partisi) Partisi
    - [2.3](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Sistem-Operasi#instalasi) Instalasi
    - [2.4](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Sistem-Operasi#pascainstalasi) Pascainstalasi
 - [Instalasi Server Minecraft](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Server-Minecraft)
-
    - [3.1](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Server-Minecraft#prasyarat) Prasyarat
    - [3.2](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Server-Minecraft#instalasi-perangkat-lunak-server-minecraft) Instalasi Perangkat Lunak Server Minecraft
 - [Pengonfigurasian Berkas Server Minecraft](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft)
-
    - [4.1](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Server-Minecraft#prasyarat) Prasyarat
    - [4.2](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#papermcwhitelistjson) papermc/whitelist.json
    - [4.3](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#mulai-server-dan-berikan-akses-op-sementara) Mulai Server dan Berikan Akses OP Sementara
@@ -38,7 +35,6 @@
    - [4.24](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#perizinan-dan-pemberbolehan-perilaku-dan-perintah) Perizinan dan Pemberbolehan Perilaku dan Perintah
    - [4.25](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginspl-hide-proconfigyml) plugins/Pl-Hide-Pro/config.yml
 - [Kiat Sistem Operasi](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi)
-
    - [5.1](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#menghapus-entri-boot-dari-pengaturan-firmware-efi-melalui-efi-shell) Menghapus Entri Boot dari Pengaturan Firmware EFI (Melalui EFI Shell)
    - [5.2](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#prioritaskan-proses-java) Prioritaskan Proses Java
    - [5.3](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#tampilkan-ukuran-total-direktori-saat-ini) Tampilkan Ukuran Total Direktori Saat Ini
@@ -52,7 +48,6 @@
    - [5.11](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#penarikan-keseluruhan-berkas-pencadangan) Penarikan Keseluruhan Berkas Pencadangan
    - [5.12](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#pencadangan-keseluruhan-server-minecraft) Pencadangan Keseluruhan Server Minecraft
 - [Kiat Server Minecraft](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Server-Minecraft)
-
    - [6.1](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Server-Minecraft#tambah-pemain-java-baru-ke-daftar-putih) Tambah Pemain Java Baru ke Daftar Putih
    - [6.2](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Server-Minecraft#tambah-pemain-bedrock-baru-ke-daftar-putih) Tambah Pemain Bedrock Baru ke Daftar Putih
    - [6.3](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Server-Minecraft#mulai-ulang-plug-in-satu-per-satu) Mulai Ulang Plug In Satu Per Satu
