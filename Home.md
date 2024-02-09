@@ -1,2 +1,2 @@
 ### Selamat Datang!
-Bebas saja kalau mau diikut.
+Bebas saja kalau mau diikuti.
