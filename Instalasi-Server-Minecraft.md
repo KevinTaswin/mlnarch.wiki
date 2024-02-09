@@ -1,4 +1,4 @@
-### 3.1 Prasyarat
+### Prasyarat
 - Perangkat Lunak Server Minecraft PaperMC: https://papermc.io/downloads/paper
 
 ||Plug In|Deskripsi|Sumber|
@@ -23,7 +23,7 @@
 ||ProtocolLib|Dependensi Untuk (l.)|[![Jenkins Favicon](https://ci.dmulloy2.net/favicon.ico)](https://ci.dmulloy2.net/job/ProtocolLib/lastBuild)|
 |m|Vault|Awalan Nama Pemain & Ekonomi|[![SpigotMC Favicon](https://spigotmc.org/favicon.ico)](https://spigotmc.org/resources/34315)|
 
-### 3.2 Instalasi Perangkat Lunak Server Minecraft
+### Instalasi Perangkat Lunak Server Minecraft
 
 2. Pembuatan Direktori Server
 
