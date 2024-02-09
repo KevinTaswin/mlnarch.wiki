@@ -1,1 +1,1 @@
-Footer.
+Terima kasih sudah meluangkan waktu dan membaca ini!
