@@ -28,20 +28,21 @@ Mengingat pemain Bedrock terkait setidaknya sudah mencoba bergabung satu kali da
       > Ubah **XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX** menjadi UUID yang dioutputkan Geyser pada Konsol Server.
 ### Ubah Grup Pemain Baru
 Mengingat pemain baru yang akan diubah grupnya dari **default** ke **member** bukanlah peretas atau pembuat onar.
-- Pada Konsol Server ketikkan: `lp editor`
-- Buka tautan yang muncul dengan Ctrl + Klik Kiri
-- Buka menu **USERS** lalu klik pada nama pemain.
-- Pada **Permission nodes** ubah `group.default` menjadi `group.member`.
-- Klik **💾 Save** pada pojok kanan atas dan salin perintah `/lp applyedits XXXXXXXXXX`.
-- Tempelkan perintah tersebut pada Konsol Server sampai muncul output seperti ini.
+- Pada Konsol Server ketikkan:
+   ```
+   /lp editor
+- Buka tautan yang muncul dengan `Ctrl + Klik Kiri`.
+- Buka menu `USERS` lalu klik pada nama pemain.
+- Pada `Permission nodes` ubah izin dari `group.default` menjadi `group.member`.
+- Simpan perubahan dengan klik `💾 Save` pada pojok kanan atas.
+- Salin perintah `/lp applyedits XXXXXXXXXX` yang muncul pada dialog `💾 Save`.
+- Tempel perintah tersebut pada Konsol Server. Tunggu sampai muncul output seperti ini.
 
    ```yml
    [LP] Web editor data was applied to user XXXX successfully.
    [LP] (1 addition and 1 deletion)
    +  group.member (true)
    -  group.default (true)
-
-
 ### Mulai Ulang Salah Satu Plug In
 - Plugin Hide Pro: `pl-hide-pro:plhide reload`
 - MyCommand: `mycommand:mycmd-reload commands`
