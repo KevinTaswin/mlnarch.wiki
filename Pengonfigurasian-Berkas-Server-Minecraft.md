@@ -1403,8 +1403,6 @@ groups:
       - chestsort:invsort
       - chestsort:isort
       - chestsort:sort
-      - linkaccount
-      - unlinkaccount
       - login
       - changepassword
       - register
