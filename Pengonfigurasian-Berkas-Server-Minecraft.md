@@ -1,4 +1,4 @@
-### 4.1 papermc/server.properties
+### papermc/server.properties
 <details>
    <summary>Sebelum</summary>
 
@@ -30,7 +30,7 @@
 ```
 </details>
 
-### 4.2 papermc/whitelist.json
+### papermc/whitelist.json
 <details>
    <summary>Sebelum</summary>
 
@@ -243,13 +243,13 @@
 ```
 </details>
 
-### 4.3 Mulai Server dan Berikan Akses OP Sementara
+### Mulai Server dan Berikan Akses OP Sementara
 - `java -Xmx2G -Xms2G -jar paper-1.20.4-408.jar nogui`
 - `op KevinTaswin`
 
 > Perhatian: Tunggu sampai pengunduhan terjemahan Geyser selesai sepenuhnya. Setelah itu, player yang diberi akses OP masuk ke dalam server. Pada kolom Chat akan muncul teks untuk mengunduh NLogin dan tunggu sampai Server mati.
 
-### 4.4 plugins/Geyser-Spigot/config.yml
+### plugins/Geyser-Spigot/config.yml
 <details>
    <summary>Sebelum</summary>
 
@@ -273,7 +273,7 @@
 ```
 </details>
 
-### 4.5 plugins/floodgate/config.yml
+### plugins/floodgate/config.yml
 <details>
    <summary>Sebelum</summary>
 
@@ -289,7 +289,7 @@
 ```
 </details>
 
-### 4.6 plugins/GeyserSkinManager/config.yml
+### plugins/GeyserSkinManager/config.yml
 <details>
    <summary>Sebelum</summary>
 
@@ -305,7 +305,7 @@
 ```
 </details>
 
-### 4.7 plugins/VeinMiner/config.yml
+### plugins/VeinMiner/config.yml
 <details>
    <summary>Sebelum</summary>
 
@@ -698,7 +698,7 @@ Aliases:
 ```
 </details>
 
-### 4.8 plugins/CrisTreeCapitator/config.yml
+### plugins/CrisTreeCapitator/config.yml
 <details>
    <summary>Sebelum</summary>
 
@@ -720,7 +720,7 @@ Aliases:
 ```
 </details>
 
-### 4.9 plugins/ChestSort/config.yml
+### plugins/ChestSort/config.yml
 <details>
    <summary>Sebelum</summary>
 
@@ -740,7 +740,7 @@ Aliases:
 ```
 </details>
 
-### 4.10 plugins/CMI/config.yml
+### plugins/CMI/config.yml
 <details>
    <summary>Sebelum</summary>
 
@@ -792,7 +792,7 @@ Aliases:
 
 > Kiat: Mengubah baris ke-689 hanya dilakukan dalam proses pengujian izin LuckPerms. Jangan diterapkan pada Server yang sedang berlangsung.
 
-### 4.11 plugins/CMI/Settings/Chat.yml
+### plugins/CMI/Settings/Chat.yml
 <details>
    <summary>Sebelum</summary>
 
@@ -808,7 +808,7 @@ Aliases:
 ```
 </details>
 
-### 4.12 plugins/CMI/Settings/Homes.yml
+### plugins/CMI/Settings/Homes.yml
 <details>
    <summary>Sebelum</summary>
 
@@ -824,7 +824,7 @@ Aliases:
 ```
 </details>
 
-### 4.13 plugins/CMI/Settings/TabList.yml
+### plugins/CMI/Settings/TabList.yml
 <details>
    <summary>Sebelum</summary>
 
@@ -840,7 +840,7 @@ Aliases:
 ```
 </details>
 
-### 4.14 plugins/CMI/Settings/TabList.yml (Baris 32-44)
+### plugins/CMI/Settings/TabList.yml (Baris 32-44)
 <details>
    <summary>Sebelum</summary>
 
@@ -875,12 +875,12 @@ Aliases:
 ```
 </details>
 
-### 4.15 Hapus Terjemahan CMI Tidak Terpakai
+### Hapus Terjemahan CMI Tidak Terpakai
 - `cd plugins/CMI/Translations`
 - `rm Locale_CN.yml Locale_CZ.yml Locale_DE.yml Locale_ES.yml Locale_FR.yml Locale_IT.yml Locale_KO.yml Locale_LT.yml Locale_NO.yml Locale_PL.yml Locale_RU.yml Locale_SK.yml Locale_SL.yml Locale_TR.yml Locale_UA.yml Locale_ZH.yml DeathMessages/Locale_ES.yml`
 - `cd ../../../`
 
-### 4.16 plugins/CMILib/config.yml
+### plugins/CMILib/config.yml
 <details>
    <summary>Sebelum</summary>
 
@@ -896,12 +896,12 @@ Aliases:
 ```
 </details>
 
-### 4.17 Hapus Terjemahan CMILib Tidak Terpakai
+### Hapus Terjemahan CMILib Tidak Terpakai
 - `cd plugins/CMILib/Translations`
 - `rm Locale_CN.yml Locale_CZ.yml Locale_DE.yml Locale_ES.yml Locale_FR.yml Locale_IT.yml Locale_LT.yml Locale_NO.yml Locale_PL.yml Locale_RU.yml Locale_SK.yml Locale_SL.yml Locale_TR.yml Locale_ZH.yml Items/items_ES.yml`
 - `cd ../../../`
 
-### 4.18 plugins/WorldGuard/config.yml
+### plugins/WorldGuard/config.yml
 <details>
    <summary>Sebelum</summary>
 
@@ -917,7 +917,7 @@ Aliases:
 ```
 </details>
 
-### 4.19 plugins/OpeNLogin/config.yml
+### plugins/OpeNLogin/config.yml
 <details>
    <summary>Sebelum</summary>
 
@@ -933,7 +933,7 @@ Aliases:
 ```
 </details>
 
-### 4.20 plugins/WorldEdit/config.yml
+### plugins/WorldEdit/config.yml
 <details>
    <summary>Sebelum</summary>
 
@@ -953,10 +953,10 @@ Aliases:
 ```
 </details>
 
-### 4.21 Mulai Server dan Tunggu NLogin Membuat Berkas Konfigurasinya
+### Mulai Server dan Tunggu NLogin Membuat Berkas Konfigurasinya
 - `java -Xmx2G -Xms2G -jar paper-1.20.4-408.jar nogui`
 
-### 4.22 plugins/nLogin/config.yml
+### plugins/nLogin/config.yml
 <details>
    <summary>Sebelum</summary>
 
@@ -972,10 +972,10 @@ Aliases:
 ```
 </details>
 
-### 4.23 Cabut Akses OP Sementara
+### Cabut Akses OP Sementara
 - `deop KevinTaswin`
 
-### 4.24 Buka Penyunting Izin LuckPerms dengan `lp editor`
+### Buka Penyunting Izin LuckPerms dengan `lp editor`
 - Izin Grup **default**:
    
    ```yml
@@ -1153,7 +1153,7 @@ Aliases:
    nlogin.command.nlogin.register
    ```
 
-### 4.25 plugins/Pl-Hide-Pro/config.yml
+### plugins/Pl-Hide-Pro/config.yml
 <details>
    <summary>Sebelum</summary>
 
