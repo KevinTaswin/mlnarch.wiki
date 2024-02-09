@@ -50,5 +50,6 @@
 - [Kiat Server Minecraft](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Server-Minecraft)
    - [6.1](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Server-Minecraft#tambah-pemain-java-baru-ke-daftar-putih) Tambah Pemain Java Baru ke Daftar Putih
    - [6.2](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Server-Minecraft#tambah-pemain-bedrock-baru-ke-daftar-putih) Tambah Pemain Bedrock Baru ke Daftar Putih
-   - [6.3](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Server-Minecraft#mulai-ulang-plug-in-satu-per-satu) Mulai Ulang Plug In Satu Per Satu
-   - [6.4](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Server-Minecraft#daftar-perintah-yang-diperbolehkan) Daftar Perintah Yang Diperbolehkan
+   - [6.3](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Server-Minecraft#ubah-grup-pemain-baru) Ubah Grup Pemain Baru
+   - [6.4](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Server-Minecraft#mulai-ulang-salah-satu-plug-in) Mulai Ulang Salah Satu Plug In
+   - [6.5](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Server-Minecraft#daftar-perintah-yang-diperbolehkan) Daftar Perintah Yang Diperbolehkan
