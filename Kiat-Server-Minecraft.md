@@ -1,9 +1,9 @@
-## 6.1 Tambah Pemain Java Baru ke Daftar Putih
+## Tambah Pemain Java Baru ke Daftar Putih
 Mengingat pemain Java terkait setidaknya sudah mencoba bergabung satu kali dan mendapatkan pesan "You are not whitelisted on this server!"
 - `whitelist add KevinTaswin`
 
    > Ubah KevinTaswin menjadi nama pemain Java yang ingin ditambahkan.
-## 6.2 Tambah Pemain Bedrock Baru ke Daftar Putih
+## Tambah Pemain Bedrock Baru ke Daftar Putih
 Mengingat pemain Bedrock terkait setidaknya sudah mencoba bergabung satu kali dan mendapatkan pesan "You are not whitelisted on this server!"
 1. Langkah pertama. Proses ini diakibatkan oleh konversi informasi pemain Bedrock (XUID) terkait menjadi informasi pemain Java (UUID).
 
@@ -24,7 +24,7 @@ Mengingat pemain Bedrock terkait setidaknya sudah mencoba bergabung satu kali da
        "name": ".KevinTaswin"
      },
       ```
-### 6.2 Mulai Ulang Plug In Satu Per Satu
+### Mulai Ulang Plug In Satu Per Satu
 1. Plugin Hide Pro: `pl-hide-pro:plhide reload`
 2. MyCommand: `mycommand:mycmd-reload commands`
 3. CMI: `cmi reload`
