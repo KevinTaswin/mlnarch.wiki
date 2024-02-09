@@ -26,7 +26,23 @@ Mengingat pemain Bedrock terkait setidaknya sudah mencoba bergabung satu kali da
       ```
 
       > Ubah **XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX** menjadi UUID yang dioutputkan Geyser pada Konsol Server.
-### Mulai Ulang Plug In Satu Per Satu
+### Ubah Grup Pemain Baru
+Mengingat pemain baru yang akan diubah grupnya dari **default** ke **member** bukanlah peretas atau pembuat onar.
+- Pada Konsol Server ketikkan: `lp editor`
+- Buka tautan yang muncul dengan Ctrl + Klik Kiri
+- Buka menu **USERS** lalu klik pada nama pemain.
+- Pada **Permission nodes** ubah `group.default` menjadi `group.member`.
+- Klik **💾 Save** pada pojok kanan atas dan salin perintah `/lp applyedits XXXXXXXXXX`.
+- Tempelkan perintah tersebut pada Konsol Server sampai muncul output seperti ini.
+
+   ```yml
+   [LP] Web editor data was applied to user XXXX successfully.
+   [LP] (1 addition and 1 deletion)
+   +  group.member (true)
+   -  group.default (true)
+
+
+### Mulai Ulang Salah Satu Plug In
 - Plugin Hide Pro: `pl-hide-pro:plhide reload`
 - MyCommand: `mycommand:mycmd-reload commands`
 - CMI: `cmi reload`
@@ -52,6 +68,7 @@ Mengingat pemain Bedrock terkait setidaknya sudah mencoba bergabung satu kali da
    ```
    /balance
    ```
+   atau
    ```
    /balance [NamaPemainLain]
 - Periksa saldo uang teratas:
@@ -59,6 +76,7 @@ Mengingat pemain Bedrock terkait setidaknya sudah mencoba bergabung satu kali da
    ```
    /baltop
    ```
+   atau
    ```
    /baltop [NamaPemainLain]
 - Siarkan pesan ke semua pemain:
@@ -70,6 +88,7 @@ Mengingat pemain Bedrock terkait setidaknya sudah mencoba bergabung satu kali da
    ```
    /checkaccount
    ```
+   atau
    ```
    /checkaccount [NamaPemainLain]
 - Periksa EXP pribadi/pemain lain:
@@ -77,6 +96,7 @@ Mengingat pemain Bedrock terkait setidaknya sudah mencoba bergabung satu kali da
    ```
    /checkexp
    ```
+   atau
    ```
    /checkexp [NamaPemainLain]
 - Periksa rincian komprehensif lama waktu main pribadi:
@@ -125,6 +145,7 @@ Mengingat pemain Bedrock terkait setidaknya sudah mencoba bergabung satu kali da
    ```
    /home
    ```
+   atau
    ```
    /home [Contoh: rumah/base/goa/laut]
 - Periksa daftar lokasi Home pribadi:
@@ -136,6 +157,7 @@ Mengingat pemain Bedrock terkait setidaknya sudah mencoba bergabung satu kali da
    ```
    /info
    ```
+   atau
    ```
    /info [NamaPemainLain]
 - Periksa inventaris pemain lain:
@@ -147,6 +169,7 @@ Mengingat pemain Bedrock terkait setidaknya sudah mencoba bergabung satu kali da
    ```
    /lastonline
    ```
+   atau
    ```
    /seen [NamaPemainLain]
 - Periksa pesan yang diterima:
@@ -294,6 +317,7 @@ Mengingat pemain Bedrock terkait setidaknya sudah mencoba bergabung satu kali da
    ```
    /warp
    ```
+   atau
    ```
    /warp [NamaLokasiWarp]
 - Periksa harga jual barang dipegang:
@@ -309,6 +333,7 @@ Mengingat pemain Bedrock terkait setidaknya sudah mencoba bergabung satu kali da
    ```
    /chestsort:chestsort
    ```
+   atau
    ```
    /chestsort:sort
 - Sortir barang pada inventaris pemain:
@@ -316,9 +341,11 @@ Mengingat pemain Bedrock terkait setidaknya sudah mencoba bergabung satu kali da
    ```
    /chestsort:inventorysort
    ```
+   atau
    ```
    /chestsort:invsort
    ```
+   atau
    ```
    /chestsort:isort
 - Masukkan kata sandi untuk dapat lanjut bermain:
@@ -326,7 +353,6 @@ Mengingat pemain Bedrock terkait setidaknya sudah mencoba bergabung satu kali da
    ```
    /login [KataSandi]
 - Ubah kata sandi `/login` pribadi:
-
 
    ```
    /changepassword [KataSandiSaatIni] [KataSandiBaru]
@@ -339,14 +365,19 @@ Mengingat pemain Bedrock terkait setidaknya sudah mencoba bergabung satu kali da
 
       ```
       /worldedit:/wand
+   - Pilih wilayah yang akan dilindungi dengan menyetel titik ujung awal dan titik ujung akhir. Berikut cara menyetel kedua titik tersebut:
+      - Perangkat nonsentuh: Klik Kiri untuk menyetel First Position. Klik Kanan untuk menyetel Second Position.
+      - Perangkat sentuh: Sentuh sekali untuk menyetel First Position. Sentuh dan Tahan untuk menyetel Second Position.
    - Namai wilayah pribadi yang sudah diseleksi:
 
       ```
       /worldguard:region define [Contoh: rumah]
       ```
+      atau
       ```
       /worldguard:rg define [Contoh: rumah]
       ```
+      atau
       ```
       /rg define [Contoh: rumah]
    - Perluas wilayah pribadi secara vertikal dari bawah bedrock (-64) sampai langit teratas (320):
@@ -354,9 +385,18 @@ Mengingat pemain Bedrock terkait setidaknya sudah mencoba bergabung satu kali da
       ```
       /worldedit:/ex vert
       ```
+      atau
       ```
       /worldedit:/expand vert
-- Periksa wilayah yang pernah dibuat pribadi:
+- Periksa wilayah yang diproteksi:
 
    ```
-   /worldguard:regions
+   /worldguard:region list
+   ```
+   atau
+   ```
+   /worldguard:rg list
+   ```
+   atau
+   ```
+   /rg list
