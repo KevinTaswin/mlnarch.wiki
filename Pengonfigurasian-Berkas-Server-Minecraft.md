@@ -1101,6 +1101,7 @@ Aliases:
    cmi.command.home
    cmi.command.homes
    cmi.command.info
+   cmi.command.info.others
    cmi.command.inv
    cmi.command.lastonline
    cmi.command.mail
