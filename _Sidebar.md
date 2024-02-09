@@ -1,4 +1,4 @@
-## mlnarch
+## Daftar Isi
 - [Beranda](https://github.com/KevinTaswin17/mlnarch/wiki)
 - [Instalasi Sistem Operasi](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Sistem-Operasi)
    - [2.1](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Sistem-Operasi#prasyarat) Prasyarat
