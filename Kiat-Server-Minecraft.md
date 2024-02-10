@@ -193,7 +193,7 @@ Mengingat pemain baru yang akan diubah grupnya dari **default** ke **member** bu
 
    ```
    /msg [NamaPemainLain] [IsiPesan]
-- Periksa siapa saja yang ada di sekitar:
+- Periksa pemain lain yang ada di sekitar:
 
    ```
    /near
