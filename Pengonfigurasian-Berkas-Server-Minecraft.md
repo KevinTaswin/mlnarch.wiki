@@ -845,7 +845,19 @@ Aliases:
    <summary>Sebelum</summary>
 
 ```yml
-[isi di sini plz]
+    PlayerName: '[playerDisplayName]'
+    Header:
+      '1':
+      - '&f------------------------------------'
+      - '&7Welcome'
+      - '&7Online &f%server_online%&7/&f%server_max_players%'
+      - '&f------------------------------------'
+    Footer:
+      '1':
+      - '&f------------------------------------'
+      - '&7%player_world% &f%player_x%:&7%player_y%:&f%player_z%'
+      - '&7Money: &f%vault_eco_balance_formatted% &7Time: &f%server_time_HH:mm:ss%'
+      - '&f------------------------------------'
 ```
 </details>
 <details open>
