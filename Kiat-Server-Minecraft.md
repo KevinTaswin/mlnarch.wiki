@@ -44,9 +44,8 @@ Mengingat pemain baru yang akan diubah grupnya dari **default** ke **member** bu
    +  group.member (true)
    -  group.default (true)
 ### Mulai Ulang Salah Satu Plug In
-- Plugin Hide Pro: `pl-hide-pro:plhide reload`
-- MyCommand: `mycommand:mycmd-reload commands`
 - CMI: `cmi reload`
+- Plugin Hide Pro: `pl-hide-pro:plhide reload`
 ### Daftar Perintah Yang Diperbolehkan
 - Beralih status AFK pribadi:
 
