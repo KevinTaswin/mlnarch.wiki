@@ -6,7 +6,6 @@
 |a|Geyser|Lapisan Kompatibilitas Bedrock Untuk Server|[![GeyserMC Favicon](https://geysermc.org/favicon.ico)](https://geysermc.org/download)|
 |b|Floodgate|Lapisan Kompatibilitas Bedrock Untuk Manajemen Akun|[![GeyserMC Favicon](https://geysermc.org/favicon.ico)](https://geysermc.org/download)
 |c|GeyserSkinManager|Lapisan Kompatibilitas Skin Antaredisi|[![SpigotMC Favicon](https://spigotmc.org/favicon.ico)](https://spigotmc.org/resources/88607)|
-||BedrockSkinUtility|Dependensi Untuk (c.)|[![Modrinth Favicon](https://modrinth.com/favicon.ico)](https://modrinth.com/mod/bedrockskinutility)|
 |d|VeinMiner|Pemermudah Penambangan|[![SpigotMC Favicon](https://spigotmc.org/favicon.ico)](https://spigotmc.org/resources/12038)|
 |e|Cristichi's Tree Capitator|Pemermudah Perkayuan|[![Bukkit Favicon](https://bukkit.org/favicon.ico)](https://dev.bukkit.org/projects/cristichis-tree-capitator)|
 |f|AntiPopup|Sembunyikan Pesan "Chat messages can't be verified"|[![SpigotMC Favicon](https://spigotmc.org/favicon.ico)](https://spigotmc.org/resources/103782)|
