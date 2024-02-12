@@ -726,6 +726,7 @@ Aliases:
 
 ```yml
 100:   show-message-when-using-chest: true
+111:   show-message-again-after-logout: true
 163:   middle-click: true
 165:   shift-click: true
 169:   shift-right-click: true
@@ -736,6 +737,7 @@ Aliases:
 
 ```yml
 100:   show-message-when-using-chest: false
+111:   show-message-again-after-logout: false
 163:   middle-click: false
 165:   shift-click: false
 169:   shift-right-click: false
