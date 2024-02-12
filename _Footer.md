@@ -1,1 +1,1 @@
-Terima kasih sudah meluangkan waktu membaca Wiki ini!
+Terima kasih sudah meluangkan waktu untuk membaca Wiki ini!
