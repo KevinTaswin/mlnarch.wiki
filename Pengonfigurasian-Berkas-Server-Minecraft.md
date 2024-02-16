@@ -260,7 +260,7 @@
 </details>
 
 ### Mulai Server dan Berikan Akses OP Sementara
-- `java -Xmx2G -Xms2G -jar paper-1.20.4-408.jar nogui`
+- `java -Xmx2G -Xms2G -Dpaper.playerconnection.keepalive=-1 -jar paper-1.20.4-408.jar nogui`
 - `op KevinTaswin`
 
 > Perhatian: Tunggu sampai pengunduhan terjemahan Geyser selesai sepenuhnya. Setelah itu, player yang diberi akses OP masuk ke dalam server. Pada kolom Chat akan muncul teks untuk mengunduh NLogin dan tunggu sampai Server mati.
@@ -988,7 +988,7 @@ Aliases:
 </details>
 
 ### Mulai Server dan Tunggu NLogin Membuat Berkas Konfigurasinya
-- `java -Xmx2G -Xms2G -jar paper-1.20.4-408.jar nogui`
+- `java -Xmx2G -Xms2G -Dpaper.playerconnection.keepalive=-1 -jar paper-1.20.4-408.jar nogui`
 
 ### plugins/nLogin/config.yml
 <details>
