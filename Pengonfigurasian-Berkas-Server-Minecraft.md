@@ -703,6 +703,7 @@ Aliases:
    <summary>Sebelum</summary>
 
 ```yml
+10:     initial message: true
 13:     replant: true
 16:     cut nether "trees": false
 19:     crouch for prevention: false
@@ -713,6 +714,7 @@ Aliases:
 <summary>Sesudah</summary>
 
 ```yml
+10:     initial message: false
 13:     replant: false
 16:     cut nether "trees": true
 19:     crouch for prevention: inverted
