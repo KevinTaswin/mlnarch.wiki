@@ -243,6 +243,22 @@
 ```
 </details>
 
+### config/paper-global.yml
+<details>
+   <summary>Sebelum</summary>
+
+```yml
+110:    enabled: true
+```
+</details>
+<details open>
+<summary>Sesudah</summary>
+
+```yml
+110:    enabled: false
+```
+</details>
+
 ### Mulai Server dan Berikan Akses OP Sementara
 - `java -Xmx2G -Xms2G -jar paper-1.20.4-408.jar nogui`
 - `op KevinTaswin`
