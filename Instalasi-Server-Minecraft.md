@@ -33,7 +33,7 @@
     - `scp C:\Users\KevinTaswin\Downloads\paper-1.XX.X-XXX.jar kevintaswin@192.168.1.253:/home/kevintaswin`
 4. Memulai Server PaperMC
 
-    - `java -Xmx3100M -Xms3100M -Dpaper.playerconnection.keepalive=-1 -jar paper-1.20.4-408.jar nogui`
+    - `java -Xmx3125M -Xms3125M -Dpaper.playerconnection.keepalive=-1 -jar paper-1.20.4-408.jar nogui`
 5. Setujui Perjanjian Lisensi Pengguna Akhir
 
     - `nano eula.txt`
