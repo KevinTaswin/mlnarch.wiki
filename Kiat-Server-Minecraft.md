@@ -132,6 +132,10 @@ Mengingat pemain baru yang akan diubah grupnya dari **default** ke **member** bu
 
    ```
    /gm [survival/spectator]
+   ```
+   atau
+   ```
+   /gm [s/sp]
 - Bersihkan sesuatu di dunia tertentu:
 
    ```
