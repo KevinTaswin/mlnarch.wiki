@@ -1,7 +1,7 @@
-## Prasyarat
+### Prasyarat
 - Unduh [ISO Arch Linux](https://archlinux.org/download/)
 
-## Partisi 
+### Partisi 
 1. Mulai ulang perangkat ke [Unduh ISO Media Instalasi Windows](https://aka.ms/DownloadWindows) atau Pengelola Penyimpanan Live Windows PE
 2. Buka Command Prompt dengan menekan Shift + F10 atau salah satu opsi pada daftar
 3. Ketikkan `diskpart` untuk mengalokasikan sebagian penyimpanan untuk Arch Linux. Jika perlu sesuaikan perintah-perintah berikut ini
@@ -13,7 +13,7 @@
    - `wpeutil reboot`
 4. Tunggu sampai Windows termuat agar dapat mengenali semua perubahan yang terjadi
 
-## Instalasi
+### Instalasi
 1. Mulai ulang perangkat ke ISO Arch Linux. Tunggu sampai sepenuhnya masuk ke Terminal
 2. `lsblk` untuk mendapatkan daftar penyimpanan terhubung
 3. `fdisk /dev/sda` untuk mengonfigurasi penyimpanan terpasang
@@ -170,7 +170,7 @@
     - `umount -a`
     - `reboot`
 
-## Pascainstalasi
+### Pascainstalasi
 1. Setel alamat IP statik Ethernet
 
     - `nano /etc/resolv.conf`
