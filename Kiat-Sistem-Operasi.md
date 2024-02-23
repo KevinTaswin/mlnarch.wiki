@@ -7,15 +7,15 @@
 - `reset -c`
 
 ### Pencadangan Keseluruhan Server Minecraft
-- `sudo tar -cvf mlnarc_serv_YYYYMMDD-HHMMSS.tar papermc/`
+- `sudo tar -cvf mlnarc_serv_YYYYMMDD-HHMMSS.tar ~/papermc/`
 
   > Gunakan utilitas `stat` untuk mendapatkan detik spesifik kapan pencadangan selesai diarsipkan menjadi tar.
 ### Penarikan Keseluruhan Berkas Pencadangan
 
-- `scp kevintaswin@192.168.1.253:/home/user/mlnarc_serv_YYYYMMDD-HHMMSS.tar C:\Users\User\Downloads`
+- `scp kevintaswin@192.168.1.253:/home/kevintaswin/mlnarc_serv_YYYYMMDD-HHMMSS.tar C:\Users\kevintaswin\Downloads`
 ### Pendorongan Keseluruhan Berkas Server Minecraft
 
-- `scp C:\Users\User\Downloads\mlnarc_serv_YYYYMMDD-HHMMSS.tar kevintaswin@192.168.1.253:/home/user/`
+- `scp C:\Users\kevintaswin\Downloads\mlnarc_serv_YYYYMMDD-HHMMSS.tar kevintaswin@192.168.1.253:/home/kevintaswin/`
 ### Pemulihan Keseluruhan Server Minecraft
 
 - `tar -xvf mlnarc_serv_YYYYMMDD-HHMMSS.tar`
@@ -55,7 +55,6 @@
 - `df -BM`
 ### Tampilkan Ukuran Total Direktori Saat Ini
 
-- `cd papermc/`
 - `du -sh --block-size=M`
 ### Prioritaskan Proses Java
 
@@ -65,3 +64,41 @@
 - `sudo renice -20 -p PID`
 
    > Ubah `PID` Java sesuai kondisi.
+### Memperbarui Perangkat Lunak Server Seiring Berjalannya Waktu
+> [!CAUTION]
+> Harap sebelumnya melakukan pencadangan keseluruhan server Minecraft dengan `sudo tar -cvf mlnarc_serv_YYYYMMDD-HHMMSS.tar papermc/`
+- Buat direktori pembaruan:
+
+   - `mkdir ~/newpapermc/`
+   - `cd ~/newpapermc/`
+- Dorong perangkat lunak server Paper terbaru ke direktori pembaruan:
+
+   - `scp C:\Users\kevintaswin\Downloads\paper-1.xx.x-xxx.jar kevintaswin@192.168.1.253:/home/kevintaswin/newpapermc/`
+- Mulai server Paper supaya berkas-berkas yang diperlukan diunduh dan setujui EULA:
+
+   - `java -Xmx2881M -Xms2881M -Dpaper.playerconnection.keepalive=31556952 -jar paper-1.xx.x-xxx.jar nogui`
+   - `nano eula.txt`
+- Pindahkan folder-folder berikut pada direktori server sebelumnya ke direktori pembaruan dan uji coba server:
+
+   - `mv ~/papermc/plugins/ .`
+   - `mv ~/papermc/server-icon.png .`
+   - `mv ~/papermc/server.properties .`
+   - `mv ~/papermc/whitelist.json .`
+   - `mv ~/papermc/world/ .`
+   - `mv ~/papermc/world_nether/ .`
+   - `mv ~/papermc/world_the_end/ .`
+   - `java -Xmx2881M -Xms2881M -Dpaper.playerconnection.keepalive=31556952 -jar paper-1.xx.x-xxx.jar nogui`
+- Hapus versi Plug In sebelumnya:
+
+   - `rm plugins/floodgate-spigot.jar`
+   - `rm plugins/Geyser-Spigot.jar`
+   - `rm plugins/LuckPerms-Bukkit-5.4.118.jar`
+   - `rm plugins/VeinMiner-Bukkit-2.1.1.jar`
+- Dorong versi terbaru Plug In:
+   - `scp "C:\Users\kevintaswin\Downloads\PlugIn\*" kevintaswin@192.168.1.253:/home/kevintaswin/newpapermc/plugins`
+- Hapus direktori server sebelumnya:
+
+   - `rm -rf ~/papermc/`
+- Ubah nama direktori pembaruan menggantikan direktori server sebelumnya:
+
+   - `mv ~/newpapermc/ ~/papermc/`
