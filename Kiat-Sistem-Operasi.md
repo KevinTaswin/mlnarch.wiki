@@ -66,7 +66,7 @@
    > Ubah `PID` Java sesuai kondisi.
 ### Memperbarui Perangkat Lunak Server dan Plug In Seiring Berjalannya Waktu
 > [!CAUTION]
-> Harap sebelumnya melakukan pencadangan keseluruhan server Minecraft dengan `sudo tar -cvf mlnarc_serv_YYYYMMDD-HHMMSS.tar papermc/`
+> Harap sebelumnya melakukan [Pencadangan Keseluruhan Server Minecraft](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#pencadangan-keseluruhan-server-minecraft) terlebih dahulu.
 - Buat direktori pembaruan:
 
    - `mkdir ~/newpapermc/`
