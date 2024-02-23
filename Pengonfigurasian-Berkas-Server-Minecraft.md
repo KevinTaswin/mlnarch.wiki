@@ -814,6 +814,25 @@ Aliases:
 
 > Kiat: Mengubah baris ke-689 hanya dilakukan dalam proses pengujian izin LuckPerms. Jangan diterapkan pada Server yang sedang berlangsung.
 
+### plugins/CMI/Settings/Alias.yml
+<details>
+   <summary>Sebelum</summary>
+
+```yml
+1424:       Enabled: true
+1425:       Tab: true
+```
+</details>
+<details open>
+<summary>Sesudah</summary>
+
+```yml
+1424:       Enabled: false
+1425:       Tab: false
+```
+</details>
+
+
 ### plugins/CMI/Settings/Chat.yml
 <details>
    <summary>Sebelum</summary>
