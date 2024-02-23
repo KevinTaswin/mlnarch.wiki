@@ -988,7 +988,7 @@ Aliases:
 </details>
 
 ### Mulai Server dan Tunggu NLogin Membuat Berkas Konfigurasinya
-- `java -Xmx3125M -Xms3125M -Dpaper.playerconnection.keepalive=-1 -jar paper-1.20.4-408.jar nogui`
+- `java -Xmx2881M -Xms2881M -Dpaper.playerconnection.keepalive=31556952 -jar paper-1.20.4-408.jar nogui`
 
 ### plugins/nLogin/config.yml
 <details>
