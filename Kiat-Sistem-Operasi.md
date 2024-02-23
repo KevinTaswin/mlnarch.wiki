@@ -7,18 +7,18 @@
 - `reset -c`
 
 ### Pencadangan Keseluruhan Server Minecraft
-- `sudo tar -cvf mlnarc_serv_YYYYMMDD-HHMMSS.tar ~/papermc/`
+- `sudo tar -cvf mlnarch_serv_YYYYMMDD-HHMMSS.tar ~/papermc/`
 
   > Gunakan utilitas `stat` untuk mendapatkan detik spesifik kapan pencadangan selesai diarsipkan menjadi tar.
 ### Penarikan Keseluruhan Berkas Pencadangan
 
-- `scp kevintaswin@192.168.1.253:/home/kevintaswin/mlnarc_serv_YYYYMMDD-HHMMSS.tar C:\Users\kevintaswin\Downloads`
+- `scp kevintaswin@192.168.1.253:/home/kevintaswin/mlnarch_serv_YYYYMMDD-HHMMSS.tar C:\Users\kevintaswin\Downloads`
 ### Pendorongan Keseluruhan Berkas Server Minecraft
 
-- `scp C:\Users\kevintaswin\Downloads\mlnarc_serv_YYYYMMDD-HHMMSS.tar kevintaswin@192.168.1.253:/home/kevintaswin/`
+- `scp C:\Users\kevintaswin\Downloads\mlnarch_serv_YYYYMMDD-HHMMSS.tar kevintaswin@192.168.1.253:/home/kevintaswin/`
 ### Pemulihan Keseluruhan Server Minecraft
 
-- `tar -xvf mlnarc_serv_YYYYMMDD-HHMMSS.tar`
+- `tar -xvf mlnarch_serv_YYYYMMDD-HHMMSS.tar`
 ### Beralih Sesi Terminal
 
 - `tmux`
