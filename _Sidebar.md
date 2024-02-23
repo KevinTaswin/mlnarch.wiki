@@ -50,6 +50,8 @@
    - [5.9](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#mendiagnosis-kurangnya-modul-kernel) Mendiagnosis Kurangnya Modul Kernel
    - [5.10](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#tampilkan-sisa-penyimpanan-keseluruhan) Tampilkan Sisa Penyimpanan Keseluruhan
    - [5.11](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#tampilkan-ukuran-total-direktori-saat-ini) Tampilkan Ukuran Total Direktori Saat Ini
+   - [5.12](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#memperbarui-perangkat-lunak-server-seiring-berjalannya-waktu) Memperbarui Perangkat Lunak Server dan Plug In Seiring Berjalannya Waktu
+
 
 - [Kiat Server Minecraft](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Server-Minecraft)
    - [6.1](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Server-Minecraft#tambah-pemain-java-baru-ke-daftar-putih) Tambah Pemain Java Baru ke Daftar Putih
