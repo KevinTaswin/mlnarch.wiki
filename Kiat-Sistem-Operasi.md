@@ -64,7 +64,7 @@
 - `sudo renice -20 -p PID`
 
    > Ubah `PID` Java sesuai kondisi.
-### Memperbarui Perangkat Lunak Server Seiring Berjalannya Waktu
+### Memperbarui Perangkat Lunak Server dan Plug In Seiring Berjalannya Waktu
 > [!CAUTION]
 > Harap sebelumnya melakukan pencadangan keseluruhan server Minecraft dengan `sudo tar -cvf mlnarc_serv_YYYYMMDD-HHMMSS.tar papermc/`
 - Buat direktori pembaruan:
