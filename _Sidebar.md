@@ -42,7 +42,7 @@
    - [5.1](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#menghapus-entri-boot-dari-pengaturan-firmware-efi-melalui-efi-shell) Menghapus Entri Boot dari Pengaturan Firmware EFI (Melalui EFI Shell)
    - [5.2](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#pencadangan-keseluruhan-server-minecraft) Pencadangan Keseluruhan Server Minecraft
    - [5.3](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#penarikan-keseluruhan-berkas-pencadangan) Penarikan Keseluruhan Berkas Pencadangan
-   - [5.4](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#pendorongan-keseluruhan-berkas-server-minecraft) Pendorongan Keseluruhan Berkas Server Minecraft
+   - [5.4](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#pendorongan-keseluruhan-berkas-server-minecraft) Dorong Keseluruhan Berkas Server Minecraft
    - [5.5](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#pemulihan-keseluruhan-server-minecraft) Pemulihan Keseluruhan Server Minecraft
    - [5.6](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#beralih-sesi-terminal) Beralih Sesi Terminal
    - [5.7](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#hapus-alamat-ip-dinamis) Hapus Alamat IP Dinamis
