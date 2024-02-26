@@ -114,7 +114,7 @@
     </details>
 16. Kompilasikan kernel
 
-    - mkinitcpio -p linux
+    - `mkinitcpio -p linux`
 17. Atur kata sandi root
 
     - `passwd`
