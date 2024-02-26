@@ -4,9 +4,9 @@
 
    ||Plug In|Deskripsi|Sumber|
    |:-:|:-:|:-:|:-:|
-   |a|Geyser|Lapisan Kompatibilitas Bedrock Untuk Server|[![GeyserMC Favicon](https://geysermc.org/favicon.ico)](https://geysermc.org/download)|
-   |b|Floodgate|Lapisan Kompatibilitas Bedrock Untuk Manajemen Akun|[![GeyserMC Favicon](https://geysermc.org/favicon.ico)](https://geysermc.org/download)
-   |c|GeyserSkinManager|Lapisan Kompatibilitas Skin Antaredisi|[![SpigotMC Favicon](https://spigotmc.org/favicon.ico)](https://spigotmc.org/resources/88607)|
+   |a|Geyser|Kompatibilitas Bedrock Untuk Server|[![GeyserMC Favicon](https://geysermc.org/favicon.ico)](https://geysermc.org/download)|
+   |b|Floodgate|Kompatibilitas Bedrock Untuk Manajemen Akun|[![GeyserMC Favicon](https://geysermc.org/favicon.ico)](https://geysermc.org/download)
+   |c|GeyserSkinManager|Kompatibilitas Skin Antaredisi|[![SpigotMC Favicon](https://spigotmc.org/favicon.ico)](https://spigotmc.org/resources/88607)|
    |d|VeinMiner|Pemermudah Penambangan|[![SpigotMC Favicon](https://spigotmc.org/favicon.ico)](https://spigotmc.org/resources/12038)|
    |e|Cristichi's Tree Capitator|Pemermudah Perkayuan|[![Bukkit Favicon](https://bukkit.org/favicon.ico)](https://dev.bukkit.org/projects/cristichis-tree-capitator)|
    |f|AntiPopup|Sembunyikan Pesan "Chat messages can't be verified"|[![SpigotMC Favicon](https://spigotmc.org/favicon.ico)](https://spigotmc.org/resources/103782)|
@@ -22,6 +22,7 @@
    |l|Plugin Hide Pro|Sembunyikan Perintah Eksploitatif|[![SpigotMC Favicon](https://spigotmc.org/favicon.ico)](https://spigotmc.org/resources/77112)|
    ||ProtocolLib|Dependensi Untuk (l.)|[![Jenkins Favicon](https://ci.dmulloy2.net/favicon.ico)](https://ci.dmulloy2.net/job/ProtocolLib/lastBuild)|
    |m|Vault|Awalan Nama Pemain & Ekonomi|[![SpigotMC Favicon](https://spigotmc.org/favicon.ico)](https://spigotmc.org/resources/34315)|
+   |n|Throwable Fireballs|Bola Api Dapat Dilempar|[![SpigotMC Favicon](https://spigotmc.org/favicon.ico)](https://spigotmc.org/resources/59566)|
 
 ### Instalasi Perangkat Lunak Server Minecraft
 
