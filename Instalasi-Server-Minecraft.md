@@ -4,8 +4,8 @@
 
    ||Plug In|Deskripsi|Sumber|
    |:-:|:-:|:-:|:-:|
-   |a|Geyser|Kompatibilitas Bedrock Untuk Server|[![GeyserMC Favicon](https://geysermc.org/favicon.ico)](https://geysermc.org/download)|
-   |b|Floodgate|Kompatibilitas Bedrock Untuk Manajemen Akun|[![GeyserMC Favicon](https://geysermc.org/favicon.ico)](https://geysermc.org/download)
+   |a|Geyser|Kompatibilitas Bedrock Untuk Server|[![GeyserMC Favicon](https://geysermc.org/favicon.ico)](https://geysermc.org/download#geyser)|
+   |b|Floodgate|Kompatibilitas Bedrock Untuk Manajemen Akun|[![GeyserMC Favicon](https://geysermc.org/favicon.ico)](https://geysermc.org/download#floodgate)
    |c|GeyserSkinManager|Kompatibilitas Skin Antaredisi|[![SpigotMC Favicon](https://spigotmc.org/favicon.ico)](https://spigotmc.org/resources/88607)|
    |d|VeinMiner|Pemermudah Penambangan|[![SpigotMC Favicon](https://spigotmc.org/favicon.ico)](https://spigotmc.org/resources/12038)|
    |e|Cristichi's Tree Capitator|Pemermudah Perkayuan|[![Bukkit Favicon](https://bukkit.org/favicon.ico)](https://dev.bukkit.org/projects/cristichis-tree-capitator)|
