@@ -525,7 +525,7 @@ Aliases:
 #   MySQL: Player data is stored remotely in a MySQL-compliant database (MySQL, MariaDB, etc.). Use this if you want to share VeinMiner data on multiple servers and have a MySQL server available to use
 
 MetricsEnabled: true
-PerformUpdateChecks: true
+PerformUpdateChecks: false
 
 DefaultActivationStrategy: SNEAK
 DefaultVeinMiningPattern: veinminer:tunnel
