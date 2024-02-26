@@ -275,6 +275,7 @@
 56:     auth-type: online
 111:    max-players: 20
 145:    #default-locale: en_us
+188:    notify-on-new-bedrock-update: true
 ```
 </details>
 <details open>
@@ -286,6 +287,7 @@
 56:     auth-type: floodgate
 111:    max-players: 50000
 145:    default-locale: en_us
+188:    notify-on-new-bedrock-update: false
 ```
 </details>
 
@@ -745,9 +747,11 @@ Aliases:
 ```yml
 100:   show-message-when-using-chest: true
 111:   show-message-again-after-logout: true
+139:   verbose: true
 163:   middle-click: true
 165:   shift-click: true
 169:   shift-right-click: true
+211:   check-for-updates: true
 ```
 </details>
 <details open>
@@ -756,9 +760,11 @@ Aliases:
 ```yml
 100:   show-message-when-using-chest: false
 111:   show-message-again-after-logout: false
+139:   verbose: true
 163:   middle-click: false
 165:   shift-click: false
 169:   shift-right-click: false
+211:   check-for-updates: false
 ```
 </details>
 
