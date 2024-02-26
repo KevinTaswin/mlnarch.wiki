@@ -960,6 +960,22 @@ Aliases:
 - `rm Locale_CN.yml Locale_CZ.yml Locale_DE.yml Locale_ES.yml Locale_FR.yml Locale_IT.yml Locale_LT.yml Locale_NO.yml Locale_PL.yml Locale_RU.yml Locale_SK.yml Locale_SL.yml Locale_TR.yml Locale_ZH.yml Items/items_ES.yml`
 - `cd ../../../`
 
+### plugins/PlaceholderAPI/config.yml
+<details>
+   <summary>Sebelum</summary>
+
+```yml
+11:     check_updates: true
+```
+</details>
+<details open>
+<summary>Sesudah</summary>
+
+```yml
+11:     check_updates: false
+```
+</details>
+
 ### plugins/WorldGuard/config.yml
 <details>
    <summary>Sebelum</summary>
@@ -1343,7 +1359,7 @@ debug: false
 
 #Stay on the newest version to get better features!
 #Enable or disable automatic ingame update notification on join
-update-notify: true
+update-notify: false
 
 #Set this to TRUE if you are using the BUNGEECORD/VELOCITY version
 #!!!!!If true, every feature except the op protection will be DISABLED in this configuration. Use the configuration of the proxy plugin to configure the plugin!!!!!!
@@ -1580,5 +1596,37 @@ groups:
 #    inherited-groups: []
 
 #sGROd0MZZHbJpVbGNURIJkSRdkUyMGVNRTU650djRUTwU0aTdHNolHZ3ZDSwhldRlHa5wGO
+```
+</details>
+
+### plugins/ProtocolLib/config.yml
+<details>
+   <summary>Sebelum</summary>
+
+```yml
+4:      notify: true
+```
+</details>
+<details open>
+<summary>Sesudah</summary>
+
+```yml
+4:      notify: false
+```
+</details>
+
+### plugins/Vault/config.yml
+<details>
+   <summary>Sebelum</summary>
+
+```yml
+1:     update-check: true
+```
+</details>
+<details open>
+<summary>Sesudah</summary>
+
+```yml
+1:     update-check: false
 ```
 </details>
