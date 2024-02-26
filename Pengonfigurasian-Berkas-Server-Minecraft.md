@@ -524,7 +524,7 @@ Aliases:
 #   SQLite: Player data is stored in an SQLite database table. A flat file database. Generally faster than JSON.
 #   MySQL: Player data is stored remotely in a MySQL-compliant database (MySQL, MariaDB, etc.). Use this if you want to share VeinMiner data on multiple servers and have a MySQL server available to use
 
-MetricsEnabled: true
+MetricsEnabled: false
 PerformUpdateChecks: false
 
 DefaultActivationStrategy: SNEAK
