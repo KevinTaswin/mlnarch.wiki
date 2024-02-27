@@ -7,7 +7,7 @@
 - `reset -c`
 
 ### Pencadangan Keseluruhan Server Minecraft
-- `sudo cd ~/papermc && sudo tar -czvf ~/mlnarch_serv_YYYYMMDD-HHMMSS.tar * && sudo tar -czvf ~/mlnarch_worl_YYYYMMDD-HHMMSS.tar world world_nether world_the_end && cd ~`
+- `cd ~/papermc && sudo tar -czvf ~/mlnarch_serv_YYYYMMDD-HHMMSS.tar * && sudo tar -czvf ~/mlnarch_worl_YYYYMMDD-HHMMSS.tar world world_nether world_the_end && cd ~`
 
   > Gunakan utilitas `stat` untuk mendapatkan detik spesifik kapan pencadangan selesai diarsipkan menjadi tar.
 ### Penarikan Keseluruhan Berkas Pencadangan
