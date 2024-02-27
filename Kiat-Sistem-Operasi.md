@@ -18,7 +18,7 @@
 - `scp C:\Users\kevintaswin\Downloads\mlnarch_serv_YYYYMMDD-HHMMSS.tar kevintaswin@192.168.1.253:/home/kevintaswin/`
 ### Pemulihan Keseluruhan Server Minecraft
 
-- `mkdir papermc/`
+- `mkdir papermc`
 - `cd papermc/`
 - `tar -xzvf ../mlnarch_serv_YYYYMMDD-HHMMSS.tar .`
 
