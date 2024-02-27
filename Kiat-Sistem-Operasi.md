@@ -22,7 +22,7 @@
 - `cd papermc/`
 - `tar -xzvf ../mlnarch_serv_YYYYMMDD-HHMMSS.tar .`
 
-atau
+   atau
 - `tar -xzvf ../mlnarch_worl_YYYYMMDD-HHMMSS.tar .`
 ### Beralih Sesi Terminal
 
