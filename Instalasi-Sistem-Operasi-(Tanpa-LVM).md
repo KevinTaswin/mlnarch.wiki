@@ -93,7 +93,7 @@
 
     - `passwd kevintaswin`
 18. Izinkan pengguna baru untuk mengakses perintah istimewa dengan `EDITOR=nano visudo`
-    <details open>
+    <details>
       <summary>Sebelum</summary>
 
       ```
@@ -167,7 +167,7 @@
 
     - `hostnamectl hostname MabarMinecraft`
 5. Ubah bahasa sistem dengan `nano /etc/locale.gen`
-    <details open>
+    <details>
       <summary>Sebelum</summary>
 
       ```
@@ -200,7 +200,7 @@
     - `swapon -a`
     - `free -m`
 10. Sepenuhnya matikan logging Journald dengan `nano /etc/systemd/journald.conf`
-    <details open>
+    <details>
       <summary>Sebelum</summary>
 
       ```
