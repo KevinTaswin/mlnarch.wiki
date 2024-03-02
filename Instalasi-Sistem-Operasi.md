@@ -20,7 +20,7 @@
 
    - `n` untuk memilih nomor partisi yang ingin dikonfigurasi
    - `5` nomor partisi dipilih
-   - Tekan Enter dua kali untuk mengonfirmasi Sektor Pertama dan Sektor Terakhir
+   - Tekan `Enter` dua kali untuk mengonfirmasi Sektor Pertama dan Sektor Terakhir
    - `t` untuk mengubah tipe berkas sistem
    - `5` untuk mengubah tipe berkas sistem untuk partisi nomor 5
    - `44` untuk memilih tipe berkas sistem LVM
@@ -48,7 +48,7 @@
    - `mkdir /mnt/etc`
    - `genfstab -U -p /mnt >> /mnt/etc/fstab`
 8. Hanya unduh paket satu per satu dengan `nano /etc/pacman.conf`
-    <details open>
+    <details>
       <summary>Sebelum</summary>
 
       ```
@@ -73,14 +73,14 @@
     - `pacman -S linux linux-headers nano sudo openssh lvm2 grub efibootmgr tmux jre-openjdk-headless`
 
       > Kiat: Jika dirasa kecepatan unduh lambat, coba pisahkan instalasi dua paket terakhir di atas. Berikut ini daftar paket opsional:
-      > - Deteksi sistem operasi lain di GRUB bootloader: `dosfstools`, `mtools`, `os-prober`
+      > - Deteksi sistem operasi lain pada pemuat boot GRUB: `dosfstools`, `mtools`, `os-prober`
       > - Buat WLAN untuk bekerja: `linux-firmware`
       > - Lainnya: `intel-ucode`, `base-devel`, `git`
 12. Beralih Terminal ke sistem yang baru diinstal
 
     - `arch-chroot /mnt`
 13. Izinkan mengakses root melalui OpenSSH dengan `nano /etc/ssh/sshd_config`
-    <details open>
+    <details>
       <summary>Sebelum</summary>
 
       ```
@@ -98,7 +98,7 @@
 
     - `systemctl enable sshd`
 15. Tambahkan modul LVM dengan `nano /etc/mkinitcpio.conf`
-    <details open>
+    <details>
       <summary>Sebelum</summary>
 
       ```
@@ -125,7 +125,7 @@
 
     - `passwd kevintaswin`
 20. Izinkan pengguna baru untuk mengakses perintah istimewa dengan `EDITOR=nano visudo`
-    <details open>
+    <details>
       <summary>Sebelum</summary>
 
       ```
@@ -139,7 +139,7 @@
       108:  %wheel ALL=(ALL:ALL) ALL
       ```
     </details>
-21. Buat folder dan pasang EFI
+21. Buat folder dan pasang volume EFI
 
     - `mkdir /boot/EFI`
     - `mount /dev/sda1 /boot/EFI`
@@ -147,7 +147,7 @@
 
     - `grub-install --target=x86_64-efi --bootloader-id="Arch Linux" --recheck`
 23. Instankan proses hitung mundur dengan `nano /etc/default/grub`
-    <details open>
+    <details>
       <summary>Sebelum</summary>
 
       ```
@@ -199,7 +199,7 @@
 
     - `hostnamectl hostname MabarMinecraft`
 5. Ubah bahasa sistem dengan `nano /etc/locale.gen`
-    <details open>
+    <details>
       <summary>Sebelum</summary>
 
       ```
