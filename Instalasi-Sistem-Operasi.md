@@ -68,10 +68,7 @@
 10. Mulai mengunduh dan menginstal sistem seminimum mungkin
 
     - `pacstrap -i /mnt base`
-11. Beralih Terminal ke sistem yang baru diinstal
-
-    - `arch-chroot /mnt`
-12. Instal paket penunjang
+11. Instal paket penunjang
 
     - `pacman -S linux linux-headers nano sudo openssh lvm2 grub efibootmgr tmux jre-openjdk-headless`
 
@@ -79,6 +76,9 @@
       > - Deteksi sistem operasi lain di GRUB bootloader: `dosfstools`, `mtools`, `os-prober`
       > - Buat WLAN untuk bekerja: `linux-firmware`
       > - Lainnya: `intel-ucode`, `base-devel`, `git`
+12. Beralih Terminal ke sistem yang baru diinstal
+
+    - `arch-chroot /mnt`
 13. Izinkan mengakses root melalui OpenSSH dengan `nano /etc/ssh/sshd_config`
     <details open>
       <summary>Sebelum</summary>
