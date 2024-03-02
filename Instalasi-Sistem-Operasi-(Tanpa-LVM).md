@@ -227,3 +227,5 @@
 9. Otomatis mulai layanan kecepatan kipas selalu maksimum saat penyalaan mesin
 
     - `systemctl enable --now setfanspeed.service`
+
+      > Kiat: Penyimpanan tersisa sejumlah 10,324 Byte per 2 Maret 2024.
