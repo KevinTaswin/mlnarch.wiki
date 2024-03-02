@@ -230,9 +230,10 @@
 6. Terapkan perubahan bahasa sekarang juga
 
     - `locale-gen`
-7. Ubah zona waktu sistem
+7. Ubah zona waktu sistem dan aktifkan sinkronisasi NTP
 
     - `timedatectl set-timezone Asia/Jakarta`
+    - `timedatectl set-ntp true`
 8. Hapus berkas penginstal paket tidak terpakai
 
     - `pacman -Scc`
