@@ -154,9 +154,9 @@
     </details>
 
 23. Periksa pemakaian penyimpanan sistem setelah dikonfigurasi:
-    - `df --output=source,size,used,avail,pcent | awk 'NR>1 {print $1, $2, $3, $4, $5}`
+    - `df -B1`
 
-      > Kiat: Terpakai sejumlah 1,283,976 Byte per 2 Maret 2024.
+      > Kiat: Terpakai sejumlah 7,057,408 Byte per 3 Maret 2024.
 
 23. Mulai ulang sepenuhnya ke sistem operasi Arch Linux yang baru saja dikonfigurasi
 
@@ -233,6 +233,6 @@
 
     - `systemctl enable --now setfanspeed.service`
 
-      > Kiat: Penyimpanan tersisa sejumlah 10,324 Byte per 2 Maret 2024 sebelum dimatikan daya.
+      > Kiat: Penyimpanan tersisa sejumlah 6,934,528 Byte per 3 Maret 2024 sebelum dimatikan daya.
 
-      > Kiat: Penyimpanan tersisa sejumlah 10,316 Byte per 2 Maret 2024 setelah dihidupkan kembali.
+      > Kiat: Penyimpanan tersisa sejumlah 6,926,336 Byte per 3 Maret 2024 setelah dihidupkan kembali.
