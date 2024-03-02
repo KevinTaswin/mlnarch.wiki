@@ -54,14 +54,19 @@
 9. Mulai mengunduh dan menginstal sistem seminimum mungkin
 
     - `pacstrap -i /mnt base`
-10. Instal paket penunjang
+10. Instal paket penunjang secara satu per satu
 
     - `pacman -S git github-cli linux linux-headers grub sudo openssh nano tmux efibootmgr`
 
-      > Kiat: Berikut ini daftar paket opsional:
-      > - Deteksi sistem operasi lain pada pemuat boot GRUB: `dosfstools`, `mtools`, `os-prober`
-      > - Buat WLAN untuk bekerja: `linux-firmware`
-      > - Lainnya: `intel-ucode`, `base-devel`, `git`
+      > Kiat: Agar dapat benar-benar menginstal paket-paket di atas pada situasi penyimapan yang sesempit dan seoptimal ini; Maka jalankanlah perintah-perintah di bawah ini setiap kali berhasil menginstal satu paket:
+      > - `arch-chroot /mnt`
+      > - `pacman -Scc`
+      > - `Enter` dua kali untuk mengonfirmasi penghapusan cache
+      > - `exit`
+
+      > Kiat: Penyimpanan tersisa sejumlah 21,112 Byte per 2 Maret 2024 setelah paket diinstal satu per satu dengan hati-hati.
+
+
 11. Beralih Terminal ke sistem yang baru diinstal
 
     - `arch-chroot /mnt`
