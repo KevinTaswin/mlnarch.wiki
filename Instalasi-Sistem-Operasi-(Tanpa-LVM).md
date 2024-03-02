@@ -64,7 +64,7 @@
       > - `Enter` dua kali untuk mengonfirmasi penghapusan cache
       > - `exit`
 
-      > Kiat: Penyimpanan tersisa sejumlah 21,112 Byte per 2 Maret 2024 setelah paket diinstal satu per satu dengan hati-hati.
+      > Kiat: Penyimpanan tersisa sejumlah 21,112 Byte (mungkin blocks; tidak tahu. Karena tidak menggunakan `df -B1`) per 3 Maret 2024 setelah paket diinstal satu per satu dengan hati-hati.
 
 
 11. Beralih Terminal ke sistem yang baru diinstal
