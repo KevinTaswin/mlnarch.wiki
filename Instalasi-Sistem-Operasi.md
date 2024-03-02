@@ -164,7 +164,22 @@
 24. Finalisasikan pembuatan GRUB
 
     - `grub-mkconfig -o /boot/grub/grub.cfg`
-25. Mulai ulang sepenuhnya ke sistem operasi Arch Linux yang baru saja dikonfigurasi
+25. Sepenuhnya nonaktifkan logging Journald dengan `nano /etc/systemd/journald.conf`
+    <details>
+      <summary>Sebelum</summary>
+
+      ```
+      20:  Storage=auto
+      ```
+    </details>
+    <details open>
+      <summary>Sesudah</summary>
+
+      ```
+      20:  Storage=none
+      ```
+    </details>
+26. Mulai ulang sepenuhnya ke sistem operasi Arch Linux yang baru saja dikonfigurasi
 
     - `exit`
     - `umount -a`
@@ -192,9 +207,8 @@
 2. Terapkan alamat IP statik sekarang juga dan otomatis saat penyalaan mesin
 
     - `systemctl enable --now systemd-networkd`
-3. Uji koneksi internet
 
-    - `ping -c 3 google.com`
+       > Kiat: Uji koneksi dengan `ping -c 3 google.com`.
 4. Ubah nama host sistem
 
     - `hostnamectl hostname MabarMinecraft`
@@ -231,22 +245,7 @@
     - `mount -a`
     - `swapon -a`
     - `free -m`
-10. Sepenuhnya matikan logging Journald dengan `nano /etc/systemd/journald.conf`
-    <details open>
-      <summary>Sebelum</summary>
-
-      ```
-      20:  Storage=auto
-      ```
-    </details>
-    <details open>
-      <summary>Sesudah</summary>
-
-      ```
-      20:  Storage=none
-      ```
-    </details>
-11. Atur layanan kecepatan kipas selalu maksimum setiap saat
+10. Atur layanan kecepatan kipas selalu maksimum setiap saat
 
     - `nano /usr/lib/systemd/system/setfanspeed.service`
 
@@ -262,6 +261,6 @@
         [Install]
         WantedBy=multi-user.target
         ```
-12. Otomatis mulai layanan kecepatan kipas selalu maksimum saat penyalaan mesin
+11. Otomatis mulai layanan kecepatan kipas selalu maksimum saat penyalaan mesin
 
     - `systemctl enable --now setfanspeed.service`
