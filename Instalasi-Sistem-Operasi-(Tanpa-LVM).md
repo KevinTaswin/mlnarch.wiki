@@ -149,7 +149,7 @@
     </details>
 
 23. Periksa pemakaian penyimpanan sistem setelah dikonfigurasi:
-    - `df --output=source,size,used,avail,pcent | awk 'NR>1 {print $1, $2, $3, $4, $5}'
+    - `df --output=source,size,used,avail,pcent | awk 'NR>1 {print $1, $2, $3, $4, $5}`
 
       > Kiat: Terpakai 1,283,976 KB per 2 Maret 2024.
 
