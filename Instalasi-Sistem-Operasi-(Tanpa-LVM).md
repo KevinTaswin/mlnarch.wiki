@@ -160,7 +160,7 @@
     - `reboot`
 
 ### Pascainstalasi
-1. Setel alamat IP statik Ethernet
+1. Harap login sebagai `root` terlebih dahulu kemudian setel alamat IP statik Ethernet
 
     - `nano /etc/resolv.conf`
 
