@@ -204,9 +204,10 @@
 6. Terapkan perubahan bahasa sekarang juga
 
     - `locale-gen`
-7. Ubah zona waktu sistem
+7. Ubah zona waktu sistem dan aktifkan sinkronisasi NTP
 
     - `timedatectl set-timezone Asia/Jakarta`
+    - `timedatectl set-ntp true`
 8. Atur layanan kecepatan kipas selalu maksimum setiap saat
 
     - `nano /usr/lib/systemd/system/setfanspeed.service`
