@@ -29,11 +29,11 @@
 
    - `mount /dev/sda5 /mnt`
    - `mkdir /mnt/home`
-7. Buat Tabel Berkas Sistem
+6. Buat Tabel Berkas Sistem
 
    - `mkdir /mnt/etc`
    - `genfstab -U -p /mnt >> /mnt/etc/fstab`
-8. Hanya unduh paket satu per satu dengan `nano /etc/pacman.conf`
+7. Hanya unduh paket satu per satu dengan `nano /etc/pacman.conf`
     <details>
       <summary>Sebelum</summary>
 
@@ -48,13 +48,13 @@
       37:  ParallelDownloads = 1
       ```
     </details>
-9. Pastikan internet terhubung
+8. Pastikan internet terhubung
 
     - `ping -c 3 google.com`
-10. Mulai mengunduh dan menginstal sistem seminimum mungkin
+9. Mulai mengunduh dan menginstal sistem seminimum mungkin
 
     - `pacstrap -i /mnt base`
-11. Instal paket penunjang
+10. Instal paket penunjang
 
     - `pacman -S git github-cli linux linux-headers grub sudo openssh nano tmux efibootmgr`
 
@@ -62,10 +62,10 @@
       > - Deteksi sistem operasi lain pada pemuat boot GRUB: `dosfstools`, `mtools`, `os-prober`
       > - Buat WLAN untuk bekerja: `linux-firmware`
       > - Lainnya: `intel-ucode`, `base-devel`, `git`
-12. Beralih Terminal ke sistem yang baru diinstal
+11. Beralih Terminal ke sistem yang baru diinstal
 
     - `arch-chroot /mnt`
-13. Izinkan mengakses root melalui OpenSSH dengan `nano /etc/ssh/sshd_config`
+12. Izinkan mengakses root melalui OpenSSH dengan `nano /etc/ssh/sshd_config`
     <details>
       <summary>Sebelum</summary>
 
@@ -80,19 +80,19 @@
       33:  PermitRootLogin yes
       ```
     </details>
-14. Otomatis mulai OpenSSH saat penyalaan mesin
+13. Otomatis mulai OpenSSH saat penyalaan mesin
 
     - `systemctl enable sshd`
-15. Atur kata sandi root
+14. Atur kata sandi root
 
     - `passwd`
-16. Buat pengguna baru non root
+15. Buat pengguna baru non root
 
     - `useradd -m -g users -G wheel kevintaswin`
-17. Atur kata sandi untuk pengguna baru
+16. Atur kata sandi untuk pengguna baru
 
     - `passwd kevintaswin`
-18. Izinkan pengguna baru untuk mengakses perintah istimewa dengan `EDITOR=nano visudo`
+17. Izinkan pengguna baru untuk mengakses perintah istimewa dengan `EDITOR=nano visudo`
     <details>
       <summary>Sebelum</summary>
 
@@ -107,14 +107,14 @@
       108:  %wheel ALL=(ALL:ALL) ALL
       ```
     </details>
-19. Buat folder dan pasang volume EFI
+18. Buat folder dan pasang volume EFI
 
     - `mkdir /boot/EFI`
     - `mount /dev/sda1 /boot/EFI`
-20. Instal pemuat boot berbasis EFI
+19. Instal pemuat boot berbasis EFI
 
     - `grub-install --target=x86_64-efi --bootloader-id="Arch Linux" --recheck`
-21. Instankan proses hitung mundur dengan `nano /etc/default/grub`
+20. Instankan proses hitung mundur dengan `nano /etc/default/grub`
     <details>
       <summary>Sebelum</summary>
 
@@ -129,10 +129,26 @@
       4:  GRUB_TIMEOUT=0
       ```
     </details>
-24. Finalisasikan pembuatan GRUB
+21. Finalisasikan pembuatan GRUB
 
     - `grub-mkconfig -o /boot/grub/grub.cfg`
-25. Mulai ulang sepenuhnya ke sistem operasi Arch Linux yang baru saja dikonfigurasi
+22. Sepenuhnya nonaktifkan logging Journald dengan `nano /etc/systemd/journald.conf`
+    <details>
+      <summary>Sebelum</summary>
+
+      ```
+      20:  Storage=auto
+      ```
+    </details>
+    <details open>
+      <summary>Sesudah</summary>
+
+      ```
+      20:  Storage=none
+      ```
+    </details>
+
+23. Mulai ulang sepenuhnya ke sistem operasi Arch Linux yang baru saja dikonfigurasi
 
     - `exit`
     - `umount -a`
@@ -160,9 +176,8 @@
 2. Terapkan alamat IP statik sekarang juga dan otomatis saat penyalaan mesin
 
     - `systemctl enable --now systemd-networkd`
-3. Uji koneksi internet
 
-    - `ping -c 3 google.com`
+       > Kiat: Uji koneksi dengan `ping -c 3 google.com`.
 4. Ubah nama host sistem
 
     - `hostnamectl hostname MabarMinecraft`
@@ -187,34 +202,7 @@
 7. Ubah zona waktu sistem
 
     - `timedatectl set-timezone Asia/Jakarta`
-8. Hapus berkas penginstal paket tidak terpakai
-
-    - `pacman -Scc`
-9. Buat virtual memori sebesar 26 GB
-
-    - `dd if=/dev/zero of=/swapfile bs=1M count=25296 status=progress`
-    - `chmod 600 /swapfile`
-    - `mkswap /swapfile`
-    - `echo '/swapfile none swap sw 0 0' | tee -a /etc/fstab`
-    - `mount -a`
-    - `swapon -a`
-    - `free -m`
-10. Sepenuhnya matikan logging Journald dengan `nano /etc/systemd/journald.conf`
-    <details>
-      <summary>Sebelum</summary>
-
-      ```
-      20:  Storage=auto
-      ```
-    </details>
-    <details open>
-      <summary>Sesudah</summary>
-
-      ```
-      20:  Storage=none
-      ```
-    </details>
-11. Atur layanan kecepatan kipas selalu maksimum setiap saat
+8. Atur layanan kecepatan kipas selalu maksimum setiap saat
 
     - `nano /usr/lib/systemd/system/setfanspeed.service`
 
@@ -230,6 +218,6 @@
         [Install]
         WantedBy=multi-user.target
         ```
-12. Otomatis mulai layanan kecepatan kipas selalu maksimum saat penyalaan mesin
+9. Otomatis mulai layanan kecepatan kipas selalu maksimum saat penyalaan mesin
 
     - `systemctl enable --now setfanspeed.service`
