@@ -229,4 +229,5 @@
     - `systemctl enable --now setfanspeed.service`
 
       > Kiat: Penyimpanan tersisa sejumlah 10,324 Byte per 2 Maret 2024 sebelum dimatikan daya.
+
       > Kiat: Penyimpanan tersisa sejumlah 10,316 Byte per 2 Maret 2024 setelah dihidupkan kembali.
