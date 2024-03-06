@@ -151,6 +151,7 @@
     - `rm /var/log/lastlog && ln -s /dev/null /var/log/lastlog`
     - `ln -s /dev/null /var/log/utmp`
     - `rm /var/log/wtmp && ln -s /dev/null /var/log/wtmp`
+
       > Rujukan: https://serverfault.com/a/1123625
 
 24. Bersihkan histori perintah dan periksa pemakaian penyimpanan sistem setelah dikonfigurasi:
