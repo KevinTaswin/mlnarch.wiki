@@ -60,7 +60,7 @@
       > - `rm /var/log/pacman.log`
       > - `exit`
 
-      > Kiat: Penyimpanan tersisa sejumlah 21,622,784 Byte per 6 Maret 2024 setelah paket diinstal satu per satu dengan hati-hati.
+      > Kiat: Penyimpanan tersisa sejumlah 21,618,688 Byte per 7 Maret 2024 setelah paket diinstal satu per satu dengan hati-hati.
 
 
 11. Beralih Terminal ke sistem yang baru diinstal
@@ -148,7 +148,7 @@
 22. Bersihkan berkas log pacman dan cegah pembuatan berkas-berkas log oleh lastlogin dan journald:
     - `rm /var/log/pacman.log`
     - `rm /var/log/btmp && ln -s /dev/null /var/log/btmp`
-    - `rm /var/log/btmp && ln -s /dev/null /var/log/lastlog`
+    - `rm /var/log/lastlog && ln -s /dev/null /var/log/lastlog`
     - `ln -s /dev/null /var/log/utmp`
     - `rm /var/log/wtmp && ln -s /dev/null /var/log/wtmp`
       > Rujukan: https://serverfault.com/a/1123625
@@ -157,7 +157,7 @@
     - `history -c && history -w`
     - `df -B1`
 
-      > Kiat: Terpakai sejumlah 1,329,262,592 Byte per 6 Maret 2024.
+      > Kiat: Terpakai sejumlah 1,329,262,592 Byte per 7 Maret 2024.
 
 25. Mulai ulang sepenuhnya ke sistem operasi Arch Linux yang baru saja dikonfigurasi
 
@@ -234,6 +234,6 @@
 
     - `systemctl enable --now setfanspeed.service`
 
-      > Kiat: Terpakai sejumlah 1,332,363,264 Byte per 6 Maret 2024 sebelum dimatikan daya.
+      > Kiat: Terpakai sejumlah 1,332,363,264 Byte per 7 Maret 2024 sebelum dimatikan daya.
 
-      > Kiat: Terpakai sejumlah 1,332,367,360 Byte per 6 Maret 2024 setelah dihidupkan kembali; baik sekali maupun seterusnya. Tidak akan membesar. Dengan mengingat selalu menjalankan perintah `history -c && history -w && df -B1`.
+      > Kiat: Terpakai sejumlah 1,332,367,360 Byte per 7 Maret 2024 setelah dihidupkan kembali; baik sekali maupun seterusnya. Tidak akan membesar. Dengan mengingat selalu menjalankan perintah `history -c && history -w && df -B1`.
