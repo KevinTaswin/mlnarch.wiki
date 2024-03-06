@@ -3,7 +3,7 @@
 
 ### Instalasi
 1. Mulai ulang perangkat ke ISO Arch Linux. Tunggu sampai sepenuhnya masuk ke Terminal
-2. `lsblk` untuk mendapatkan daftar penyimpanan terhubung
+2. `lsblk` untuk mendapatkan daftar penyimpanan terhubung. Hapus bersih tabel partisi penyimpanan saat ini dengan `wipefs -a /dev/sda`.
 3. `cfdisk` untuk mengonfigurasi penyimpanan terpasang. Pilih label `gpt` kemudian buat 4 partisi sebagai berikut:
 
    - 33M (/dev/sda1)
