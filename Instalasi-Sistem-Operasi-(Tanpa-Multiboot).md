@@ -23,7 +23,7 @@
    - `mkdir -p /mnt/boot/efi`
    - `mkdir -p /mnt/home`
    - `mount /dev/sda1 /mnt/boot/efi`
-   - `mount /dev/sda4 /mnt/boot/efi`
+   - `mount /dev/sda4 /mnt/home`
 6. Buat Tabel Berkas Sistem
 
    - `mkdir /mnt/etc`
