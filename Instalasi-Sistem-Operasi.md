@@ -237,7 +237,7 @@
 8. Hapus berkas penginstal paket tidak terpakai
 
     - `pacman -Scc`
-9. Buat virtual memori sebesar 26 GB
+9. Buat memori virtual sebesar 26 GB
 
     - `dd if=/dev/zero of=/swapfile bs=1M count=25296 status=progress`
     - `chmod 600 /swapfile`
