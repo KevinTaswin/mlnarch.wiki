@@ -155,10 +155,9 @@
       > Rujukan: https://serverfault.com/a/1123625
 
 24. Bersihkan histori perintah dan periksa pemakaian penyimpanan sistem setelah dikonfigurasi:
-    - `history -c && history -w`
-    - `df -B1`
+    - `history -c && history -w && df -B1`
 
-      > Kiat: Terpakai sejumlah 1,329,262,592 Byte per 7 Maret 2024.
+      > Kiat: Penyimpanan tersisa sejumlah 7,077,888 Byte per 7 Maret 2024.
 
 25. Mulai ulang sepenuhnya ke sistem operasi Arch Linux yang baru saja dikonfigurasi
 
@@ -192,7 +191,7 @@
        > Kiat: Uji koneksi dengan `ping -c 3 google.com`.
 4. Ubah nama host sistem
 
-    - `hostnamectl hostname MabarMinecraft`
+    - `hostnamectl hostname ketanmc`
 5. Ubah bahasa sistem dengan `nano /etc/locale.gen`
     <details>
       <summary>Sebelum</summary>
@@ -235,6 +234,6 @@
 
     - `systemctl enable --now setfanspeed.service`
 
-      > Kiat: Terpakai sejumlah 1,332,363,264 Byte per 7 Maret 2024 sebelum dimatikan daya.
+      > Kiat: Penyimpanan tersisa sejumlah 3,977,216 Byte per 7 Maret 2024 sebelum dimatikan daya.
 
-      > Kiat: Terpakai sejumlah 1,332,367,360 Byte per 7 Maret 2024 setelah dihidupkan kembali; baik sekali maupun seterusnya. Tidak akan membesar. Dengan mengingat selalu menjalankan perintah `history -c && history -w && df -B1`.
+      > Kiat: Penyimpanan tersisa sejumlah 3,973,120 Byte per 7 Maret 2024 setelah dihidupkan kembali; baik sekali maupun seterusnya. Tidak akan membesar. Dengan mengingat selalu menjalankan perintah `history -c && history -w && df -B1`.
