@@ -60,7 +60,7 @@
       > - `rm /var/log/pacman.log`
       > - `exit`
 
-      > Kiat: Penyimpanan tersisa sejumlah 21,676,032 Byte per 6 Maret 2024 setelah paket diinstal satu per satu dengan hati-hati.
+      > Kiat: Penyimpanan tersisa sejumlah 21,622,784 Byte per 6 Maret 2024 setelah paket diinstal satu per satu dengan hati-hati.
 
 
 11. Beralih Terminal ke sistem yang baru diinstal
