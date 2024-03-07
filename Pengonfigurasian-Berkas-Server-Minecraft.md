@@ -282,7 +282,7 @@
 <summary>Sesudah</summary>
 
 ```yml
-29:     server-name: "Molenaise04"
+29:     server-name: "Ketan"
 32:     compression-level: -1
 56:     auth-type: floodgate
 111:    max-players: 50000
@@ -914,7 +914,7 @@ Aliases:
     PlayerName: '[prefix]&f[playerDisplayName] '
     Header:
       '1':
-      - '&b&lMolenaise04'
+      - '&b&Ketant'
       - ''
       - '&7Online: &e%server_online%&f/&e%server_max_players%'
       - ''
