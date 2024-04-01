@@ -98,7 +98,6 @@
       3:   governor=`performance`
       7:   min_freq="2600Mhz"
       8:   max_freq="2600MHz"
-
       ```
     </details>
 15. Otomatis mulai cpupower saat penyalaan mesin
