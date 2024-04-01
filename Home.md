@@ -24,3 +24,13 @@ Lihat sebelah kanan laman ini.
    - `mv /tmp/world_nether/ .`
    - `mv /tmp/world_the_end/ .`
    > Kiat: Sesuaikan dengan kondisi.
+
+4. Templat perilisan
+|File Name|Total Unpacked* Size|MD5 Hash|
+|:-:|:-:|:-:|
+|| MiB ( bytes)||
+|| MiB ( bytes)||
+|| MiB ( bytes)||
+|| MiB ( bytes)||
+
+*) excl. LICENSE
