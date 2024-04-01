@@ -60,7 +60,7 @@
 - `df -BM`
 ### Tampilkan Ukuran Total Direktori Saat Ini
 
-- `du -sh --block-size=M`
+- `du -sb`
 ### Prioritaskan Proses Java
 
 - `top`
