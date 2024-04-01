@@ -20,7 +20,6 @@ Lihat sebelah kanan laman ini.
    - `mv world/ /tmp/`
    - `mv world_nether/ /tmp/`
    - `mv world_the_end/ /tmp/`
-
    - `mv /tmp/world/ .`
    - `mv /tmp/world_nether/ .`
    - `mv /tmp/world_the_end/ .`
