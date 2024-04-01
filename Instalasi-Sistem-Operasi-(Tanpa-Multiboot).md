@@ -8,7 +8,7 @@
 
    - 33M (/dev/sda1)
    - 1420M (/dev/sda2)
-   - 512M (/dev/sda3)
+   - 384M (/dev/sda3)
    - 117.8G (/dev/sda4)
 4. Format partisi dan setel memori virtual
 
