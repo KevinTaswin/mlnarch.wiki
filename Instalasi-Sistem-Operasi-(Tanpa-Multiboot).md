@@ -9,7 +9,7 @@
    - 33M (/dev/sda1)
    - 1420M (/dev/sda2)
    - 384M (/dev/sda3)
-   - 117.8G (/dev/sda4)
+   - 117.4G (/dev/sda4)
 4. Format partisi dan setel memori virtual
 
    - `mkfs.fat -F 32 /dev/sda1`
