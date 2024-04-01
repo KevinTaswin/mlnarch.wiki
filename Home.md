@@ -26,6 +26,7 @@ Lihat sebelah kanan laman ini.
    > Kiat: Sesuaikan dengan kondisi.
 
 4. Templat perilisan
+
 |File Name|Total Unpacked* Size|MD5 Hash|
 |:-:|:-:|:-:|
 || MiB ( bytes)||
