@@ -179,7 +179,7 @@
 25. Bersihkan histori perintah dan periksa pemakaian penyimpanan sistem setelah dikonfigurasi:
     - `history -c && history -w && df -B1`
 
-      > Kiat: Penyimpanan tersisa sejumlah 7,036,928 Byte per 7 Maret 2024.
+      > Kiat: Penyimpanan tersisa sejumlah 7,081,984 Byte per 2 April 2024.
 
 26. Mulai ulang sepenuhnya ke sistem operasi Arch Linux yang baru saja dikonfigurasi
 
@@ -256,6 +256,6 @@
 
     - `systemctl enable --now setfanspeed.service`
 
-      > Kiat: Penyimpanan tersisa sejumlah 3,936,256 Byte per 7 Maret 2024 sebelum dimatikan daya.
+      > Kiat: Penyimpanan tersisa sejumlah 3,981,312 Byte per 2 April 2024 sebelum dimatikan daya.
 
-      > Kiat: Penyimpanan tersisa sejumlah 3,932,160 Byte per 7 Maret 2024 setelah dihidupkan kembali; baik sekali maupun seterusnya. Tidak akan membesar. Dengan mengingat selalu menjalankan perintah `history -c && history -w && df -B1`.
+      > Kiat: Penyimpanan tersisa sejumlah 3,977,216 Byte per 2 April 2024 setelah dihidupkan kembali; baik sekali maupun seterusnya. Tidak akan membesar. Dengan mengingat selalu menjalankan perintah `history -c && history -w && df -B1`.
