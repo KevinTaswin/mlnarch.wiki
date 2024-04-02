@@ -6,21 +6,24 @@
 2. `lsblk` untuk mendapatkan daftar penyimpanan terhubung. Hapus bersih tabel partisi penyimpanan saat ini dengan `wipefs -a /dev/sda`.
 3. `cfdisk` untuk mengonfigurasi penyimpanan terpasang. Pilih label `gpt` kemudian buat 4 partisi sebagai berikut:
 
-   - 1420M (/dev/sda1)
-   - 384M (/dev/sda2)
-   - 117.5G (/dev/sda3)
+   - 33M (/dev/sda1)
+   - 1420M (/dev/sda2)
+   - 384M (/dev/sda3)
+   - 117.5G (/dev/sda4)
 4. Format partisi dan setel memori virtual
 
-   - `mkfs.ext4 /dev/sda1`
-   - `mkfs.ext4 /dev/sda3`
-   - `mkswap /dev/sda2`
-   - `swapon /dev/sda2`
+   - `mkfs.fat -F 32 /dev/sda1`
+   - `mkfs.ext4 /dev/sda2`
+   - `mkfs.ext4 /dev/sda4`
+   - `mkswap /dev/sda3`
+   - `swapon /dev/sda3`
 5. Pasang partisi
 
-   - `mount /dev/sda1 /mnt`
+   - `mount /dev/sda2 /mnt`
    - `mkdir -p /mnt/boot/efi`
    - `mkdir -p /mnt/home`
-   - `mount /dev/sda3 /mnt/home`
+   - `mount /dev/sda1 /mnt/boot/efi`
+   - `mount /dev/sda4 /mnt/home`
 6. Buat Tabel Berkas Sistem
 
    - `mkdir /mnt/etc`
@@ -57,7 +60,7 @@
       > - `rm /var/log/pacman.log`
       > - `history -c && history -w && exit`
 
-      > Kiat: Penyimpanan tersisa sejumlah 22,704,128 Byte per 1 April 2024 setelah paket diinstal satu per satu dengan hati-hati.
+      > Kiat: Penyimpanan tersisa sejumlah 21,721,088 Byte per 2 April 2024 setelah paket diinstal satu per satu dengan hati-hati.
 
 
 11. Beralih Terminal ke sistem yang baru diinstal
