@@ -29,36 +29,36 @@
    - [3.2](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Server-Minecraft#instalasi-perangkat-lunak-server-minecraft) Instalasi Perangkat Lunak Server Minecraft
 
 - [Pengonfigurasian Berkas Server Minecraft](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft)
-   - [4.1](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#papermcserverproperties) papermc/server.properties]
-   - [4.2](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#papermcwhitelistjson) papermc/whitelist.json]
-   - [4.3](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#configpaper-globalyml) config/paper-global.yml]
-   - [4.4](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#mulai-server-dan-berikan-akses-op-sementara) Mulai Server dan Berikan Akses OP Sementara]
-   - [4.5](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsgeyser-spigotconfigyml) plugins/Geyser-Spigot/config.yml]
-   - [4.6](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsfloodgateconfigyml) plugins/floodgate/config.yml]
-   - [4.7](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsgeyserskinmanagerconfigyml) plugins/GeyserSkinManager/config.yml]
-   - [4.8](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsveinminerconfigyml) plugins/VeinMiner/config.yml]
-   - [4.9](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginscristreecapitatorconfigyml) plugins/CrisTreeCapitator/config.yml]
-   - [4.10](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginschestsortconfigyml) plugins/ChestSort/config.yml]
-   - [4.11](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginscmiconfigyml) plugins/CMI/config.yml]
-   - [4.12](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginscmisettingsaliasyml) plugins/CMI/Settings/Alias.yml]
-   - [4.13](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginscmisettingschatyml) plugins/CMI/Settings/Chat.yml]
-   - [4.14](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginscmisettingshomesyml) plugins/CMI/Settings/Homes.yml]
-   - [4.15](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginscmisettingstablistyml) plugins/CMI/Settings/TabList.yml]
-   - [4.16](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginscmisettingstablistyml-baris-32-44) plugins/CMI/Settings/TabList.yml (Baris 32-44)]
-   - [4.17](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#hapus-terjemahan-cmi-tidak-terpakai) Hapus Terjemahan CMI Tidak Terpakai]
-   - [4.18](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginscmilibconfigyml) plugins/CMILib/config.yml]
-   - [4.19](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#hapus-terjemahan-cmilib-tidak-terpakai) Hapus Terjemahan CMILib Tidak Terpakai]
-   - [4.20](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsplaceholderapiconfigyml) plugins/PlaceholderAPI/config.yml]
-   - [4.21](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsworldguardconfigyml) plugins/WorldGuard/config.yml]
-   - [4.22](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsopenloginconfigyml) plugins/OpeNLogin/config.yml]
-   - [4.23](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsworldeditconfigyml) plugins/WorldEdit/config.yml]
-   - [4.24](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#mulai-server-dan-tunggu-nlogin-membuat-berkas-konfigurasinya) Mulai Server dan Tunggu NLogin Membuat Berkas Konfigurasinya]
-   - [4.25](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsnloginconfigyml) plugins/nLogin/config.yml]
-   - [4.26](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#cabut-akses-op-sementara) Cabut Akses OP Sementara]
-   - [4.27](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#perizinan-dan-pemberbolehan-perilaku-dan-perintah) Perizinan dan Pemberbolehan Perilaku dan Perintah]
-   - [4.28](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginspl-hide-proconfigyml) plugins/Pl-Hide-Pro/config.yml]
-   - [4.29](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsprotocollibconfigyml) plugins/ProtocolLib/config.yml]
-   - [4.30](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsvaultconfigyml) plugins/Vault/config.yml]
+   - [4.1](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#papermcserverproperties) papermc/server.properties
+   - [4.2](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#papermcwhitelistjson) papermc/whitelist.json
+   - [4.3](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#configpaper-globalyml) config/paper-global.yml
+   - [4.4](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#mulai-server-dan-berikan-akses-op-sementara) Mulai Server dan Berikan Akses OP Sementara
+   - [4.5](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsgeyser-spigotconfigyml) plugins/Geyser-Spigot/config.yml
+   - [4.6](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsfloodgateconfigyml) plugins/floodgate/config.yml
+   - [4.7](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsgeyserskinmanagerconfigyml) plugins/GeyserSkinManager/config.yml
+   - [4.8](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsveinminerconfigyml) plugins/VeinMiner/config.yml
+   - [4.9](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginscristreecapitatorconfigyml) plugins/CrisTreeCapitator/config.yml
+   - [4.10](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginschestsortconfigyml) plugins/ChestSort/config.yml
+   - [4.11](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginscmiconfigyml) plugins/CMI/config.yml
+   - [4.12](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginscmisettingsaliasyml) plugins/CMI/Settings/Alias.yml
+   - [4.13](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginscmisettingschatyml) plugins/CMI/Settings/Chat.yml
+   - [4.14](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginscmisettingshomesyml) plugins/CMI/Settings/Homes.yml
+   - [4.15](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginscmisettingstablistyml) plugins/CMI/Settings/TabList.yml
+   - [4.16](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginscmisettingstablistyml-baris-32-44) plugins/CMI/Settings/TabList.yml (Baris 32-44)
+   - [4.17](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#hapus-terjemahan-cmi-tidak-terpakai) Hapus Terjemahan CMI Tidak Terpakai
+   - [4.18](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginscmilibconfigyml) plugins/CMILib/config.yml
+   - [4.19](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#hapus-terjemahan-cmilib-tidak-terpakai) Hapus Terjemahan CMILib Tidak Terpakai
+   - [4.20](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsplaceholderapiconfigyml) plugins/PlaceholderAPI/config.yml
+   - [4.21](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsworldguardconfigyml) plugins/WorldGuard/config.yml
+   - [4.22](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsopenloginconfigyml) plugins/OpeNLogin/config.yml
+   - [4.23](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsworldeditconfigyml) plugins/WorldEdit/config.yml
+   - [4.24](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#mulai-server-dan-tunggu-nlogin-membuat-berkas-konfigurasinya) Mulai Server dan Tunggu NLogin Membuat Berkas Konfigurasinya
+   - [4.25](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsnloginconfigyml) plugins/nLogin/config.yml
+   - [4.26](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#cabut-akses-op-sementara) Cabut Akses OP Sementara
+   - [4.27](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#perizinan-dan-pemberbolehan-perilaku-dan-perintah) Perizinan dan Pemberbolehan Perilaku dan Perintah
+   - [4.28](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginspl-hide-proconfigyml) plugins/Pl-Hide-Pro/config.yml
+   - [4.29](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsprotocollibconfigyml) plugins/ProtocolLib/config.yml
+   - [4.30](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsvaultconfigyml) plugins/Vault/config.yml
 
 - [Kiat Server Minecraft](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Server-Minecraft)
    - [5.1](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Server-Minecraft#tambah-pemain-java-baru-ke-daftar-putih) Tambah Pemain Java Baru ke Daftar Putih
