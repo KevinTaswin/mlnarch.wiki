@@ -216,7 +216,7 @@
        > Kiat: Uji koneksi dengan `ping -c 3 google.com`.
 4. Ubah nama host sistem:
 
-    - `hostnamectl hostname ketanmc`
+    - `hostnamectl hostname MabarMinecraft`
 5. Ubah bahasa sistem dengan `nano /etc/locale.gen` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
