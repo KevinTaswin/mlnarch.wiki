@@ -12,7 +12,7 @@
 4. Tulis bita nol ke seluruh sektor demi menjaga kestabilan kinerja perangkat penyimpanan:
 
    - `dd if=/dev/zero of=/dev/sda status=progress`
-5. `cfdisk` untuk mengonfigurasi perangkat penyimpanan dituju. Kemudian pilih label `gpt` lalu buat 4 partisi sebagai berikut:
+5. Konfigurasi perangkat penyimpanan dituju dengan `cfdisk` lalu konfigurasi sebagai berikut:
 
    - 33M (/dev/sda1)
    - 1434M (/dev/sda2)
@@ -25,18 +25,18 @@
    - `mkfs.ext4 /dev/sda4`
    - `mkswap /dev/sda3`
    - `swapon /dev/sda3`
-7. Pasang partisi
+7. Pasang partisi:
 
    - `mount /dev/sda2 /mnt`
    - `mkdir -p /mnt/boot/efi`
    - `mkdir -p /mnt/home`
    - `mount /dev/sda1 /mnt/boot/efi`
    - `mount /dev/sda4 /mnt/home`
-8. Buat Tabel Berkas Sistem
+8. Buat Tabel Berkas Sistem:
 
    - `mkdir /mnt/etc`
    - `genfstab -U -p /mnt >> /mnt/etc/fstab`
-9. Hanya unduh paket satu per satu dengan `nano /etc/pacman.conf`
+9. Unduh paket satu per satu dengan `nano /etc/pacman.conf` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
 
@@ -51,13 +51,13 @@
       37:  ParallelDownloads = 1
       ```
     </details>
-10. Pastikan internet terhubung
+10. Pastikan internet terhubung:
 
     - `ping -c 3 google.com`
-11. Mulai mengunduh dan menginstal sistem seminimum mungkin
+11. Instal sistem seminimum mungkin:
 
     - `pacstrap -i /mnt base`
-12. Instal paket penunjang secara satu per satu
+12. Instal paket penunjang:
 
     - `pacman -i /mnt linux jre-openjdk-headless linux-headers grub sudo openssh nano tmux efibootmgr cpupower`
 
@@ -69,12 +69,10 @@
       > - `history -c && history -w && exit`
 
       > Kiat: Penyimpanan tersisa sejumlah 21,729,280 Byte per 2 April 2024 setelah paket diinstal satu per satu dengan hati-hati.
-
-
-13. Beralih Terminal ke sistem yang baru diinstal
+13. Beralih Terminal ke sistem yang baru diinstal:
 
     - `arch-chroot /mnt`
-14. Izinkan mengakses root melalui OpenSSH dengan `nano /etc/ssh/sshd_config`
+14. Izinkan akses root melalui OpenSSH dengan `nano /etc/ssh/sshd_config` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
 
@@ -89,10 +87,10 @@
       33:  PermitRootLogin yes
       ```
     </details>
-15. Otomatis mulai OpenSSH saat penyalaan mesin
+15. Otomatis mulai OpenSSH saat penyalaan mesin:
 
     - `systemctl enable sshd`
-16. Atur konfigurasi frekuensi prosesor selalu maksimum setiap saat dengan `nano /etc/default/cpupower`
+16. Buat konfigurasi frekuensi prosesor selalu maksimum setiap saat dengan `nano /etc/default/cpupower`
     <details>
       <summary>Sebelum</summary>
 
@@ -114,16 +112,19 @@
 17. Otomatis mulai cpupower saat penyalaan mesin
 
     - `systemctl enable cpupower`
-18. Atur kata sandi root
+18. Kompilasikan kernel:
+
+    - `mkinitcpio -p linux`
+19. Atur kata sandi root
 
     - `passwd`
-19. Buat pengguna baru non root
+20. Buat pengguna baru non root
 
     - `useradd -m -g users -G wheel kevintaswin`
-20. Atur kata sandi untuk pengguna baru
+21. Atur kata sandi untuk pengguna baru
 
     - `passwd kevintaswin`
-21. Izinkan pengguna baru untuk mengakses perintah istimewa dengan `EDITOR=nano visudo`
+22. Izinkan pengguna baru untuk mengakses perintah istimewa dengan `EDITOR=nano visudo`
     <details>
       <summary>Sebelum</summary>
 
@@ -138,10 +139,10 @@
       108:  %wheel ALL=(ALL:ALL) ALL
       ```
     </details>
-22. Instal pemuat boot berbasis EFI
+23. Instal pemuat boot berbasis EFI
 
     - `grub-install --target=x86_64-efi --bootloader-id="Arch Linux" --recheck`
-23. Instankan proses hitung mundur dengan `nano /etc/default/grub`
+24. Instankan proses hitung mundur dengan `nano /etc/default/grub`
     <details>
       <summary>Sebelum</summary>
 
@@ -156,10 +157,10 @@
       4:  GRUB_TIMEOUT=0
       ```
     </details>
-24. Finalisasikan pembuatan GRUB
+25. Finalisasikan pembuatan GRUB
 
     - `grub-mkconfig -o /boot/grub/grub.cfg`
-25. Sepenuhnya nonaktifkan logging Journald dengan `nano /etc/systemd/journald.conf`
+26. Sepenuhnya nonaktifkan logging Journald dengan `nano /etc/systemd/journald.conf`
     <details>
       <summary>Sebelum</summary>
 
@@ -175,7 +176,7 @@
       ```
     </details>
 
-26. Bersihkan berkas log pacman dan cegah pembuatan berkas-berkas log oleh lastlogin dan journald:
+27. Bersihkan berkas log pacman dan cegah pembuatan berkas-berkas log oleh lastlogin dan journald:
     - `rm /var/log/pacman.log`
     - `rm /var/log/btmp && ln -s /dev/null /var/log/btmp`
     - `rm /var/log/lastlog && ln -s /dev/null /var/log/lastlog`
@@ -184,12 +185,12 @@
 
       > Rujukan: https://serverfault.com/a/1123625
 
-27. Bersihkan histori perintah dan periksa pemakaian penyimpanan sistem setelah dikonfigurasi:
+28. Bersihkan histori perintah dan periksa pemakaian penyimpanan sistem setelah dikonfigurasi:
     - `history -c && history -w && df -B1`
 
       > Kiat: Penyimpanan tersisa sejumlah 7,081,984 Byte per 2 April 2024.
 
-28. Mulai ulang sepenuhnya ke sistem operasi Arch Linux yang baru saja dikonfigurasi
+29. Mulai ulang sepenuhnya ke sistem operasi Arch Linux yang baru saja dikonfigurasi
 
     - `exit`
     - `umount -a`
