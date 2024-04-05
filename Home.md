@@ -15,7 +15,7 @@ Lihat sebelah kanan laman ini.
 
    - `tar -xzvf mln`
 
-     > Kiat: Tekan `Tab`. Saat mendekrompesi arsip cadangan dunia tempelkan daftar direktori di bawah ini.
+     > Kiat: Tekan `Tab` (lalu saat mendekrompesi arsip cadangan dunia, tempelkan daftar direktori di bawah ini) kemudian `Enter`.
    - `world world_nether world_the_end`
 
 
