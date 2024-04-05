@@ -50,7 +50,9 @@
 8. Pasang volume logikal:
 
    - `mount /dev/volgroup0/lv_root /mnt`
+   - `mkdir /boot/efi`
    - `mkdir /mnt/home`
+   - `mount /dev/sda1 /boot/efi`
    - `mount /dev/volgroup0/lv_home /mnt/home`
 9. Buat Tabel Berkas Sistem:
 
@@ -148,10 +150,6 @@
       108:  %wheel ALL=(ALL:ALL) ALL
       ```
     </details>
-23. Buat folder dan pasang volume EFI:
-
-    - `mkdir -p /boot/EFI`
-    - `mount /dev/sda1 /boot/EFI`
 24. Instal pemuat boot berbasis EFI:
 
     - `grub-install --target=x86_64-efi --bootloader-id="Arch Linux" --recheck`
