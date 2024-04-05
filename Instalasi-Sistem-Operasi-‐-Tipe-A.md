@@ -5,7 +5,7 @@ Dengan instalasi sistem operasi tipe A ini, perangkat penyimpanan akan memiliki 
 - `/dev/sda3` merupakan partisi instalasi sistem operasi Windows.
 - `/dev/sda4` merupakan partisi Windows Recovery Environemnt.
 
-Sehingga partisi `/dev/sda3` akan diciutkan ke partisi `/dev/sda5` yang didedikasikan khusus untuk partisi instalasi sistem operasi Server Minecraft.
+Sehingga partisi `/dev/sda3` akan diciutkan ke partisi `/dev/sda5` yang didedikasikan khusus untuk partisi instalasi sistem operasi Server Minecraft dengan metode pemartisian berbasis LVM.
 ### Prasyarat
 - Unduh [ISO Arch Linux](https://archlinux.org/download/).
 - Unduh [ISO Media Instalasi Windows](https://aka.ms/DownloadWindows) atau Pengelola Penyimpanan Live Windows PE seperti [MiniTool Partition Wizard Bootable](https://www.partitionwizard.com/partition-wizard-bootable-cd.html).
