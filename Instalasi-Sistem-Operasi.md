@@ -150,7 +150,7 @@
     </details>
 23. Buat folder dan pasang volume EFI:
 
-    - `mkdir /boot/EFI`
+    - `mkdir -p /boot/EFI`
     - `mount /dev/sda1 /boot/EFI`
 24. Instal pemuat boot berbasis EFI:
 
