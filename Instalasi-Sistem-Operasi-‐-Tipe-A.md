@@ -5,11 +5,10 @@ Dengan instalasi sistem operasi tipe A ini, perangkat penyimpanan akan memiliki 
 - `/dev/sda3` merupakan partisi instalasi sistem operasi Windows.
 - `/dev/sda4` merupakan partisi Windows Recovery Environemnt.
 
-Sehingga partisi `/dev/sda3` akan diciutkan ke partisi `/dev/sda5` yang didedikasikan khusus untuk partisi instalasi sistem operasi Server Minecraft dengan metode pemartisian berbasis LVM.
+Sehingga partisi `/dev/sda3` akan diciutkan ke partisi `/dev/sda5` yang didedikasikan khusus untuk partisi Server Minecraft dengan metode pemartisian berbasis LVM yang di dalamnya terdapat volume logikal terpisah untuk root, home dan berkas swap.
 ### Prasyarat
 - Unduh [ISO Arch Linux](https://archlinux.org/download/).
 - Unduh [ISO Media Instalasi Windows](https://aka.ms/DownloadWindows) atau Pengelola Penyimpanan Live Windows PE seperti [MiniTool Partition Wizard Bootable](https://www.partitionwizard.com/partition-wizard-bootable-cd.html).
-
 ### Prainstalasi
 1. Mulai ulang perangkat ke ISO Media Instalasi Windows.
 2. Buka Command Prompt dengan menekan `Shift + F10` atau salah satu opsi pada daftar.
@@ -21,7 +20,6 @@ Sehingga partisi `/dev/sda3` akan diciutkan ke partisi `/dev/sda5` yang didedika
    - `exit`
    - `wpeutil reboot`
 4. Tunggu sampai Windows memuat dan mengenali semua perubahan yang terjadi.
-
 ### Instalasi
 1. Mulai ulang perangkat ke ISO Arch Linux. Tunggu sampai sepenuhnya masuk ke Terminal.
 2. Dapatkan daftar perangkat penyimpanan terhubung:
@@ -193,7 +191,6 @@ Sehingga partisi `/dev/sda3` akan diciutkan ke partisi `/dev/sda5` yang didedika
    - `exit`
    - `umount -a`
    - `reboot`
-
 ### Pascainstalasi
 1. Setel penyedia DNS dengan `nano /etc/resolv.conf` lalu konfigurasi sebagai berikut:
 
