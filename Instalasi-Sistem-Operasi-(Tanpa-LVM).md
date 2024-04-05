@@ -31,10 +31,10 @@
    - `5` nomor partisi dipilih.
    - `Enter` dua kali untuk mengonfirmasi Sektor Pertama dan Sektor Terakhir.
    - `w` untuk menerapkan perubahan di atas.
-6. Format volume:
+6. Format partisi:
 
    - `mkfs.ext4 /dev/sda5`
-7. Pasang volume:
+7. Pasang partisi:
 
    - `mount /dev/sda5 /mnt`
    - `mkdir /mnt/home`
@@ -99,7 +99,6 @@
 16. Kompilasikan kernel:
 
     - `mkinitcpio -p linux`
-
 17. Atur kata sandi pengguna root:
 
     - `passwd`
