@@ -1,6 +1,11 @@
+### Deskripsi
+Dengan instalasi sistem operasi tipe C ini, perangkat penyimpanan akan sepenuhnya didedikasikan untuk instalasi sistem operasi Server Minecraft. Dengan struktur partisi sebagai berikut:
+- `/dev/sda1` merupakan partisi EFI.
+- `/dev/sda2` merupakan partisi root untuk Server Minecraft.
+- `/dev/sda3` merupakan partisi swap untuk Server Minecraft.
+- `/dev/sda4` merupakan partisi home untuk Server Minecraft.
 ### Prasyarat
 - Unduh [ISO Arch Linux](https://archlinux.org/download/).
-
 ### Instalasi
 1. Mulai ulang perangkat ke ISO Arch Linux. Tunggu sampai sepenuhnya masuk ke Terminal.
 2. Dapatkan daftar perangkat penyimpanan terhubung:
@@ -195,7 +200,6 @@
    - `exit`
    - `umount -a`
    - `reboot`
-
 ### Pascainstalasi
 1. Setel penyedia DNS dengan `nano /etc/resolv.conf` lalu konfigurasi sebagai berikut:
 
