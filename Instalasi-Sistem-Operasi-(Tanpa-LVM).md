@@ -37,7 +37,9 @@
 7. Pasang partisi:
 
    - `mount /dev/sda5 /mnt`
+   - `mkdir /boot/efi`
    - `mkdir /mnt/home`
+   - `mount /dev/sda1 /boot/efi`
 8. Buat Tabel Berkas Sistem:
 
    - `mkdir /mnt/etc`
@@ -123,10 +125,6 @@
       108:  %wheel ALL=(ALL:ALL) ALL
       ```
     </details>
-21. Buat folder dan pasang volume EFI:
-
-    - `mkdir -p /boot/EFI`
-    - `mount /dev/sda1 /boot/EFI`
 22. Instal pemuat boot berbasis EFI:
 
     - `grub-install --target=x86_64-efi --bootloader-id="Arch Linux" --recheck`
