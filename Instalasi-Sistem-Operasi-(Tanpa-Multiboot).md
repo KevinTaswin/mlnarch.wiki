@@ -12,7 +12,7 @@
 4. Tulis bita nol ke seluruh sektor demi menjaga kestabilan kinerja perangkat penyimpanan:
 
    - `dd if=/dev/zero of=/dev/sda status=progress`
-5. Konfigurasi perangkat penyimpanan dituju dengan `cfdisk` lalu konfigurasi sebagai berikut:
+5. Konfigurasi perangkat penyimpanan dituju dengan `cfdisk /dev/sda` lalu konfigurasi sebagai berikut:
 
    - 33M (/dev/sda1)
    - 1434M (/dev/sda2)
