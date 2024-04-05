@@ -197,16 +197,16 @@
 ### Pascainstalasi
 1. Setel penyedia DNS dengan `nano /etc/resolv.conf` lalu konfigurasi sebagai berikut:
 
-        nameserver 8.8.8.8
-        nameserver 9.9.9.9
+       nameserver 8.8.8.8
+       nameserver 9.9.9.9
 2. Setel alamat IP statik pada Ethernet dengan `nano /etc/systemd/network/eno2.network` lalu konfigurasi sebagai berikut:
 
-        [Match]
-        Name=eno2
+       [Match]
+       Name=eno2
 
-        [Network]
-        Address=192.168.1.253/24
-        Gateway=192.168.1.1
+       [Network]
+       Address=192.168.1.253/24
+       Gateway=192.168.1.1
 3. Terapkan alamat IP statik sekarang juga dan otomatis saat penyalaan mesin:
 
     - `systemctl enable --now systemd-networkd`
