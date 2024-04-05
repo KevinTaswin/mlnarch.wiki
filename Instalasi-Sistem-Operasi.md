@@ -25,7 +25,7 @@
 4. Tulis bita nol ke seluruh sektor demi menjaga kestabilan kinerja perangkat penyimpanan:
 
    - `dd if=/dev/zero of=/dev/sda status=progress`
-5. Konfigurasi perangkat penyimpanan dituju dengan `fdisk /dev/sda`. Kemudian lakukan hal-hal sebagai berikut:
+5. Konfigurasi perangkat penyimpanan dituju dengan `fdisk /dev/sda` lalu konfigurasi sebagai berikut:
 
    - `n` untuk memilih nomor partisi yang ingin dikonfigurasi.
    - `5` nomor partisi dipilih.
@@ -56,7 +56,7 @@
 
    - `mkdir /mnt/etc`
    - `genfstab -U -p /mnt >> /mnt/etc/fstab`
-8. Unduh paket satu per satu dengan `nano /etc/pacman.conf`. Kemudian ubah konfigurasi sebagai berikut:
+8. Unduh paket satu per satu dengan `nano /etc/pacman.conf` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
 
@@ -79,7 +79,7 @@
     - `pacstrap -i /mnt base`
 11. Instal paket penunjang:
 
-    - `pacman -S linux linux-headers nano sudo openssh lvm2 grub efibootmgr tmux jre-openjdk-headless`
+    - `pacstrap -i /mnt linux linux-headers nano sudo openssh lvm2 grub efibootmgr tmux jre-openjdk-headless`
 
       > Kiat: Jika dirasa kecepatan unduh lambat, coba `systemctl restart --now systemd-networkd` sebelum perintah di atas diekskusi (lakukan secepat mungkin):
       > - Deteksi sistem operasi lain pada pemuat boot GRUB: `dosfstools`, `mtools`, `os-prober`
@@ -88,7 +88,7 @@
 12. Beralih Terminal ke sistem yang baru diinstal:
 
     - `arch-chroot /mnt`
-13. Izinkan akses root melalui OpenSSH dengan `nano /etc/ssh/sshd_config`. Kemudian ubah konfigurasi sebagai berikut:
+13. Izinkan akses root melalui OpenSSH dengan `nano /etc/ssh/sshd_config` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
 
@@ -106,7 +106,7 @@
 14. Otomatis mulai OpenSSH saat penyalaan mesin:
 
     - `systemctl enable sshd`
-15. Tambah modul LVM saat boot dengan `nano /etc/mkinitcpio.conf`. Kemudian ubah konfigurasi sebagai berikut:
+15. Tambah modul LVM saat boot dengan `nano /etc/mkinitcpio.conf` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
 
@@ -133,7 +133,7 @@
 19. Atur kata sandi untuk pengguna baru:
 
     - `passwd kevintaswin`
-20. Izinkan pengguna baru mengakses perintah istimewa dengan `EDITOR=nano visudo`. Kemudian ubah konfigurasi sebagai berikut:
+20. Izinkan pengguna baru mengakses perintah istimewa dengan `EDITOR=nano visudo` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
 
@@ -155,7 +155,7 @@
 22. Instal pemuat boot berbasis EFI:
 
     - `grub-install --target=x86_64-efi --bootloader-id="Arch Linux" --recheck`
-23. Instankan proses hitung mundur saat boot dengan `nano /etc/default/grub`. Kemudian ubah konfigurasi sebagai berikut:
+23. Instankan proses hitung mundur saat boot dengan `nano /etc/default/grub` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
 
@@ -173,7 +173,7 @@
 24. Finalisasikan pembuatan GRUB:
 
     - `grub-mkconfig -o /boot/grub/grub.cfg`
-25. Nonaktifkan sepenuhnya logging Journald dengan `nano /etc/systemd/journald.conf` kemudian ubah konfigurasi sebagai berikut:
+25. Nonaktifkan sepenuhnya logging Journald dengan `nano /etc/systemd/journald.conf` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
 
@@ -249,7 +249,7 @@
     - `mount -a`
     - `swapon -a`
     - `free -m`
-10. Atur layanan kecepatan kipas selalu maksimum setiap saat dengan `nano /usr/lib/systemd/system/setfanspeed.service` lalu konfigurasi sebagai berikut:
+10. Buat layanan kecepatan kipas selalu maksimum setiap saat dengan `nano /usr/lib/systemd/system/setfanspeed.service` lalu konfigurasi sebagai berikut:
 
         [Unit]
         Description=Set maximum fan speed RPM
