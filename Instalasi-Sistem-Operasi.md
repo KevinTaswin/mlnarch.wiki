@@ -4,7 +4,7 @@
 
 ### Prainstalasi
 1. Mulai ulang perangkat ke ISO Media Instalasi Windows.
-2. Buka Command Prompt dengan menekan Shift + F10 atau salah satu opsi pada daftar.
+2. Buka Command Prompt dengan menekan `Shift + F10` atau salah satu opsi pada daftar.
 3. Ketikkan `diskpart` untuk mengalokasikan sebagian penyimpanan untuk Arch Linux. Jika perlu sesuaikan perintah-perintah berikut ini:
 
    - `sel dis 0`
