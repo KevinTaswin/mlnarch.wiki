@@ -1,7 +1,7 @@
 ### Selamat Datang!
-Bebas saja kalau mau diikuti.
+Boleh saja jikakalau mau diikuti.
 
-### Informasi Lebih Lanjut
+Informasi Lebih Lanjut
 Lihat sebelah kanan laman ini.
 
 ### Melakukan Pendorongan Pada Cabang Repositori
