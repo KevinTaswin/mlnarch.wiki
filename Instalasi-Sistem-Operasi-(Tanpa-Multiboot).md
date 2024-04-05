@@ -1,34 +1,42 @@
 ### Prasyarat
-- Unduh [ISO Arch Linux](https://archlinux.org/download/)
+- Unduh [ISO Arch Linux](https://archlinux.org/download/).
 
 ### Instalasi
-1. Mulai ulang perangkat ke ISO Arch Linux. Tunggu sampai sepenuhnya masuk ke Terminal
-2. `lsblk` untuk mendapatkan daftar penyimpanan terhubung. Hapus bersih tabel partisi penyimpanan saat ini dengan `wipefs -a /dev/sda`.
-3. `cfdisk` untuk mengonfigurasi penyimpanan terpasang. Pilih label `gpt` kemudian buat 4 partisi sebagai berikut:
+1. Mulai ulang perangkat ke ISO Arch Linux. Tunggu sampai sepenuhnya masuk ke Terminal.
+2. Dapatkan daftar perangkat penyimpanan terhubung:
+
+   - `lsblk`
+3. Hapus bersih tabel partisi perangkat penyimpanan dituju:
+
+   - `wipefs -a /dev/sda`
+4. Tulis bita nol ke seluruh sektor demi menjaga kestabilan kinerja perangkat penyimpanan:
+
+   - `dd if=/dev/zero of=/dev/sda status=progress`
+5. `cfdisk` untuk mengonfigurasi perangkat penyimpanan dituju. Kemudian pilih label `gpt` lalu buat 4 partisi sebagai berikut:
 
    - 33M (/dev/sda1)
-   - 1420M (/dev/sda2)
+   - 1434M (/dev/sda2)
    - 384M (/dev/sda3)
    - 117.5G (/dev/sda4)
-4. Format partisi dan setel memori virtual
+6. Format partisi dan setel memori virtual:
 
    - `mkfs.fat -F 32 /dev/sda1`
    - `mkfs.ext4 /dev/sda2`
    - `mkfs.ext4 /dev/sda4`
    - `mkswap /dev/sda3`
    - `swapon /dev/sda3`
-5. Pasang partisi
+7. Pasang partisi
 
    - `mount /dev/sda2 /mnt`
    - `mkdir -p /mnt/boot/efi`
    - `mkdir -p /mnt/home`
    - `mount /dev/sda1 /mnt/boot/efi`
    - `mount /dev/sda4 /mnt/home`
-6. Buat Tabel Berkas Sistem
+8. Buat Tabel Berkas Sistem
 
    - `mkdir /mnt/etc`
    - `genfstab -U -p /mnt >> /mnt/etc/fstab`
-7. Hanya unduh paket satu per satu dengan `nano /etc/pacman.conf`
+9. Hanya unduh paket satu per satu dengan `nano /etc/pacman.conf`
     <details>
       <summary>Sebelum</summary>
 
@@ -43,30 +51,30 @@
       37:  ParallelDownloads = 1
       ```
     </details>
-8. Pastikan internet terhubung
+10. Pastikan internet terhubung
 
     - `ping -c 3 google.com`
-9. Mulai mengunduh dan menginstal sistem seminimum mungkin
+11. Mulai mengunduh dan menginstal sistem seminimum mungkin
 
     - `pacstrap -i /mnt base`
-10. Instal paket penunjang secara satu per satu
+12. Instal paket penunjang secara satu per satu
 
-    - `pacman -S linux jre-openjdk-headless linux-headers grub sudo openssh nano tmux efibootmgr cpupower`
+    - `pacman -i /mnt linux jre-openjdk-headless linux-headers grub sudo openssh nano tmux efibootmgr cpupower`
 
-      > Kiat: Agar dapat benar-benar menginstal paket-paket di atas pada situasi penyimapan yang sesempit dan seoptimal ini; Maka jalankanlah perintah-perintah di bawah ini setiap kali berhasil menginstal satu paket:
+      > Kiat: Agar dapat benar-benar menginstal paket-paket di atas pada situasi penyiapan yang sesempit dan seoptimal ini; Maka jalankanlah perintah-perintah di bawah ini setiap kali berhasil menginstal satu paket:
       > - `arch-chroot /mnt`
       > - `pacman -Scc`
-      > - `y` kemudian `Enter` sebanyak dua kali untuk mengonfirmasi penghapusan cache
+      > - `y` kemudian `Enter`
       > - `rm /var/log/pacman.log`
       > - `history -c && history -w && exit`
 
       > Kiat: Penyimpanan tersisa sejumlah 21,729,280 Byte per 2 April 2024 setelah paket diinstal satu per satu dengan hati-hati.
 
 
-11. Beralih Terminal ke sistem yang baru diinstal
+13. Beralih Terminal ke sistem yang baru diinstal
 
     - `arch-chroot /mnt`
-12. Izinkan mengakses root melalui OpenSSH dengan `nano /etc/ssh/sshd_config`
+14. Izinkan mengakses root melalui OpenSSH dengan `nano /etc/ssh/sshd_config`
     <details>
       <summary>Sebelum</summary>
 
@@ -81,10 +89,10 @@
       33:  PermitRootLogin yes
       ```
     </details>
-13. Otomatis mulai OpenSSH saat penyalaan mesin
+15. Otomatis mulai OpenSSH saat penyalaan mesin
 
     - `systemctl enable sshd`
-14. Atur konfigurasi frekuensi prosesor selalu maksimum setiap saat dengan `nano /etc/default/cpupower`
+16. Atur konfigurasi frekuensi prosesor selalu maksimum setiap saat dengan `nano /etc/default/cpupower`
     <details>
       <summary>Sebelum</summary>
 
@@ -103,19 +111,19 @@
       8:   max_freq="2600MHz"
       ```
     </details>
-15. Otomatis mulai cpupower saat penyalaan mesin
+17. Otomatis mulai cpupower saat penyalaan mesin
 
     - `systemctl enable cpupower`
-16. Atur kata sandi root
+18. Atur kata sandi root
 
     - `passwd`
-17. Buat pengguna baru non root
+19. Buat pengguna baru non root
 
     - `useradd -m -g users -G wheel kevintaswin`
-18. Atur kata sandi untuk pengguna baru
+20. Atur kata sandi untuk pengguna baru
 
     - `passwd kevintaswin`
-19. Izinkan pengguna baru untuk mengakses perintah istimewa dengan `EDITOR=nano visudo`
+21. Izinkan pengguna baru untuk mengakses perintah istimewa dengan `EDITOR=nano visudo`
     <details>
       <summary>Sebelum</summary>
 
@@ -130,10 +138,10 @@
       108:  %wheel ALL=(ALL:ALL) ALL
       ```
     </details>
-20. Instal pemuat boot berbasis EFI
+22. Instal pemuat boot berbasis EFI
 
     - `grub-install --target=x86_64-efi --bootloader-id="Arch Linux" --recheck`
-21. Instankan proses hitung mundur dengan `nano /etc/default/grub`
+23. Instankan proses hitung mundur dengan `nano /etc/default/grub`
     <details>
       <summary>Sebelum</summary>
 
@@ -148,10 +156,10 @@
       4:  GRUB_TIMEOUT=0
       ```
     </details>
-22. Finalisasikan pembuatan GRUB
+24. Finalisasikan pembuatan GRUB
 
     - `grub-mkconfig -o /boot/grub/grub.cfg`
-23. Sepenuhnya nonaktifkan logging Journald dengan `nano /etc/systemd/journald.conf`
+25. Sepenuhnya nonaktifkan logging Journald dengan `nano /etc/systemd/journald.conf`
     <details>
       <summary>Sebelum</summary>
 
@@ -167,7 +175,7 @@
       ```
     </details>
 
-24. Bersihkan berkas log pacman dan cegah pembuatan berkas-berkas log oleh lastlogin dan journald:
+26. Bersihkan berkas log pacman dan cegah pembuatan berkas-berkas log oleh lastlogin dan journald:
     - `rm /var/log/pacman.log`
     - `rm /var/log/btmp && ln -s /dev/null /var/log/btmp`
     - `rm /var/log/lastlog && ln -s /dev/null /var/log/lastlog`
@@ -176,12 +184,12 @@
 
       > Rujukan: https://serverfault.com/a/1123625
 
-25. Bersihkan histori perintah dan periksa pemakaian penyimpanan sistem setelah dikonfigurasi:
+27. Bersihkan histori perintah dan periksa pemakaian penyimpanan sistem setelah dikonfigurasi:
     - `history -c && history -w && df -B1`
 
       > Kiat: Penyimpanan tersisa sejumlah 7,081,984 Byte per 2 April 2024.
 
-26. Mulai ulang sepenuhnya ke sistem operasi Arch Linux yang baru saja dikonfigurasi
+28. Mulai ulang sepenuhnya ke sistem operasi Arch Linux yang baru saja dikonfigurasi
 
     - `exit`
     - `umount -a`
