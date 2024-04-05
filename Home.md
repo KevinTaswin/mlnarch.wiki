@@ -16,7 +16,7 @@ Lihat sebelah kanan laman ini.
    - `tar -xzvf mln`
    - `world world_nether world_the_end`
 
-     > Kiat: Tekan `Tab` untuk langsung mengisinya.
+     > Kiat: Tekan `Tab` untuk langsung mengisinya otomatis.
 3. Pindahkan beberapa direktori ke luar direktori Workspace demi mempercepat proses Commit:
 
    - `mv world/ /tmp/`
