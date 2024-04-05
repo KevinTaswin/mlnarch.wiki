@@ -61,25 +61,25 @@
     </details>
 10. Pastikan internet terhubung:
 
-    - `ping -c 3 google.com`
+   - `ping -c 3 google.com`
 11. Instal sistem seminimum mungkin:
 
-    - `pacstrap -i /mnt base`
+   - `pacstrap -i /mnt base`
 12. Instal paket penunjang:
 
-    - `pacstrap -i /mnt linux jre-openjdk-headless linux-headers grub sudo openssh nano tmux efibootmgr`
+   - `pacstrap -i /mnt linux jre-openjdk-headless linux-headers grub sudo openssh nano tmux efibootmgr`
 
-      > Kiat: Agar dapat benar-benar menginstal paket-paket di atas pada situasi penyiapan yang sesempit dan seoptimal ini; Maka jalankanlah perintah-perintah di bawah ini setiap kali berhasil menginstal satu paket:
-      > - `arch-chroot /mnt`
-      > - `pacman -Scc`
-      > - `y` kemudian `Enter`
-      > - `rm /var/log/pacman.log`
-      > - `history -c && history -w && exit`
+     > Kiat: Agar dapat benar-benar menginstal paket-paket di atas pada situasi penyiapan yang sesempit dan seoptimal ini; Maka jalankanlah perintah-perintah di bawah ini setiap kali berhasil menginstal satu paket:
+     > - `arch-chroot /mnt`
+     > - `pacman -Scc`
+     > - `y` kemudian `Enter`
+     > - `rm /var/log/pacman.log`
+     > - `history -c && history -w && exit`
 
-      > Kiat: Penyimpanan tersisa sejumlah 21,112 Byte (mungkin blocks; tidak tahu. Karena tidak menggunakan `df -B1`) per 3 Maret 2024 setelah paket diinstal satu per satu dengan hati-hati.
+     > Kiat: Penyimpanan tersisa sejumlah 21,112 Byte (mungkin blocks; tidak tahu. Karena tidak menggunakan `df -B1`) per 3 Maret 2024 setelah paket diinstal satu per satu dengan hati-hati.
 13. Beralih Terminal ke sistem yang baru diinstal:
 
-    - `arch-chroot /mnt`
+   - `arch-chroot /mnt`
 14. Izinkan akses root melalui OpenSSH dengan `nano /etc/ssh/sshd_config` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
@@ -97,19 +97,19 @@
     </details>
 15. Otomatis mulai OpenSSH saat penyalaan mesin:
 
-    - `systemctl enable sshd`
+   - `systemctl enable sshd`
 16. Kompilasikan kernel:
 
-    - `mkinitcpio -p linux`
+   - `mkinitcpio -p linux`
 17. Atur kata sandi pengguna root:
 
-    - `passwd`
+   - `passwd`
 18. Buat pengguna baru non root:
 
-    - `useradd -m -g users -G wheel kevintaswin`
+   - `useradd -m -g users -G wheel kevintaswin`
 19. Atur kata sandi untuk pengguna baru:
 
-    - `passwd kevintaswin`
+   - `passwd kevintaswin`
 20. Izinkan pengguna baru mengakses perintah istimewa dengan `EDITOR=nano visudo` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
@@ -127,7 +127,7 @@
     </details>
 22. Instal pemuat boot berbasis EFI:
 
-    - `grub-install --target=x86_64-efi --bootloader-id="Arch Linux" --recheck`
+   - `grub-install --target=x86_64-efi --bootloader-id="Arch Linux" --recheck`
 23. Instankan proses hitung mundur saat boot dengan `nano /etc/default/grub` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
@@ -145,7 +145,7 @@
     </details>
 24. Finalisasikan pembuatan GRUB:
 
-    - `grub-mkconfig -o /boot/grub/grub.cfg`
+   - `grub-mkconfig -o /boot/grub/grub.cfg`
 25. Nonaktifkan sepenuhnya logging Journald dengan `nano /etc/systemd/journald.conf` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
@@ -163,15 +163,15 @@
     </details>
 
 26. Periksa pemakaian penyimpanan sistem setelah dikonfigurasi:
-    - `df -B1`
+   - `df -B1`
 
-      > Kiat: Terpakai sejumlah 7,057,408 Byte per 3 Maret 2024.
+     > Kiat: Terpakai sejumlah 7,057,408 Byte per 3 Maret 2024.
 
 27. Mulai ulang ke sistem operasi Arch Linux yang baru saja dikonfigurasi:
 
-    - `exit`
-    - `umount -a`
-    - `reboot`
+   - `exit`
+   - `umount -a`
+   - `reboot`
 
 ### Pascainstalasi
 1. Setel penyedia DNS dengan `nano /etc/resolv.conf` lalu konfigurasi sebagai berikut:
@@ -188,12 +188,12 @@
        Gateway=192.168.1.1
 3. Terapkan alamat IP statik sekarang juga dan otomatis saat penyalaan mesin:
 
-    - `systemctl enable --now systemd-networkd`
+   - `systemctl enable --now systemd-networkd`
 
-       > Kiat: Uji koneksi dengan `ping -c 3 google.com`.
+     > Kiat: Uji koneksi dengan `ping -c 3 google.com`.
 4. Ubah nama host sistem:
 
-    - `hostnamectl hostname MabarMinecraft`
+   - `hostnamectl hostname MabarMinecraft`
 5. Ubah bahasa sistem dengan `nano /etc/locale.gen` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
@@ -211,11 +211,11 @@
     </details>
 6. Terapkan perubahan bahasa sekarang juga:
 
-    - `locale-gen`
+   - `locale-gen`
 7. Ubah zona waktu sistem dan aktifkan sinkronisasi NTP:
 
-    - `timedatectl set-timezone Asia/Jakarta`
-    - `timedatectl set-ntp true`
+   - `timedatectl set-timezone Asia/Jakarta`
+   - `timedatectl set-ntp true`
 8. Buat layanan kecepatan kipas selalu maksimum setiap saat dengan `nano /usr/lib/systemd/system/setfanspeed.service` lalu konfigurasi sebagai berikut:
 
        [Unit]
@@ -230,8 +230,8 @@
        WantedBy=multi-user.target
 9. Otomatis mulai layanan kecepatan kipas selalu maksimum saat penyalaan mesin:
 
-    - `systemctl enable --now setfanspeed.service`
+   - `systemctl enable --now setfanspeed.service`
 
-      > Kiat: Penyimpanan tersisa sejumlah 6,934,528 Byte per 3 Maret 2024 sebelum dimatikan daya.
+     > Kiat: Penyimpanan tersisa sejumlah 6,934,528 Byte per 3 Maret 2024 sebelum dimatikan daya.
 
-      > Kiat: Penyimpanan tersisa sejumlah 6,926,336 Byte per 3 Maret 2024 setelah dihidupkan kembali.
+     > Kiat: Penyimpanan tersisa sejumlah 6,926,336 Byte per 3 Maret 2024 setelah dihidupkan kembali.
