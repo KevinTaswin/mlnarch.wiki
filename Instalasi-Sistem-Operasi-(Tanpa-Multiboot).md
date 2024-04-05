@@ -14,10 +14,10 @@
    - `dd if=/dev/zero of=/dev/sda status=progress`
 5. Konfigurasi perangkat penyimpanan dituju dengan `cfdisk /dev/sda` lalu konfigurasi sebagai berikut:
 
-   - 33M (/dev/sda1)
-   - 1434M (/dev/sda2)
-   - 384M (/dev/sda3)
-   - 117.5G (/dev/sda4)
+   - 33M untuk /dev/sda1
+   - 1434M untuk /dev/sda2
+   - 384M untuk /dev/sda3
+   - 117.5G untuk /dev/sda4
 6. Format partisi dan setel memori virtual:
 
    - `mkfs.fat -F 32 /dev/sda1`
