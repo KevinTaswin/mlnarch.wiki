@@ -75,21 +75,21 @@
     </details>
 11. Pastikan internet terhubung:
 
-    - `ping -c 3 google.com`
+   - `ping -c 3 google.com`
 12. Instal sistem seminimum mungkin:
 
-    - `pacstrap -i /mnt base`
+   - `pacstrap -i /mnt base`
 13. Instal paket penunjang:
 
-    - `pacstrap -i /mnt linux jre-openjdk-headless linux-headers grub sudo openssh nano tmux efibootmgr`
+   - `pacstrap -i /mnt linux jre-openjdk-headless linux-headers grub sudo openssh nano tmux efibootmgr`
 
-      > Kiat: Jika dirasa kecepatan unduh lambat, coba `systemctl restart --now systemd-networkd` sebelum perintah di atas diekskusi (lakukan secepat mungkin):
-      > - Deteksi sistem operasi lain pada pemuat boot GRUB: `dosfstools`, `mtools`, `os-prober`.
-      > - Buat WLAN untuk bekerja: `linux-firmware`.
-      > - Lainnya: `intel-ucode`, `base-devel`.
+     > Kiat: Jika dirasa kecepatan unduh lambat, coba `systemctl restart --now systemd-networkd` sebelum perintah di atas diekskusi (lakukan secepat mungkin):
+     > - Deteksi sistem operasi lain pada pemuat boot GRUB: `dosfstools`, `mtools`, `os-prober`.
+     > - Buat WLAN untuk bekerja: `linux-firmware`.
+     > - Lainnya: `intel-ucode`, `base-devel`.
 14. Beralih Terminal ke sistem yang baru diinstal:
 
-    - `arch-chroot /mnt`
+   - `arch-chroot /mnt`
 15. Izinkan akses root melalui OpenSSH dengan `nano /etc/ssh/sshd_config` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
@@ -107,7 +107,7 @@
     </details>
 16. Otomatis mulai OpenSSH saat penyalaan mesin:
 
-    - `systemctl enable sshd`
+   - `systemctl enable sshd`
 17. Tambah modul LVM saat boot dengan `nano /etc/mkinitcpio.conf` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
@@ -125,16 +125,16 @@
     </details>
 18. Kompilasikan kernel:
 
-    - `mkinitcpio -p linux`
+   - `mkinitcpio -p linux`
 19. Atur kata sandi pengguna root:
 
-    - `passwd`
+   - `passwd`
 20. Buat pengguna baru non root:
 
-    - `useradd -m -g users -G wheel kevintaswin`
+   - `useradd -m -g users -G wheel kevintaswin`
 21. Atur kata sandi untuk pengguna baru:
 
-    - `passwd kevintaswin`
+   - `passwd kevintaswin`
 22. Izinkan pengguna baru mengakses perintah istimewa dengan `EDITOR=nano visudo` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
@@ -152,7 +152,7 @@
     </details>
 24. Instal pemuat boot berbasis EFI:
 
-    - `grub-install --target=x86_64-efi --bootloader-id="Arch Linux" --recheck`
+   - `grub-install --target=x86_64-efi --bootloader-id="Arch Linux" --recheck`
 25. Instankan proses hitung mundur saat boot dengan `nano /etc/default/grub` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
@@ -170,7 +170,7 @@
     </details>
 26. Finalisasikan pembuatan GRUB:
 
-    - `grub-mkconfig -o /boot/grub/grub.cfg`
+   - `grub-mkconfig -o /boot/grub/grub.cfg`
 27. Nonaktifkan sepenuhnya logging Journald dengan `nano /etc/systemd/journald.conf` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
@@ -188,9 +188,9 @@
     </details>
 28. Mulai ulang ke sistem operasi Arch Linux yang baru saja dikonfigurasi:
 
-    - `exit`
-    - `umount -a`
-    - `reboot`
+   - `exit`
+   - `umount -a`
+   - `reboot`
 
 ### Pascainstalasi
 1. Setel penyedia DNS dengan `nano /etc/resolv.conf` lalu konfigurasi sebagai berikut:
@@ -207,12 +207,12 @@
        Gateway=192.168.1.1
 3. Terapkan alamat IP statik sekarang juga dan otomatis saat penyalaan mesin:
 
-    - `systemctl enable --now systemd-networkd`
+   - `systemctl enable --now systemd-networkd`
 
-       > Kiat: Uji koneksi dengan `ping -c 3 google.com`.
+     > Kiat: Uji koneksi dengan `ping -c 3 google.com`.
 4. Ubah nama host sistem:
 
-    - `hostnamectl hostname MabarMinecraft`
+   - `hostnamectl hostname MabarMinecraft`
 5. Ubah bahasa sistem dengan `nano /etc/locale.gen` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
@@ -230,23 +230,23 @@
     </details>
 6. Terapkan perubahan bahasa sekarang juga:
 
-    - `locale-gen`
+   - `locale-gen`
 7. Ubah zona waktu sistem dan aktifkan sinkronisasi NTP:
 
-    - `timedatectl set-timezone Asia/Jakarta`
-    - `timedatectl set-ntp true`
+   - `timedatectl set-timezone Asia/Jakarta`
+   - `timedatectl set-ntp true`
 8. Hapus berkas penginstal paket tidak terpakai:
 
-    - `pacman -Scc`
+   - `pacman -Scc`
 9. Buat memori virtual sebesar 26 GB:
 
-    - `dd if=/dev/zero of=/swapfile bs=1M count=25296 status=progress`
-    - `chmod 600 /swapfile`
-    - `mkswap /swapfile`
-    - `echo '/swapfile none swap sw 0 0' | tee -a /etc/fstab`
-    - `mount -a`
-    - `swapon -a`
-    - `free -m`
+   - `dd if=/dev/zero of=/swapfile bs=1M count=25296 status=progress`
+   - `chmod 600 /swapfile`
+   - `mkswap /swapfile`
+   - `echo '/swapfile none swap sw 0 0' | tee -a /etc/fstab`
+   - `mount -a`
+   - `swapon -a`
+   - `free -m`
 10. Buat layanan kecepatan kipas selalu maksimum setiap saat dengan `nano /usr/lib/systemd/system/setfanspeed.service` lalu konfigurasi sebagai berikut:
 
         [Unit]
