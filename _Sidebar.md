@@ -1,4 +1,4 @@
-# Daftar Isi
+### Daftar Isi
 - [Beranda](https://github.com/KevinTaswin17/mlnarch/wiki)
    - [1.1](https://github.com/KevinTaswin17/mlnarch/wiki#selamat-datang) Selamat Datang!
    - [1.2](https://github.com/KevinTaswin17/mlnarch/wiki#mengkomitkan-perubahan-cabang-repositori) Mengkomitkan Perubahan Cabang Repositori
