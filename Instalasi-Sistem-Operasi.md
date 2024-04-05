@@ -16,10 +16,16 @@
 
 ### Instalasi
 1. Mulai ulang perangkat ke ISO Arch Linux. Tunggu sampai sepenuhnya masuk ke Terminal.
-2. `lsblk` untuk mendapatkan daftar perangkat penyimpanan terhubung.
-3. `wipefs -a /dev/sda` untuk menghapus bersih tabel partisi perangkat penyimpanan dituju.
-4. `dd if=/dev/zero of=/dev/sda status=progress` untuk menulis bita nol ke seluruh sektor demi menjaga kestabilan kinerja perangkat penyimpanan.
-5. `fdisk /dev/sda` untuk mengonfigurasi perangkat penyimpanan dituju. Kemudian lakukan hal-hal sebagai berikut:
+2. Dapatkan daftar perangkat penyimpanan terhubung:
+
+   - `lsblk`
+3. Hapus bersih tabel partisi perangkat penyimpanan dituju:
+
+   - `wipefs -a /dev/sda`
+4. Tulis bita nol ke seluruh sektor demi menjaga kestabilan kinerja perangkat penyimpanan:
+
+   - `dd if=/dev/zero of=/dev/sda status=progress`
+5. Konfigurasi perangkat penyimpanan dituju dengan `fdisk /dev/sda`. Kemudian lakukan hal-hal sebagai berikut:
 
    - `n` untuk memilih nomor partisi yang ingin dikonfigurasi.
    - `5` nomor partisi dipilih.
@@ -28,7 +34,7 @@
    - `5` untuk mengubah tipe berkas sistem untuk partisi nomor 5.
    - `44` untuk memilih tipe berkas sistem LVM.
    - `w` untuk menerapkan perubahan di atas.
-4. Menyiapkan penyimpanan volume LVM:
+4. Siapkan penyimpanan volume LVM:
 
    - `pvcreate --dataalignment 1m /dev/sda5`
    - `vgcreate volgroup0 /dev/sda5`
@@ -50,7 +56,7 @@
 
    - `mkdir /mnt/etc`
    - `genfstab -U -p /mnt >> /mnt/etc/fstab`
-8. `nano /etc/pacman.conf` untuk mengunduh paket satu per satu. Kemudian ubah konfigurasi sebagai berikut:
+8. Unduh paket satu per satu dengan `nano /etc/pacman.conf`. Kemudian ubah konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
 
@@ -68,7 +74,7 @@
 9. Pastikan internet terhubung:
 
     - `ping -c 3 google.com`
-10. Mulai mengunduh dan menginstal sistem seminimum mungkin:
+10. Instal sistem seminimum mungkin:
 
     - `pacstrap -i /mnt base`
 11. Instal paket penunjang:
@@ -82,7 +88,7 @@
 12. Beralih Terminal ke sistem yang baru diinstal:
 
     - `arch-chroot /mnt`
-13. `nano /etc/ssh/sshd_config` untuk mengzinkan akses root melalui OpenSSH. Kemudian ubah konfigurasi sebagai berikut:
+13. Izinkan akses root melalui OpenSSH dengan `nano /etc/ssh/sshd_config`. Kemudian ubah konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
 
@@ -100,7 +106,7 @@
 14. Otomatis mulai OpenSSH saat penyalaan mesin:
 
     - `systemctl enable sshd`
-15. `nano /etc/mkinitcpio.conf` untuk menambahkan modul LVM saat boot. Kemudian ubah konfigurasi sebagai berikut:
+15. Tambah modul LVM saat boot dengan `nano /etc/mkinitcpio.conf`. Kemudian ubah konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
 
@@ -127,7 +133,7 @@
 19. Atur kata sandi untuk pengguna baru:
 
     - `passwd kevintaswin`
-20. `EDITOR=nano visudo` untuk mengizinkan pengguna baru mengakses perintah istimewa. Kemudian ubah konfigurasi sebagai berikut:
+20. Izinkan pengguna baru mengakses perintah istimewa dengan `EDITOR=nano visudo`. Kemudian ubah konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
 
@@ -149,7 +155,7 @@
 22. Instal pemuat boot berbasis EFI:
 
     - `grub-install --target=x86_64-efi --bootloader-id="Arch Linux" --recheck`
-23. `nano /etc/default/grub` untuk menginstankan proses hitung mundur saat boot. Kemudian ubah konfigurasi sebagai berikut:
+23. Instankan proses hitung mundur saat boot dengan `nano /etc/default/grub`. Kemudian ubah konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
 
@@ -167,7 +173,7 @@
 24. Finalisasikan pembuatan GRUB:
 
     - `grub-mkconfig -o /boot/grub/grub.cfg`
-25. `nano /etc/systemd/journald.conf` untuk sepenuhnya menonaktifkan logging Journald. Kemudian ubah konfigurasi sebagai berikut:
+25. Nonaktifkan sepenuhnya logging Journald dengan `nano /etc/systemd/journald.conf` kemudian ubah konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
 
@@ -189,25 +195,19 @@
     - `reboot`
 
 ### Pascainstalasi
-1. Harap login sebagai `root` terlebih dahulu kemudian setel alamat IP statik Ethernet:
+1. Setel penyedia DNS dengan `nano /etc/resolv.conf` lalu konfigurasi sebagai berikut:
 
-    - `nano /etc/resolv.conf` lalu konfigurasi sebagai berikut:
-
-        ```
         nameserver 8.8.8.8
         nameserver 9.9.9.9
-        ```
-    - `nano /etc/systemd/network/eno2.network` lalu konfigurasi sebagai berikut:
+2. Setel alamat IP statik pada Ethernet dengan `nano /etc/systemd/network/eno2.network` lalu konfigurasi sebagai berikut:
 
-        ```
         [Match]
         Name=eno2
 
         [Network]
         Address=192.168.1.253/24
         Gateway=192.168.1.1
-        ```
-2. Terapkan alamat IP statik sekarang juga dan otomatis saat penyalaan mesin:
+3. Terapkan alamat IP statik sekarang juga dan otomatis saat penyalaan mesin:
 
     - `systemctl enable --now systemd-networkd`
 
@@ -215,7 +215,7 @@
 4. Ubah nama host sistem:
 
     - `hostnamectl hostname MabarMinecraft`
-5. `nano /etc/locale.gen` untuk mengubah bahasa sistem. Kemudian ubah konfigurasi sebagai berikut:
+5. Ubah bahasa sistem dengan `nano /etc/locale.gen` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
 
@@ -249,11 +249,8 @@
     - `mount -a`
     - `swapon -a`
     - `free -m`
-10. Atur layanan kecepatan kipas selalu maksimum setiap saat:
+10. Atur layanan kecepatan kipas selalu maksimum setiap saat dengan `nano /usr/lib/systemd/system/setfanspeed.service` lalu konfigurasi sebagai berikut:
 
-    - `nano /usr/lib/systemd/system/setfanspeed.service`
-
-        ```
         [Unit]
         Description=Set maximum fan speed RPM
 
@@ -264,7 +261,6 @@
 
         [Install]
         WantedBy=multi-user.target
-        ```
 11. Otomatis mulai layanan kecepatan kipas selalu maksimum saat penyalaan mesin:
 
     - `systemctl enable --now setfanspeed.service`
