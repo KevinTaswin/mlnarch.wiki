@@ -24,7 +24,7 @@ Lihat sebelah kanan laman ini.
    - `mv world_the_end/ /tmp/`
 
      > Kiat: Sesuaikan dengan kondisi.
-4. Kembalikan direktori terpindahkan ke direktori kerja Workspace:
+4. Kembalikan direktori terpindahkan ke direktori Workspace:
 
    - `mv /tmp/world/ .`
    - `mv /tmp/world_nether/ .`
