@@ -11,12 +11,14 @@ Lihat sebelah kanan laman ini.
    - `gdown https://drive.google.com/uc?id=`
 
      > Kiat: Inputkan ID dari berkas arsip cadangan.
-2. Ekstrak arsip cadangan:
+2. Dekompresi arsip cadangan:
 
    - `tar -xzvf mln`
+
+     > Kiat: Tekan `Tab`. Saat mendekrompesi arsip cadangan dunia tempelkan daftar direktori di bawah ini.
    - `world world_nether world_the_end`
 
-     > Kiat: Tekan `Tab` untuk langsung mengisinya otomatis.
+
 3. Pindahkan beberapa direktori ke luar direktori Workspace demi mempercepat proses Commit:
 
    - `mv world/ /tmp/`
