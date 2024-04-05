@@ -65,7 +65,7 @@
     - `pacstrap -i /mnt base`
 12. Instal paket penunjang:
 
-    - `pacman -i /mnt linux jre-openjdk-headless linux-headers grub sudo openssh nano tmux efibootmgr`
+    - `pacstrap -i /mnt linux jre-openjdk-headless linux-headers grub sudo openssh nano tmux efibootmgr`
 
       > Kiat: Agar dapat benar-benar menginstal paket-paket di atas pada situasi penyiapan yang sesempit dan seoptimal ini; Maka jalankanlah perintah-perintah di bawah ini setiap kali berhasil menginstal satu paket:
       > - `arch-chroot /mnt`
