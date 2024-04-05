@@ -1,3 +1,11 @@
+### Deskripsi
+Dengan instalasi sistem operasi tipe B ini, perangkat penyimpanan akan memiliki dua sistem operasi. Dengan struktur partisi sebagai berikut:
+- `/dev/sda1` merupakan partisi EFI.
+- `/dev/sda2` merupakan partisi Microsoft reserved.
+- `/dev/sda3` merupakan partisi instalasi sistem operasi Windows.
+- `/dev/sda4` merupakan partisi Windows Recovery Environemnt.
+
+Sehingga partisi `/dev/sda3` akan diciutkan ke partisi `/dev/sda5` yang didedikasikan khusus untuk partisi instalasi sistem operasi Server Minecraft dengan metode pemartisian non LVM alias standar.
 ### Prasyarat
 - Unduh [ISO Arch Linux](https://archlinux.org/download/).
 - Unduh [ISO Media Instalasi Windows](https://aka.ms/DownloadWindows) atau Pengelola Penyimpanan Live Windows PE seperti [MiniTool Partition Wizard Bootable](https://www.partitionwizard.com/partition-wizard-bootable-cd.html).
@@ -19,32 +27,26 @@
 2. Dapatkan daftar perangkat penyimpanan terhubung:
 
    - `lsblk`
-3. Hapus bersih tabel partisi perangkat penyimpanan dituju:
-
-   - `wipefs -a /dev/sda`
-4. Tulis bita nol ke seluruh sektor demi menjaga kestabilan kinerja perangkat penyimpanan:
-
-   - `dd if=/dev/zero of=/dev/sda status=progress`
-5. Konfigurasi perangkat penyimpanan dituju dengan `fdisk /dev/sda` lalu konfigurasi sebagai berikut:
+3. Konfigurasi perangkat penyimpanan dituju dengan `fdisk /dev/sda` lalu konfigurasi sebagai berikut:
 
    - `n` untuk memilih nomor partisi yang ingin dikonfigurasi.
    - `5` nomor partisi dipilih.
    - `Enter` dua kali untuk mengonfirmasi Sektor Pertama dan Sektor Terakhir.
    - `w` untuk menerapkan perubahan di atas.
-6. Format partisi:
+4. Format partisi:
 
    - `mkfs.ext4 /dev/sda5`
-7. Pasang partisi:
+5. Pasang partisi:
 
    - `mount /dev/sda5 /mnt`
    - `mkdir /boot/efi`
    - `mkdir /mnt/home`
    - `mount /dev/sda1 /boot/efi`
-8. Buat Tabel Berkas Sistem:
+6. Buat Tabel Berkas Sistem:
 
    - `mkdir /mnt/etc`
    - `genfstab -U -p /mnt >> /mnt/etc/fstab`
-9. Unduh paket satu per satu dengan `nano /etc/pacman.conf` lalu konfigurasi sebagai berikut:
+7. Unduh paket satu per satu dengan `nano /etc/pacman.conf` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
 
@@ -59,13 +61,13 @@
       37:  ParallelDownloads = 1
       ```
     </details>
-10. Pastikan internet terhubung:
+8. Pastikan internet terhubung:
 
    - `ping -c 3 google.com`
-11. Instal sistem seminimum mungkin:
+9. Instal sistem seminimum mungkin:
 
    - `pacstrap -i /mnt base`
-12. Instal paket penunjang:
+10. Instal paket penunjang:
 
    - `pacstrap -i /mnt linux jre-openjdk-headless linux-headers grub sudo openssh nano tmux efibootmgr`
 
@@ -77,10 +79,10 @@
      > - `history -c && history -w && exit`
 
      > Kiat: Penyimpanan tersisa sejumlah 21,112 Byte (mungkin blocks; tidak tahu. Karena tidak menggunakan `df -B1`) per 3 Maret 2024 setelah paket diinstal satu per satu dengan hati-hati.
-13. Beralih Terminal ke sistem yang baru diinstal:
+11. Beralih Terminal ke sistem yang baru diinstal:
 
    - `arch-chroot /mnt`
-14. Izinkan akses root melalui OpenSSH dengan `nano /etc/ssh/sshd_config` lalu konfigurasi sebagai berikut:
+12. Izinkan akses root melalui OpenSSH dengan `nano /etc/ssh/sshd_config` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
 
@@ -95,22 +97,22 @@
       33:  PermitRootLogin yes
       ```
     </details>
-15. Otomatis mulai OpenSSH saat penyalaan mesin:
+13. Otomatis mulai OpenSSH saat penyalaan mesin:
 
    - `systemctl enable sshd`
-16. Kompilasikan kernel:
+14. Kompilasikan kernel:
 
    - `mkinitcpio -p linux`
-17. Atur kata sandi pengguna root:
+15. Atur kata sandi pengguna root:
 
    - `passwd`
-18. Buat pengguna baru non root:
+16. Buat pengguna baru non root:
 
    - `useradd -m -g users -G wheel kevintaswin`
-19. Atur kata sandi untuk pengguna baru:
+17. Atur kata sandi untuk pengguna baru:
 
    - `passwd kevintaswin`
-20. Izinkan pengguna baru mengakses perintah istimewa dengan `EDITOR=nano visudo` lalu konfigurasi sebagai berikut:
+18. Izinkan pengguna baru mengakses perintah istimewa dengan `EDITOR=nano visudo` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
 
@@ -125,10 +127,10 @@
       108:  %wheel ALL=(ALL:ALL) ALL
       ```
     </details>
-22. Instal pemuat boot berbasis EFI:
+19. Instal pemuat boot berbasis EFI:
 
    - `grub-install --target=x86_64-efi --bootloader-id="Arch Linux" --recheck`
-23. Instankan proses hitung mundur saat boot dengan `nano /etc/default/grub` lalu konfigurasi sebagai berikut:
+20. Instankan proses hitung mundur saat boot dengan `nano /etc/default/grub` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
 
@@ -143,10 +145,10 @@
       4:  GRUB_TIMEOUT=0
       ```
     </details>
-24. Finalisasikan pembuatan GRUB:
+21. Finalisasikan pembuatan GRUB:
 
    - `grub-mkconfig -o /boot/grub/grub.cfg`
-25. Nonaktifkan sepenuhnya logging Journald dengan `nano /etc/systemd/journald.conf` lalu konfigurasi sebagai berikut:
+22. Nonaktifkan sepenuhnya logging Journald dengan `nano /etc/systemd/journald.conf` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
 
@@ -162,12 +164,12 @@
       ```
     </details>
 
-26. Periksa pemakaian penyimpanan sistem setelah dikonfigurasi:
+23. Periksa pemakaian penyimpanan sistem setelah dikonfigurasi:
    - `df -B1`
 
      > Kiat: Terpakai sejumlah 7,057,408 Byte per 3 Maret 2024.
 
-27. Mulai ulang ke sistem operasi Arch Linux yang baru saja dikonfigurasi:
+24. Mulai ulang ke sistem operasi Arch Linux yang baru saja dikonfigurasi:
 
    - `exit`
    - `umount -a`
