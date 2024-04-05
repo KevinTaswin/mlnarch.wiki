@@ -1,3 +1,11 @@
+### Deskripsi
+Dengan instalasi sistem operasi tipe A ini, perangkat penyimpanan akan memiliki dua sistem operasi. Dengan struktur partisi sebagai berikut:
+- `/dev/sda1` merupakan partisi EFI.
+- `/dev/sda2` merupakan partisi Microsoft reserved.
+- `/dev/sda3` merupakan partisi instalasi sistem operasi Windows.
+- `/dev/sda4` merupakan partisi Windows Recovery Environemnt.
+
+Sehingga partisi `/dev/sda3` akan diciutkan ke partisi `/dev/sda5` yang didedikasikan khusus untuk partisi instalasi sistem operasi Server Minecraft.
 ### Prasyarat
 - Unduh [ISO Arch Linux](https://archlinux.org/download/).
 - Unduh [ISO Media Instalasi Windows](https://aka.ms/DownloadWindows) atau Pengelola Penyimpanan Live Windows PE seperti [MiniTool Partition Wizard Bootable](https://www.partitionwizard.com/partition-wizard-bootable-cd.html).
@@ -19,13 +27,7 @@
 2. Dapatkan daftar perangkat penyimpanan terhubung:
 
    - `lsblk`
-3. Hapus bersih tabel partisi perangkat penyimpanan dituju:
-
-   - `wipefs -a /dev/sda`
-4. Tulis bita nol ke seluruh sektor demi menjaga kestabilan kinerja perangkat penyimpanan:
-
-   - `dd if=/dev/zero of=/dev/sda status=progress`
-5. Konfigurasi perangkat penyimpanan dituju dengan `fdisk /dev/sda` lalu konfigurasi sebagai berikut:
+3. Konfigurasi perangkat penyimpanan dituju dengan `fdisk /dev/sda` lalu konfigurasi sebagai berikut:
 
    - `n` untuk memilih nomor partisi yang ingin dikonfigurasi.
    - `5` nomor partisi dipilih.
@@ -34,7 +36,7 @@
    - `5` untuk mengubah tipe berkas sistem untuk partisi nomor 5.
    - `44` untuk memilih tipe berkas sistem LVM.
    - `w` untuk menerapkan perubahan di atas.
-6. Siapkan penyimpanan volume LVM:
+4. Siapkan penyimpanan volume LVM:
 
    - `pvcreate --dataalignment 1m /dev/sda5`
    - `vgcreate volgroup0 /dev/sda5`
@@ -43,22 +45,22 @@
    - `modprobe dm_mod`
    - `vgscan`
    - `vgchange -ay`
-7. Format volume logikal:
+5. Format volume logikal:
 
    - `mkfs.ext4 /dev/volgroup0/lv_root`
    - `mkfs.ext4 /dev/volgroup0/lv_home`
-8. Pasang volume logikal:
+6. Pasang volume logikal:
 
    - `mount /dev/volgroup0/lv_root /mnt`
    - `mkdir /boot/efi`
    - `mkdir /mnt/home`
    - `mount /dev/sda1 /boot/efi`
    - `mount /dev/volgroup0/lv_home /mnt/home`
-9. Buat Tabel Berkas Sistem:
+7. Buat Tabel Berkas Sistem:
 
    - `mkdir /mnt/etc`
    - `genfstab -U -p /mnt >> /mnt/etc/fstab`
-10. Unduh paket satu per satu dengan `nano /etc/pacman.conf` lalu konfigurasi sebagai berikut:
+8. Unduh paket satu per satu dengan `nano /etc/pacman.conf` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
 
@@ -73,13 +75,13 @@
       37:  ParallelDownloads = 1
       ```
     </details>
-11. Pastikan internet terhubung:
+9. Pastikan internet terhubung:
 
    - `ping -c 3 google.com`
-12. Instal sistem seminimum mungkin:
+10. Instal sistem seminimum mungkin:
 
    - `pacstrap -i /mnt base`
-13. Instal paket penunjang:
+11. Instal paket penunjang:
 
    - `pacstrap -i /mnt linux jre-openjdk-headless linux-headers grub sudo openssh nano tmux efibootmgr`
 
@@ -87,10 +89,10 @@
      > - Deteksi sistem operasi lain pada pemuat boot GRUB: `dosfstools`, `mtools`, `os-prober`.
      > - Buat WLAN untuk bekerja: `linux-firmware`.
      > - Lainnya: `intel-ucode`, `base-devel`.
-14. Beralih Terminal ke sistem yang baru diinstal:
+12. Beralih Terminal ke sistem yang baru diinstal:
 
    - `arch-chroot /mnt`
-15. Izinkan akses root melalui OpenSSH dengan `nano /etc/ssh/sshd_config` lalu konfigurasi sebagai berikut:
+13. Izinkan akses root melalui OpenSSH dengan `nano /etc/ssh/sshd_config` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
 
@@ -105,10 +107,10 @@
       33:  PermitRootLogin yes
       ```
     </details>
-16. Otomatis mulai OpenSSH saat penyalaan mesin:
+14. Otomatis mulai OpenSSH saat penyalaan mesin:
 
    - `systemctl enable sshd`
-17. Tambah modul LVM saat boot dengan `nano /etc/mkinitcpio.conf` lalu konfigurasi sebagai berikut:
+15. Tambah modul LVM saat boot dengan `nano /etc/mkinitcpio.conf` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
 
@@ -123,19 +125,19 @@
       52:  HOOKS=(base udev autodetect modconf kms keyboard keymap consolefont block lvm2 filesystems fsck
       ```
     </details>
-18. Kompilasikan kernel:
+16. Kompilasikan kernel:
 
    - `mkinitcpio -p linux`
-19. Atur kata sandi pengguna root:
+17. Atur kata sandi pengguna root:
 
    - `passwd`
-20. Buat pengguna baru non root:
+18. Buat pengguna baru non root:
 
    - `useradd -m -g users -G wheel kevintaswin`
-21. Atur kata sandi untuk pengguna baru:
+19. Atur kata sandi untuk pengguna baru:
 
    - `passwd kevintaswin`
-22. Izinkan pengguna baru mengakses perintah istimewa dengan `EDITOR=nano visudo` lalu konfigurasi sebagai berikut:
+20. Izinkan pengguna baru mengakses perintah istimewa dengan `EDITOR=nano visudo` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
 
@@ -150,10 +152,10 @@
       108:  %wheel ALL=(ALL:ALL) ALL
       ```
     </details>
-24. Instal pemuat boot berbasis EFI:
+21. Instal pemuat boot berbasis EFI:
 
    - `grub-install --target=x86_64-efi --bootloader-id="Arch Linux" --recheck`
-25. Instankan proses hitung mundur saat boot dengan `nano /etc/default/grub` lalu konfigurasi sebagai berikut:
+22. Instankan proses hitung mundur saat boot dengan `nano /etc/default/grub` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
 
@@ -168,10 +170,10 @@
       4:  GRUB_TIMEOUT=0
       ```
     </details>
-26. Finalisasikan pembuatan GRUB:
+23. Finalisasikan pembuatan GRUB:
 
    - `grub-mkconfig -o /boot/grub/grub.cfg`
-27. Nonaktifkan sepenuhnya logging Journald dengan `nano /etc/systemd/journald.conf` lalu konfigurasi sebagai berikut:
+24. Nonaktifkan sepenuhnya logging Journald dengan `nano /etc/systemd/journald.conf` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
 
@@ -186,7 +188,7 @@
       20:  Storage=none
       ```
     </details>
-28. Mulai ulang ke sistem operasi Arch Linux yang baru saja dikonfigurasi:
+25. Mulai ulang ke sistem operasi Arch Linux yang baru saja dikonfigurasi:
 
    - `exit`
    - `umount -a`
