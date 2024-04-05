@@ -41,3 +41,5 @@ Lihat sebelah kanan laman ini.
 || MiB ( bytes)||
 
 *) excl. LICENSE
+
+   > Kiat: Gunakan situs https://www.xconvert.com/unit-converter/bytes-to-mebibytes untuk mengonversi Bita ke Mebibita.
