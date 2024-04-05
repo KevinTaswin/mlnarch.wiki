@@ -221,16 +221,16 @@
     - `timedatectl set-ntp true`
 8. Buat layanan kecepatan kipas selalu maksimum setiap saat dengan `nano /usr/lib/systemd/system/setfanspeed.service` lalu konfigurasi sebagai berikut:
 
-        [Unit]
-        Description=Set maximum fan speed RPM
+       [Unit]
+       Description=Set maximum fan speed RPM
 
-        [Service]
-        ExecStart=/bin/bash -c 'echo 0 > /sys/devices/platform/asus-nb-wmi/hwmon/hwmon[[:print:]]*/pwm1_enable'
-        KillMode=process
-        Restart=always
+       [Service]
+       ExecStart=/bin/bash -c 'echo 0 > /sys/devices/platform/asus-nb-wmi/hwmon/hwmon[[:print:]]*/pwm1_enable'
+       KillMode=process
+       Restart=always
 
-        [Install]
-        WantedBy=multi-user.target
+       [Install]
+       WantedBy=multi-user.target
 9. Otomatis mulai layanan kecepatan kipas selalu maksimum saat penyalaan mesin:
 
     - `systemctl enable --now setfanspeed.service`
