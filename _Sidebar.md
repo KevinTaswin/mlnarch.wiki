@@ -61,24 +61,24 @@
    - [4.30](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsvaultconfigyml) plugins/Vault/config.yml
    - [4.31](https://github.com/KevinTaswin/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginschunkyconfigyml) plugins/Chunky/config.yml
 
-- [Kiat Server Minecraft](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Server-Minecraft)
-   - [5.1](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Server-Minecraft#tambah-pemain-java-baru-ke-daftar-putih) Tambah Pemain Java Baru ke Daftar Putih
-   - [5.2](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Server-Minecraft#tambah-pemain-bedrock-baru-ke-daftar-putih) Tambah Pemain Bedrock Baru ke Daftar Putih
-   - [5.3](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Server-Minecraft#ubah-grup-pemain-baru) Ubah Grup Pemain Baru
-   - [5.4](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Server-Minecraft#mulai-ulang-salah-satu-plug-in) Mulai Ulang Salah Satu Plug In
-   - [5.5](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Server-Minecraft#daftar-perintah-yang-diperbolehkan) Daftar Perintah Yang Diperbolehkan
-
 - [Kiat Sistem Operasi](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi)
-   - [6.1](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#menghapus-entri-boot-dari-pengaturan-firmware-efi-melalui-efi-shell) Menghapus Entri Boot dari Pengaturan Firmware EFI (Melalui EFI Shell)
-   - [6.2](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#pencadangan-keseluruhan-server-minecraft) Pencadangan Keseluruhan Server Minecraft
-   - [6.3](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#penarikan-keseluruhan-berkas-pencadangan) Penarikan Keseluruhan Berkas Pencadangan]
-   - [6.4](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#pendorongan-keseluruhan-berkas-server-minecraft) Pendorongan Keseluruhan Berkas Server Minecraft
-   - [6.5](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#pemulihan-keseluruhan-server-minecraft) Pemulihan Keseluruhan Server Minecraft
-   - [6.6](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#beralih-sesi-terminal) Beralih Sesi Terminal
-   - [6.7](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#hapus-alamat-ip-dinamis) Hapus Alamat IP Dinamis
-   - [6.8](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#setelan-utilitas-top) Setelan Utilitas top
-   - [6.9](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#mendiagnosis-kurangnya-modul-kernel) Mendiagnosis Kurangnya Modul Kernel
-   - [6.10](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#tampilkan-sisa-penyimpanan-keseluruhan) Tampilkan Sisa Penyimpanan Keseluruhan
-   - [6.11](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#tampilkan-ukuran-total-direktori-saat-ini) Tampilkan Ukuran Total Direktori Saat Ini
-   - [6.12](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#prioritaskan-proses-java) Prioritaskan Proses Java
-   - [6.13](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#memperbarui-perangkat-lunak-server-dan-plug-in-seiring-berjalannya-waktu) Memperbarui Perangkat Lunak Server dan Plug In Seiring Berjalannya Waktu
+   - [5.1](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#menghapus-entri-boot-dari-pengaturan-firmware-efi-melalui-efi-shell) Menghapus Entri Boot dari Pengaturan Firmware EFI (Melalui EFI Shell)
+   - [5.2](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#pencadangan-keseluruhan-server-minecraft) Pencadangan Keseluruhan Server Minecraft
+   - [5.3](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#penarikan-keseluruhan-berkas-pencadangan) Penarikan Keseluruhan Berkas Pencadangan]
+   - [5.4](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#pendorongan-keseluruhan-berkas-server-minecraft) Pendorongan Keseluruhan Berkas Server Minecraft
+   - [5.5](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#pemulihan-keseluruhan-server-minecraft) Pemulihan Keseluruhan Server Minecraft
+   - [5.6](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#beralih-sesi-terminal) Beralih Sesi Terminal
+   - [5.7](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#hapus-alamat-ip-dinamis) Hapus Alamat IP Dinamis
+   - [5.8](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#setelan-utilitas-top) Setelan Utilitas top
+   - [5.9](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#mendiagnosis-kurangnya-modul-kernel) Mendiagnosis Kurangnya Modul Kernel
+   - [5.10](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#tampilkan-sisa-penyimpanan-keseluruhan) Tampilkan Sisa Penyimpanan Keseluruhan
+   - [5.11](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#tampilkan-ukuran-total-direktori-saat-ini) Tampilkan Ukuran Total Direktori Saat Ini
+   - [5.12](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#prioritaskan-proses-java) Prioritaskan Proses Java
+   - [5.13](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#memperbarui-perangkat-lunak-server-dan-plug-in-seiring-berjalannya-waktu) Memperbarui Perangkat Lunak Server dan Plug In Seiring Berjalannya Waktu
+
+- [Kiat Server Minecraft](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Server-Minecraft)
+   - [6.1](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Server-Minecraft#tambah-pemain-java-baru-ke-daftar-putih) Tambah Pemain Java Baru ke Daftar Putih
+   - [6.2](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Server-Minecraft#tambah-pemain-bedrock-baru-ke-daftar-putih) Tambah Pemain Bedrock Baru ke Daftar Putih
+   - [6.3](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Server-Minecraft#ubah-grup-pemain-baru) Ubah Grup Pemain Baru
+   - [6.4](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Server-Minecraft#mulai-ulang-salah-satu-plug-in) Mulai Ulang Salah Satu Plug In
+   - [6.5](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Server-Minecraft#daftar-perintah-yang-diperbolehkan) Daftar Perintah Yang Diperbolehkan
