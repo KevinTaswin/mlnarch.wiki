@@ -1630,3 +1630,19 @@ groups:
 1:     update-check: false
 ```
 </details>
+
+### plugins/Chunky/config.yml
+<details>
+   <summary>Sebelum</summary>
+
+```yml
+8:     silent: false
+```
+</details>
+<details open>
+<summary>Sesudah</summary>
+
+```yml
+8:     silent: true
+```
+</details>
