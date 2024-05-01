@@ -1,5 +1,5 @@
 ### Prasyarat
-- Perangkat Lunak Server Minecraft PaperMC: https://papermc.io/downloads/paper
+- Perangkat Lunak Server Minecraft PaperMC: https://papermc.io/downloads/paper.
 - Unduh Plug In pada tabel berikut:
 
    ||Plug In|Deskripsi|Sumber|
@@ -27,19 +27,19 @@
 
 ### Instalasi Perangkat Lunak Server Minecraft
 
-2. Pembuatan Direktori Server
+2. Pembuatan Direktori Server:
 
     - `mkdir papermc/`
     - `cd papermc/`
-3. Mendong Berkas Perangkat Lunak Server PaperMC
+3. Mendong Berkas Perangkat Lunak Server PaperMC:
 
     - `scp C:\Users\KevinTaswin\Downloads\paper-1.XX.X-XXX.jar kevintaswin@192.168.1.253:/home/kevintaswin`
-4. Memulai Server PaperMC
+4. Memulai Server PaperMC:
 
     - `java -Xmx2881M -Xms2881M -Dpaper.playerconnection.keepalive=31556952 -jar paper-1.XX.X-XXX.jar nogui`
-5. Setujui Perjanjian Lisensi Pengguna Akhir
+5. Setujui Perjanjian Lisensi Pengguna Akhir:
 
     - `nano eula.txt`
-6. Dorong 20 Plug In ke Server
+6. Dorong 20 Plug In ke Server:
 
     - `scp "C:\Users\KevinTaswin\Downloads\PlugIn\*" kevintaswin@192.168.1.253:/home/kevintaswin/papermc/plugins`
