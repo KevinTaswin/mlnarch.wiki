@@ -78,10 +78,10 @@
    - `cd ~/newpapermc/`
 - Dorong perangkat lunak server Paper terbaru ke direktori pembaruan:
 
-   - `scp C:\Users\kevintaswin\Downloads\paper-1.xx.x-xxx.jar kevintaswin@192.168.1.253:/home/kevintaswin/newpapermc/`
+   - `scp C:\Users\kevintaswin\Downloads\paper-1.XX.X-XXX.jar kevintaswin@192.168.1.253:/home/kevintaswin/newpapermc/`
 - Mulai server Paper supaya berkas-berkas yang diperlukan diunduh dan setujui EULA:
 
-   - `java -Xmx2881M -Xms2881M -Dpaper.playerconnection.keepalive=31556952 -jar paper-1.xx.x-xxx.jar nogui`
+   - `java -Xmx2881M -Xms2881M -Dpaper.playerconnection.keepalive=31556952 -jar paper-1.XX.X-XXX.jar nogui`
    - `nano eula.txt`
 - Pindahkan folder-folder berikut pada direktori server sebelumnya ke direktori pembaruan dan uji coba server:
 
@@ -92,7 +92,7 @@
    - `mv ~/papermc/world/ .`
    - `mv ~/papermc/world_nether/ .`
    - `mv ~/papermc/world_the_end/ .`
-   - `java -Xmx2881M -Xms2881M -Dpaper.playerconnection.keepalive=31556952 -jar paper-1.xx.x-xxx.jar nogui`
+   - `java -Xmx2881M -Xms2881M -Dpaper.playerconnection.keepalive=31556952 -jar paper-1.XX.X-XXX.jar nogui`
 - Hapus versi Plug In sebelumnya:
 
    - `rm plugins/floodgate-spigot.jar`
