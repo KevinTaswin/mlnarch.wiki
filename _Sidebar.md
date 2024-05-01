@@ -59,6 +59,7 @@
    - [4.28](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginspl-hide-proconfigyml) plugins/Pl-Hide-Pro/config.yml
    - [4.29](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsprotocollibconfigyml) plugins/ProtocolLib/config.yml
    - [4.30](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsvaultconfigyml) plugins/Vault/config.yml
+   - [4.31](https://github.com/KevinTaswin/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginschunkyconfigyml) plugins/Chunky/config.yml
 
 - [Kiat Server Minecraft](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Server-Minecraft)
    - [5.1](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Server-Minecraft#tambah-pemain-java-baru-ke-daftar-putih) Tambah Pemain Java Baru ke Daftar Putih
