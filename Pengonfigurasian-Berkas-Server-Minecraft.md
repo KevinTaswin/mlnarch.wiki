@@ -825,16 +825,16 @@ Aliases:
    <summary>Sebelum</summary>
 
 ```yml
-1424:       Enabled: true
-1425:       Tab: true
+1424:   Enabled: true
+1425:   Tab: true
 ```
 </details>
 <details open>
 <summary>Sesudah</summary>
 
 ```yml
-1424:       Enabled: false
-1425:       Tab: false
+1424:   Enabled: false
+1425:   Tab: false
 ```
 </details>
 
