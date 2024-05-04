@@ -78,18 +78,18 @@ Sehingga partisi `/dev/sda3` akan diciutkan ke partisi `/dev/sda5` yang didedika
    - `ping -c 3 google.com`
 10. Instal sistem seminimum mungkin:
 
-   - `pacstrap -i /mnt base`
+    - `pacstrap -i /mnt base`
 11. Instal paket penunjang:
 
-   - `pacstrap -i /mnt linux jre-openjdk-headless linux-headers grub sudo openssh nano tmux efibootmgr`
+    - `pacstrap -i /mnt linux jre-openjdk-headless linux-headers grub sudo openssh nano tmux efibootmgr`
 
-     > Kiat: Jika dirasa kecepatan unduh lambat, coba `systemctl restart --now systemd-networkd` sebelum perintah di atas diekskusi (lakukan secepat mungkin):
-     > - Deteksi sistem operasi lain pada pemuat boot GRUB: `dosfstools`, `mtools`, `os-prober`.
-     > - Buat WLAN untuk bekerja: `linux-firmware`.
-     > - Lainnya: `intel-ucode`, `base-devel`.
+      > Kiat: Jika dirasa kecepatan unduh lambat, coba `systemctl restart --now systemd-networkd` sebelum perintah di atas diekskusi (lakukan secepat mungkin):
+      > - Deteksi sistem operasi lain pada pemuat boot GRUB: `dosfstools`, `mtools`, `os-prober`.
+      > - Buat WLAN untuk bekerja: `linux-firmware`.
+      > - Lainnya: `intel-ucode`, `base-devel`.
 12. Beralih Terminal ke sistem yang baru diinstal:
 
-   - `arch-chroot /mnt`
+    - `arch-chroot /mnt`
 13. Izinkan akses root melalui OpenSSH dengan `nano /etc/ssh/sshd_config` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
@@ -107,7 +107,7 @@ Sehingga partisi `/dev/sda3` akan diciutkan ke partisi `/dev/sda5` yang didedika
     </details>
 14. Otomatis mulai OpenSSH saat penyalaan mesin:
 
-   - `systemctl enable sshd`
+    - `systemctl enable sshd`
 15. Tambah modul LVM saat boot dengan `nano /etc/mkinitcpio.conf` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
@@ -125,16 +125,16 @@ Sehingga partisi `/dev/sda3` akan diciutkan ke partisi `/dev/sda5` yang didedika
     </details>
 16. Kompilasikan kernel:
 
-   - `mkinitcpio -p linux`
+    - `mkinitcpio -p linux`
 17. Atur kata sandi pengguna root:
 
-   - `passwd`
+    - `passwd`
 18. Buat pengguna baru non root:
 
-   - `useradd -m -g users -G wheel kevintaswin`
+    - `useradd -m -g users -G wheel kevintaswin`
 19. Atur kata sandi untuk pengguna baru:
 
-   - `passwd kevintaswin`
+    - `passwd kevintaswin`
 20. Izinkan pengguna baru mengakses perintah istimewa dengan `EDITOR=nano visudo` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
@@ -152,7 +152,7 @@ Sehingga partisi `/dev/sda3` akan diciutkan ke partisi `/dev/sda5` yang didedika
     </details>
 21. Instal pemuat boot berbasis EFI:
 
-   - `grub-install --target=x86_64-efi --bootloader-id="Arch Linux" --recheck`
+    - `grub-install --target=x86_64-efi --bootloader-id="Arch Linux" --recheck`
 22. Instankan proses hitung mundur saat boot dengan `nano /etc/default/grub` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
@@ -170,7 +170,7 @@ Sehingga partisi `/dev/sda3` akan diciutkan ke partisi `/dev/sda5` yang didedika
     </details>
 23. Finalisasikan pembuatan GRUB:
 
-   - `grub-mkconfig -o /boot/grub/grub.cfg`
+    - `grub-mkconfig -o /boot/grub/grub.cfg`
 24. Nonaktifkan logging Journald dengan `nano /etc/systemd/journald.conf` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
@@ -188,9 +188,9 @@ Sehingga partisi `/dev/sda3` akan diciutkan ke partisi `/dev/sda5` yang didedika
     </details>
 25. Mulai ulang ke sistem operasi Arch Linux yang baru saja dikonfigurasi:
 
-   - `exit`
-   - `umount -a`
-   - `reboot`
+    - `exit`
+    - `umount -a`
+    - `reboot`
 ### Pascainstalasi
 1. Setel penyedia DNS dengan `nano /etc/resolv.conf` lalu konfigurasi sebagai berikut:
 
