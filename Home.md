@@ -1,9 +1,7 @@
 ### Selamat Datang!
 Boleh saja jikakalau mau diikuti.
-
-Informasi Lebih Lanjut
+### Informasi Lebih Lanjut
 Lihat sebelah kanan laman ini.
-
 ### Mengkomitkan Perubahan Cabang Repositori
 1. Instal paket gdown Python pengunduh berkas dari Google Drive:
 
