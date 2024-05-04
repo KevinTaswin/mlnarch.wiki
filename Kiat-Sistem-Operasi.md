@@ -3,33 +3,33 @@
 - `bcfg boot dump -b`
 - `bcfg boot rm XX`
 
-  > Ubah **XX** menjadi nomor entri yang ingin dihapus.
+  > Kiat: Ubah **XX** menjadi nomor entri yang ingin dihapus.
 - `reset -c`
 
 ### Pencadangan Keseluruhan Server Minecraft
-- `cd ~/papermc && sudo tar -czvf ~/mlnarch-xx.x_serv_YYYYMMDD-HHMMSS.tar.gz * .??* && sudo tar -czvf ~/mlnarch-xx.x_worl_YYYYMMDD-HHMMSS.tar.gz world world_nether world_the_end && cd ~`
+- `cd ~/papermc && sudo tar -czvf ~/mlnarch-XX.X_serv_YYYYMMDD-HHMMSS.tar.gz * .??* && sudo tar -czvf ~/mlnarch-XX.X_worl_YYYYMMDD-HHMMSS.tar.gz world world_nether world_the_end && cd ~`
 
   > Rujukan: https://stackoverflow.com/a/21403817. Gunakan utilitas `stat` untuk mendapatkan detik spesifik kapan pencadangan selesai diarsipkan menjadi tar.
 ### Penarikan Keseluruhan Berkas Pencadangan
 
-- `scp kevintaswin@192.168.1.253:/home/kevintaswin/mlnarch-xx.x_serv_YYYYMMDD-HHMMSS.tar.gz C:\Users\kevintaswin\Downloads`
+- `scp kevintaswin@192.168.1.253:/home/kevintaswin/mlnarch-XX.X_serv_YYYYMMDD-HHMMSS.tar.gz C:\Users\kevintaswin\Downloads`
 ### Pendorongan Keseluruhan Berkas Server Minecraft
 
-- `scp C:\Users\kevintaswin\Downloads\mlnarch-xx.x_serv_YYYYMMDD-HHMMSS.tar.gz kevintaswin@192.168.1.253:/home/kevintaswin/`
+- `scp C:\Users\kevintaswin\Downloads\mlnarch-XX.X_serv_YYYYMMDD-HHMMSS.tar.gz kevintaswin@192.168.1.253:/home/kevintaswin/`
 ### Pemulihan Keseluruhan Server Minecraft
 
 - `mkdir papermc`
 - `cd papermc/`
-- `tar -xzvf ../mlnarch-xx.x_serv_YYYYMMDD-HHMMSS.tar.gz`
+- `tar -xzvf ../mlnarch-XX.X_serv_YYYYMMDD-HHMMSS.tar.gz`
 
    atau
-- `tar -xzvf ../mlnarch-xx.x_worl_YYYYMMDD-HHMMSS.tar.gz`
+- `tar -xzvf ../mlnarch-XX.X_worl_YYYYMMDD-HHMMSS.tar.gz`
 ### Beralih Sesi Terminal
 
 - `tmux`
 - `tmux attach -t 0`
 
-   > Gunakan `tmux list-sessions` untuk mendapatkan daftar sesi yang aktif.
+   > Kiat: Gunakan `tmux list-sessions` untuk mendapatkan daftar sesi yang aktif.
 ### Hapus Alamat IP Dinamis
 
 - `ip addr del ALAMAT-IP-SAAT-INI KARTU-ANTARMUKA-JARINGAN`
@@ -65,10 +65,10 @@
 
 - `top`
 
-   > Lihat dan ingat angka PID proses Java.
+   > Kiat: Lihat dan ingat angka PID proses Java.
 - `sudo renice -20 -p PID`
 
-   > Ubah `PID` Java sesuai kondisi.
+   > Kiat: Ubah `PID` Java sesuai kondisi.
 ### Memperbarui Perangkat Lunak Server dan Plug In Seiring Berjalannya Waktu
 > [!CAUTION]
 > Harap sebelumnya melakukan [Pencadangan Keseluruhan Server Minecraft](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#pencadangan-keseluruhan-server-minecraft) terlebih dahulu.
