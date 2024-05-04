@@ -1,84 +1,85 @@
 ## Daftar Isi
-- [Beranda](https://github.com/KevinTaswin17/mlnarch/wiki)
-   - [1.1](https://github.com/KevinTaswin17/mlnarch/wiki#selamat-datang) Selamat Datang!
-   - [1.2](https://github.com/KevinTaswin17/mlnarch/wiki#mengkomitkan-perubahan-cabang-repositori) Mengkomitkan Perubahan Cabang Repositori
-   - [1.3](https://github.com/KevinTaswin17/mlnarch/wiki#templat-rilis) Templat Rilis
+- [Home](https://github.com/KevinTaswin/mlnarch/wiki)
+   - [1.1](https://github.com/KevinTaswin/mlnarch/wiki#selamat-datang) Selamat Datang!
+   - [1.2](https://github.com/KevinTaswin/mlnarch/wiki#informasi-lebih-lanjut) Informasi Lebih Lanjut
+   - [1.3](https://github.com/KevinTaswin/mlnarch/wiki#mengkomitkan-perubahan-cabang-repositori) Mengkomitkan Perubahan Cabang Repositori
+   - [1.4](https://github.com/KevinTaswin/mlnarch/wiki#templat-rilis) Templat Rilis
 
-- [Instalasi Sistem Operasi ‐ Tipe A](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Sistem-Operasi-%E2%80%90-Tipe-A)
-   - [2a.1](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Sistem-Operasi-%E2%80%90-Tipe-A#deskripsi) Deskripsi
-   - [2a.2](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Sistem-Operasi-%E2%80%90-Tipe-A#prasyarat) Prasyarat
-   - [2a.3](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Sistem-Operasi-%E2%80%90-Tipe-A#prainstalasi) Prainstalasi
-   - [2a.4](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Sistem-Operasi-%E2%80%90-Tipe-A#instalasi) Instalasi
-   - [2a.5](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Sistem-Operasi-%E2%80%90-Tipe-A#pascainstalasi) Pascainstalasi
+- [Instalasi Sistem Operasi ‐ Tipe A](https://github.com/KevinTaswin/mlnarch/wiki/Instalasi-Sistem-Operasi-%E2%80%90-Tipe-A)
+   - [2a.1](https://github.com/KevinTaswin/mlnarch/wiki/Instalasi-Sistem-Operasi-%E2%80%90-Tipe-A#deskripsi) Deskripsi
+   - [2a.2](https://github.com/KevinTaswin/mlnarch/wiki/Instalasi-Sistem-Operasi-%E2%80%90-Tipe-A#prasyarat) Prasyarat
+   - [2a.3](https://github.com/KevinTaswin/mlnarch/wiki/Instalasi-Sistem-Operasi-%E2%80%90-Tipe-A#prainstalasi) Prainstalasi
+   - [2a.4](https://github.com/KevinTaswin/mlnarch/wiki/Instalasi-Sistem-Operasi-%E2%80%90-Tipe-A#instalasi) Instalasi
+   - [2a.5](https://github.com/KevinTaswin/mlnarch/wiki/Instalasi-Sistem-Operasi-%E2%80%90-Tipe-A#pascainstalasi) Pascainstalasi
 
-- [Instalasi Sistem Operasi ‐ Tipe B](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Sistem-Operasi-%E2%80%90-Tipe-B)
-   - [2b.1](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Sistem-Operasi-%E2%80%90-Tipe-B#deskripsi) Deskripsi
-   - [2b.2](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Sistem-Operasi-%E2%80%90-Tipe-B#prasyarat) Prasyarat
-   - [2b.3](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Sistem-Operasi-%E2%80%90-Tipe-B#prainstalasi) Prainstalasi
-   - [2b.4](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Sistem-Operasi-%E2%80%90-Tipe-B#instalasi) Instalasi
-   - [2b.5](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Sistem-Operasi-%E2%80%90-Tipe-B#pascainstalasi) Pascainstalasi
+- [Instalasi Sistem Operasi ‐ Tipe B](https://github.com/KevinTaswin/mlnarch/wiki/Instalasi-Sistem-Operasi-%E2%80%90-Tipe-B)
+   - [2b.1](https://github.com/KevinTaswin/mlnarch/wiki/Instalasi-Sistem-Operasi-%E2%80%90-Tipe-B#deskripsi) Deskripsi
+   - [2b.2](https://github.com/KevinTaswin/mlnarch/wiki/Instalasi-Sistem-Operasi-%E2%80%90-Tipe-B#prasyarat) Prasyarat
+   - [2b.3](https://github.com/KevinTaswin/mlnarch/wiki/Instalasi-Sistem-Operasi-%E2%80%90-Tipe-B#prainstalasi) Prainstalasi
+   - [2b.4](https://github.com/KevinTaswin/mlnarch/wiki/Instalasi-Sistem-Operasi-%E2%80%90-Tipe-B#instalasi) Instalasi
+   - [2b.5](https://github.com/KevinTaswin/mlnarch/wiki/Instalasi-Sistem-Operasi-%E2%80%90-Tipe-B#pascainstalasi) Pascainstalasi
 
-- [Instalasi Sistem Operasi ‐ Tipe C](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Sistem-Operasi-%E2%80%90-Tipe-C)
-   - [2c.1](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Sistem-Operasi-%E2%80%90-Tipe-C#deskripsi) Deskripsi
-   - [2c.2](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Sistem-Operasi-%E2%80%90-Tipe-C#prasyarat) Prasyarat
-   - [2c.3](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Sistem-Operasi-%E2%80%90-Tipe-C#instalasi) Instalasi
-   - [2c.4](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Sistem-Operasi-%E2%80%90-Tipe-C#pascainstalasi) Pascainstalasi
+- [Instalasi Sistem Operasi ‐ Tipe C](https://github.com/KevinTaswin/mlnarch/wiki/Instalasi-Sistem-Operasi-%E2%80%90-Tipe-C)
+   - [2c.1](https://github.com/KevinTaswin/mlnarch/wiki/Instalasi-Sistem-Operasi-%E2%80%90-Tipe-C#deskripsi) Deskripsi
+   - [2c.2](https://github.com/KevinTaswin/mlnarch/wiki/Instalasi-Sistem-Operasi-%E2%80%90-Tipe-C#prasyarat) Prasyarat
+   - [2c.3](https://github.com/KevinTaswin/mlnarch/wiki/Instalasi-Sistem-Operasi-%E2%80%90-Tipe-C#instalasi) Instalasi
+   - [2c.4](https://github.com/KevinTaswin/mlnarch/wiki/Instalasi-Sistem-Operasi-%E2%80%90-Tipe-C#pascainstalasi) Pascainstalasi
 
-- [Instalasi Server Minecraft](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Server-Minecraft)
-   - [3.1](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Server-Minecraft#prasyarat) Prasyarat
-   - [3.2](https://github.com/KevinTaswin17/mlnarch/wiki/Instalasi-Server-Minecraft#instalasi-perangkat-lunak-server-minecraft) Instalasi Perangkat Lunak Server Minecraft
+- [Instalasi Server Minecraft](https://github.com/KevinTaswin/mlnarch/wiki/Instalasi-Server-Minecraft)
+   - [3.1](https://github.com/KevinTaswin/mlnarch/wiki/Instalasi-Server-Minecraft#prasyarat) Prasyarat
+   - [3.2](https://github.com/KevinTaswin/mlnarch/wiki/Instalasi-Server-Minecraft#instalasi-perangkat-lunak-server-minecraft) Instalasi Perangkat Lunak Server Minecraft
 
-- [Pengonfigurasian Berkas Server Minecraft](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft)
-   - [4.1](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#papermcserverproperties) papermc/server.properties
-   - [4.2](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#papermcwhitelistjson) papermc/whitelist.json
-   - [4.3](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#configpaper-globalyml) config/paper-global.yml
-   - [4.4](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#mulai-server-dan-berikan-akses-op-sementara) Mulai Server dan Berikan Akses OP Sementara
-   - [4.5](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsgeyser-spigotconfigyml) plugins/Geyser-Spigot/config.yml
-   - [4.6](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsfloodgateconfigyml) plugins/floodgate/config.yml
-   - [4.7](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsgeyserskinmanagerconfigyml) plugins/GeyserSkinManager/config.yml
-   - [4.8](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsveinminerconfigyml) plugins/VeinMiner/config.yml
-   - [4.9](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginscristreecapitatorconfigyml) plugins/CrisTreeCapitator/config.yml
-   - [4.10](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginschestsortconfigyml) plugins/ChestSort/config.yml
-   - [4.11](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginscmiconfigyml) plugins/CMI/config.yml
-   - [4.12](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginscmisettingsaliasyml) plugins/CMI/Settings/Alias.yml
-   - [4.13](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginscmisettingschatyml) plugins/CMI/Settings/Chat.yml
-   - [4.14](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginscmisettingshomesyml) plugins/CMI/Settings/Homes.yml
-   - [4.15](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginscmisettingstablistyml) plugins/CMI/Settings/TabList.yml
-   - [4.16](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginscmisettingstablistyml-baris-32-44) plugins/CMI/Settings/TabList.yml (Baris 32-44)
-   - [4.17](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#hapus-terjemahan-cmi-tidak-terpakai) Hapus Terjemahan CMI Tidak Terpakai
-   - [4.18](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginscmilibconfigyml) plugins/CMILib/config.yml
-   - [4.19](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#hapus-terjemahan-cmilib-tidak-terpakai) Hapus Terjemahan CMILib Tidak Terpakai
-   - [4.20](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsplaceholderapiconfigyml) plugins/PlaceholderAPI/config.yml
-   - [4.21](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsworldguardconfigyml) plugins/WorldGuard/config.yml
-   - [4.22](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsopenloginconfigyml) plugins/OpeNLogin/config.yml
-   - [4.23](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsworldeditconfigyml) plugins/WorldEdit/config.yml
-   - [4.24](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#mulai-server-dan-tunggu-nlogin-membuat-berkas-konfigurasinya) Mulai Server dan Tunggu NLogin Membuat Berkas Konfigurasinya
-   - [4.25](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsnloginconfigyml) plugins/nLogin/config.yml
-   - [4.26](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#cabut-akses-op-sementara) Cabut Akses OP Sementara
-   - [4.27](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#perizinan-dan-pemberbolehan-perilaku-dan-perintah) Perizinan dan Pemberbolehan Perilaku dan Perintah
-   - [4.28](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginspl-hide-proconfigyml) plugins/Pl-Hide-Pro/config.yml
-   - [4.29](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsprotocollibconfigyml) plugins/ProtocolLib/config.yml
-   - [4.30](https://github.com/KevinTaswin17/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsvaultconfigyml) plugins/Vault/config.yml
+- [Pengonfigurasian Berkas Server Minecraft](https://github.com/KevinTaswin/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft)
+   - [4.1](https://github.com/KevinTaswin/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#serverproperties) server.properties
+   - [4.2](https://github.com/KevinTaswin/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#whitelistjson) whitelist.json
+   - [4.3](https://github.com/KevinTaswin/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#configpaper-globalyml) config/paper-global.yml
+   - [4.4](https://github.com/KevinTaswin/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#mulai-server-dan-berikan-akses-op-sementara) Mulai Server dan Berikan Akses OP Sementara
+   - [4.5](https://github.com/KevinTaswin/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsgeyser-spigotconfigyml) plugins/Geyser-Spigot/config.yml
+   - [4.6](https://github.com/KevinTaswin/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsfloodgateconfigyml) plugins/floodgate/config.yml
+   - [4.7](https://github.com/KevinTaswin/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsgeyserskinmanagerconfigyml) plugins/GeyserSkinManager/config.yml
+   - [4.8](https://github.com/KevinTaswin/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsveinminerconfigyml) plugins/VeinMiner/config.yml
+   - [4.9](https://github.com/KevinTaswin/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginscristreecapitatorconfigyml) plugins/CrisTreeCapitator/config.yml
+   - [4.10](https://github.com/KevinTaswin/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginschestsortconfigyml) plugins/ChestSort/config.yml
+   - [4.11](https://github.com/KevinTaswin/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginscmiconfigyml) plugins/CMI/config.yml
+   - [4.12](https://github.com/KevinTaswin/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginscmisettingsaliasyml) plugins/CMI/Settings/Alias.yml
+   - [4.13](https://github.com/KevinTaswin/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginscmisettingschatyml) plugins/CMI/Settings/Chat.yml
+   - [4.14](https://github.com/KevinTaswin/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginscmisettingshomesyml) plugins/CMI/Settings/Homes.yml
+   - [4.15](https://github.com/KevinTaswin/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginscmisettingstablistyml) plugins/CMI/Settings/TabList.yml
+   - [4.16](https://github.com/KevinTaswin/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginscmisettingstablistyml-baris-32-44) plugins/CMI/Settings/TabList.yml (Baris 32-44)
+   - [4.17](https://github.com/KevinTaswin/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#hapus-terjemahan-cmi-tidak-terpakai) Hapus Terjemahan CMI Tidak Terpakai
+   - [4.18](https://github.com/KevinTaswin/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginscmilibconfigyml) plugins/CMILib/config.yml
+   - [4.19](https://github.com/KevinTaswin/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#hapus-terjemahan-cmilib-tidak-terpakai) Hapus Terjemahan CMILib Tidak Terpakai
+   - [4.20](https://github.com/KevinTaswin/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsplaceholderapiconfigyml) plugins/PlaceholderAPI/config.yml
+   - [4.21](https://github.com/KevinTaswin/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsworldguardconfigyml) plugins/WorldGuard/config.yml
+   - [4.22](https://github.com/KevinTaswin/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsopenloginconfigyml) plugins/OpeNLogin/config.yml
+   - [4.23](https://github.com/KevinTaswin/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsworldeditconfigyml) plugins/WorldEdit/config.yml
+   - [4.24](https://github.com/KevinTaswin/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#mulai-server-dan-tunggu-nlogin-membuat-berkas-konfigurasinya) Mulai Server dan Tunggu NLogin Membuat Berkas Konfigurasinya
+   - [4.25](https://github.com/KevinTaswin/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsnloginconfigyml) plugins/nLogin/config.yml
+   - [4.26](https://github.com/KevinTaswin/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#cabut-akses-op-sementara) Cabut Akses OP Sementara
+   - [4.27](https://github.com/KevinTaswin/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#perizinan-dan-pemberbolehan-perilaku-dan-perintah) Perizinan dan Pemberbolehan Perilaku dan Perintah
+   - [4.28](https://github.com/KevinTaswin/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginspl-hide-proconfigyml) plugins/Pl-Hide-Pro/config.yml
+   - [4.29](https://github.com/KevinTaswin/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsprotocollibconfigyml) plugins/ProtocolLib/config.yml
+   - [4.30](https://github.com/KevinTaswin/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginsvaultconfigyml) plugins/Vault/config.yml
    - [4.31](https://github.com/KevinTaswin/mlnarch/wiki/Pengonfigurasian-Berkas-Server-Minecraft#pluginschunkyconfigyml) plugins/Chunky/config.yml
 
-- [Kiat Sistem Operasi](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi)
-   - [5.1](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#menghapus-entri-boot-dari-pengaturan-firmware-efi-melalui-efi-shell) Menghapus Entri Boot dari Pengaturan Firmware EFI (Melalui EFI Shell)
-   - [5.2](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#pencadangan-keseluruhan-server-minecraft) Pencadangan Keseluruhan Server Minecraft
-   - [5.3](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#penarikan-keseluruhan-berkas-pencadangan) Penarikan Keseluruhan Berkas Pencadangan]
-   - [5.4](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#pendorongan-keseluruhan-berkas-server-minecraft) Pendorongan Keseluruhan Berkas Server Minecraft
-   - [5.5](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#pemulihan-keseluruhan-server-minecraft) Pemulihan Keseluruhan Server Minecraft
-   - [5.6](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#beralih-sesi-terminal) Beralih Sesi Terminal
-   - [5.7](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#hapus-alamat-ip-dinamis) Hapus Alamat IP Dinamis
-   - [5.8](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#setelan-utilitas-top) Setelan Utilitas top
-   - [5.9](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#mendiagnosis-kurangnya-modul-kernel) Mendiagnosis Kurangnya Modul Kernel
-   - [5.10](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#tampilkan-sisa-penyimpanan-keseluruhan) Tampilkan Sisa Penyimpanan Keseluruhan
-   - [5.11](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#tampilkan-ukuran-total-direktori-saat-ini) Tampilkan Ukuran Total Direktori Saat Ini
-   - [5.12](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#prioritaskan-proses-java) Prioritaskan Proses Java
-   - [5.13](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Sistem-Operasi#memperbarui-perangkat-lunak-server-dan-plug-in-seiring-berjalannya-waktu) Memperbarui Perangkat Lunak Server dan Plug In Seiring Berjalannya Waktu
+- [Kiat Sistem Operasi](https://github.com/KevinTaswin/mlnarch/wiki/Kiat-Sistem-Operasi)
+   - [4.1](https://github.com/KevinTaswin/mlnarch/wiki/Kiat-Sistem-Operasi#menghapus-entri-boot-dari-pengaturan-firmware-efi-melalui-efi-shell) Menghapus Entri Boot dari Pengaturan Firmware EFI (Melalui EFI Shell)
+   - [4.2](https://github.com/KevinTaswin/mlnarch/wiki/Kiat-Sistem-Operasi#pencadangan-keseluruhan-server-minecraft) Pencadangan Keseluruhan Server Minecraft
+   - [4.3](https://github.com/KevinTaswin/mlnarch/wiki/Kiat-Sistem-Operasi#penarikan-keseluruhan-berkas-pencadangan) Penarikan Keseluruhan Berkas Pencadangan
+   - [4.4](https://github.com/KevinTaswin/mlnarch/wiki/Kiat-Sistem-Operasi#pendorongan-keseluruhan-berkas-server-minecraft) Pendorongan Keseluruhan Berkas Server Minecraft
+   - [4.5](https://github.com/KevinTaswin/mlnarch/wiki/Kiat-Sistem-Operasi#pemulihan-keseluruhan-server-minecraft) Pemulihan Keseluruhan Server Minecraft
+   - [4.6](https://github.com/KevinTaswin/mlnarch/wiki/Kiat-Sistem-Operasi#beralih-sesi-terminal) Beralih Sesi Terminal
+   - [4.7](https://github.com/KevinTaswin/mlnarch/wiki/Kiat-Sistem-Operasi#hapus-alamat-ip-dinamis) Hapus Alamat IP Dinamis
+   - [4.8](https://github.com/KevinTaswin/mlnarch/wiki/Kiat-Sistem-Operasi#setelan-utilitas-top) Setelan Utilitas top
+   - [4.9](https://github.com/KevinTaswin/mlnarch/wiki/Kiat-Sistem-Operasi#mendiagnosis-kurangnya-modul-kernel) Mendiagnosis Kurangnya Modul Kernel
+   - [4.10](https://github.com/KevinTaswin/mlnarch/wiki/Kiat-Sistem-Operasi#tampilkan-sisa-penyimpanan-keseluruhan) Tampilkan Sisa Penyimpanan Keseluruhan
+   - [4.11](https://github.com/KevinTaswin/mlnarch/wiki/Kiat-Sistem-Operasi#tampilkan-ukuran-total-direktori-saat-ini) Tampilkan Ukuran Total Direktori Saat Ini
+   - [4.12](https://github.com/KevinTaswin/mlnarch/wiki/Kiat-Sistem-Operasi#prioritaskan-proses-java) Prioritaskan Proses Java
+   - [4.13](https://github.com/KevinTaswin/mlnarch/wiki/Kiat-Sistem-Operasi#memperbarui-perangkat-lunak-server-dan-plug-in-seiring-berjalannya-waktu) Memperbarui Perangkat Lunak Server dan Plug In Seiring Berjalannya Waktu
 
-- [Kiat Server Minecraft](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Server-Minecraft)
-   - [6.1](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Server-Minecraft#tambah-pemain-java-baru-ke-daftar-putih) Tambah Pemain Java Baru ke Daftar Putih
-   - [6.2](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Server-Minecraft#tambah-pemain-bedrock-baru-ke-daftar-putih) Tambah Pemain Bedrock Baru ke Daftar Putih
-   - [6.3](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Server-Minecraft#ubah-grup-pemain-baru) Ubah Grup Pemain Baru
-   - [6.4](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Server-Minecraft#mulai-ulang-salah-satu-plug-in) Mulai Ulang Salah Satu Plug In
-   - [6.5](https://github.com/KevinTaswin17/mlnarch/wiki/Kiat-Server-Minecraft#daftar-perintah-yang-diperbolehkan) Daftar Perintah Yang Diperbolehkan
+- [Kiat Server Minecraft](https://github.com/KevinTaswin/mlnarch/wiki/Kiat-Server-Minecraft)
+   - [5.1](https://github.com/KevinTaswin/mlnarch/wiki/Kiat-Server-Minecraft#tambah-pemain-java-baru-ke-daftar-putih) Tambah Pemain Java Baru ke Daftar Putih
+   - [5.2](https://github.com/KevinTaswin/mlnarch/wiki/Kiat-Server-Minecraft#tambah-pemain-bedrock-baru-ke-daftar-putih) Tambah Pemain Bedrock Baru ke Daftar Putih
+   - [5.3](https://github.com/KevinTaswin/mlnarch/wiki/Kiat-Server-Minecraft#ubah-grup-pemain-baru) Ubah Grup Pemain Baru
+   - [5.4](https://github.com/KevinTaswin/mlnarch/wiki/Kiat-Server-Minecraft#mulai-ulang-salah-satu-plug-in) Mulai Ulang Salah Satu Plug In
+   - [5.5](https://github.com/KevinTaswin/mlnarch/wiki/Kiat-Server-Minecraft#daftar-perintah-yang-diperbolehkan) Daftar Perintah Yang Diperbolehkan
