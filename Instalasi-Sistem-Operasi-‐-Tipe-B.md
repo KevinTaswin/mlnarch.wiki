@@ -49,14 +49,14 @@ Sehingga partisi `/dev/sda3` akan diciutkan ke partisi `/dev/sda5` yang didedika
       <summary>Sebelum</summary>
 
       ```
-      37:  #ParallelDownloads = 5
+      37:     #ParallelDownloads = 5
       ```
     </details>
     <details open>
       <summary>Sesudah</summary>
 
       ```
-      37:  ParallelDownloads = 1
+      37:     ParallelDownloads = 1
       ```
     </details>
 8. Pastikan internet terhubung:
@@ -85,14 +85,14 @@ Sehingga partisi `/dev/sda3` akan diciutkan ke partisi `/dev/sda5` yang didedika
       <summary>Sebelum</summary>
 
       ```
-      33:  #PermitRootLogin prohibit-password
+      33:     #PermitRootLogin prohibit-password
       ```
     </details>
     <details open>
       <summary>Sesudah</summary>
 
       ```
-      33:  PermitRootLogin yes
+      33:     PermitRootLogin yes
       ```
     </details>
 13. Otomatis mulai OpenSSH saat penyalaan mesin:
@@ -115,14 +115,14 @@ Sehingga partisi `/dev/sda3` akan diciutkan ke partisi `/dev/sda5` yang didedika
       <summary>Sebelum</summary>
 
       ```
-      108:  #%wheel ALL=(ALL:ALL) ALL
+      108:    #%wheel ALL=(ALL:ALL) ALL
       ```
     </details>
     <details open>
       <summary>Sesudah</summary>
 
       ```
-      108:  %wheel ALL=(ALL:ALL) ALL
+      108:    %wheel ALL=(ALL:ALL) ALL
       ```
     </details>
 19. Instal pemuat boot berbasis EFI:
@@ -133,14 +133,14 @@ Sehingga partisi `/dev/sda3` akan diciutkan ke partisi `/dev/sda5` yang didedika
       <summary>Sebelum</summary>
 
       ```
-      4:  GRUB_TIMEOUT=5
+      4:      GRUB_TIMEOUT=5
       ```
     </details>
     <details open>
       <summary>Sesudah</summary>
 
       ```
-      4:  GRUB_TIMEOUT=0
+      4:      GRUB_TIMEOUT=0
       ```
     </details>
 21. Finalisasikan pembuatan GRUB:
@@ -151,14 +151,14 @@ Sehingga partisi `/dev/sda3` akan diciutkan ke partisi `/dev/sda5` yang didedika
       <summary>Sebelum</summary>
 
       ```
-      20:  Storage=auto
+      20:     Storage=auto
       ```
     </details>
     <details open>
       <summary>Sesudah</summary>
 
       ```
-      20:  Storage=none
+      20:     Storage=none
       ```
     </details>
 
@@ -198,14 +198,14 @@ Sehingga partisi `/dev/sda3` akan diciutkan ke partisi `/dev/sda5` yang didedika
       <summary>Sebelum</summary>
 
       ```
-      171:  #en_US.UTF-8 UTF-8
+      171:    #en_US.UTF-8 UTF-8
       ```
     </details>
     <details open>
       <summary>Sesudah</summary>
 
       ```
-      171:  en_US.UTF-8 UTF-8
+      171:    en_US.UTF-8 UTF-8
       ```
     </details>
 6. Terapkan perubahan bahasa sekarang juga:
