@@ -67,19 +67,19 @@ Sehingga partisi `/dev/sda3` akan diciutkan ke partisi `/dev/sda5` yang didedika
    - `pacstrap -i /mnt base`
 10. Instal paket penunjang:
 
-   - `pacstrap -i /mnt linux jre-openjdk-headless linux-headers grub sudo openssh nano tmux efibootmgr`
+    - `pacstrap -i /mnt linux jre-openjdk-headless linux-headers grub sudo openssh nano tmux efibootmgr`
 
-     > Kiat: Agar dapat benar-benar menginstal paket-paket di atas pada situasi penyiapan yang sesempit dan seoptimal ini; Maka jalankanlah perintah-perintah di bawah ini setiap kali berhasil menginstal satu paket:
-     > - `arch-chroot /mnt`
-     > - `pacman -Scc`
-     > - `y` kemudian `Enter`
-     > - `rm /var/log/pacman.log`
-     > - `history -c && history -w && exit`
+      > Kiat: Agar dapat benar-benar menginstal paket-paket di atas pada situasi penyiapan yang sesempit dan seoptimal ini; Maka jalankanlah perintah-perintah di bawah ini setiap kali berhasil menginstal satu paket:
+      > - `arch-chroot /mnt`
+      > - `pacman -Scc`
+      > - `y` kemudian `Enter`
+      > - `rm /var/log/pacman.log`
+      > - `history -c && history -w && exit`
 
-     > Kiat: Penyimpanan tersisa sejumlah 21,112 Byte (mungkin blocks; tidak tahu. Karena tidak menggunakan `df -B1`) per 3 Maret 2024 setelah paket diinstal satu per satu dengan hati-hati.
+      > Kiat: Penyimpanan tersisa sejumlah 21,112 Byte (mungkin blocks; tidak tahu. Karena tidak menggunakan `df -B1`) per 3 Maret 2024 setelah paket diinstal satu per satu dengan hati-hati.
 11. Beralih Terminal ke sistem yang baru diinstal:
 
-   - `arch-chroot /mnt`
+    - `arch-chroot /mnt`
 12. Izinkan akses root melalui OpenSSH dengan `nano /etc/ssh/sshd_config` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
@@ -97,19 +97,19 @@ Sehingga partisi `/dev/sda3` akan diciutkan ke partisi `/dev/sda5` yang didedika
     </details>
 13. Otomatis mulai OpenSSH saat penyalaan mesin:
 
-   - `systemctl enable sshd`
+    - `systemctl enable sshd`
 14. Kompilasikan kernel:
 
-   - `mkinitcpio -p linux`
+    - `mkinitcpio -p linux`
 15. Atur kata sandi pengguna root:
 
-   - `passwd`
+    - `passwd`
 16. Buat pengguna baru non root:
 
-   - `useradd -m -g users -G wheel kevintaswin`
+    - `useradd -m -g users -G wheel kevintaswin`
 17. Atur kata sandi untuk pengguna baru:
 
-   - `passwd kevintaswin`
+    - `passwd kevintaswin`
 18. Izinkan pengguna baru mengakses perintah istimewa dengan `EDITOR=nano visudo` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
@@ -127,7 +127,7 @@ Sehingga partisi `/dev/sda3` akan diciutkan ke partisi `/dev/sda5` yang didedika
     </details>
 19. Instal pemuat boot berbasis EFI:
 
-   - `grub-install --target=x86_64-efi --bootloader-id="Arch Linux" --recheck`
+    - `grub-install --target=x86_64-efi --bootloader-id="Arch Linux" --recheck`
 20. Instankan proses hitung mundur saat boot dengan `nano /etc/default/grub` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
@@ -145,7 +145,7 @@ Sehingga partisi `/dev/sda3` akan diciutkan ke partisi `/dev/sda5` yang didedika
     </details>
 21. Finalisasikan pembuatan GRUB:
 
-   - `grub-mkconfig -o /boot/grub/grub.cfg`
+    - `grub-mkconfig -o /boot/grub/grub.cfg`
 22. Nonaktifkan logging Journald dengan `nano /etc/systemd/journald.conf` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
@@ -163,15 +163,15 @@ Sehingga partisi `/dev/sda3` akan diciutkan ke partisi `/dev/sda5` yang didedika
     </details>
 
 23. Periksa pemakaian penyimpanan sistem setelah dikonfigurasi:
-   - `df -B1`
+    - `df -B1`
 
-     > Kiat: Terpakai sejumlah 7,057,408 Byte per 3 Maret 2024.
+      > Kiat: Terpakai sejumlah 7,057,408 Byte per 3 Maret 2024.
 
 24. Mulai ulang ke sistem operasi Arch Linux yang baru saja dikonfigurasi:
 
-   - `exit`
-   - `umount -a`
-   - `reboot`
+    - `exit`
+    - `umount -a`
+    - `reboot`
 ### Pascainstalasi
 1. Setel penyedia DNS dengan `nano /etc/resolv.conf` lalu konfigurasi sebagai berikut:
 
