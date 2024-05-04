@@ -58,25 +58,25 @@ Dengan instalasi sistem operasi tipe C ini, perangkat penyimpanan akan didedikas
     </details>
 10. Pastikan internet terhubung:
 
-   - `ping -c 3 google.com`
+    - `ping -c 3 google.com`
 11. Instal sistem seminimum mungkin:
 
-   - `pacstrap -i /mnt base`
+    - `pacstrap -i /mnt base`
 12. Instal paket penunjang:
 
-   - `pacstrap -i /mnt linux jre-openjdk-headless linux-headers grub sudo openssh nano tmux efibootmgr cpupower`
+    - `pacstrap -i /mnt linux jre-openjdk-headless linux-headers grub sudo openssh nano tmux efibootmgr cpupower`
 
-     > Kiat: Agar dapat benar-benar menginstal paket-paket di atas pada situasi penyiapan yang sesempit dan seoptimal ini; Maka jalankanlah perintah-perintah di bawah ini setiap kali berhasil menginstal satu paket:
-     > - `arch-chroot /mnt`
-     > - `pacman -Scc`
-     > - `y` kemudian `Enter`
-     > - `rm /var/log/pacman.log`
-     > - `history -c && history -w && exit`
+      > Kiat: Agar dapat benar-benar menginstal paket-paket di atas pada situasi penyiapan yang sesempit dan seoptimal ini; Maka jalankanlah perintah-perintah di bawah ini setiap kali berhasil menginstal satu paket:
+      > - `arch-chroot /mnt`
+      > - `pacman -Scc`
+      > - `y` kemudian `Enter`
+      > - `rm /var/log/pacman.log`
+      > - `history -c && history -w && exit`
 
-     > Kiat: Penyimpanan tersisa sejumlah 21,729,280 Byte per 2 April 2024 setelah paket diinstal satu per satu dengan hati-hati.
+      > Kiat: Penyimpanan tersisa sejumlah 21,729,280 Byte per 2 April 2024 setelah paket diinstal satu per satu dengan hati-hati.
 13. Beralih Terminal ke sistem yang baru diinstal:
 
-   - `arch-chroot /mnt`
+    - `arch-chroot /mnt`
 14. Izinkan akses root melalui OpenSSH dengan `nano /etc/ssh/sshd_config` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
@@ -94,7 +94,7 @@ Dengan instalasi sistem operasi tipe C ini, perangkat penyimpanan akan didedikas
     </details>
 15. Otomatis mulai OpenSSH saat penyalaan mesin:
 
-   - `systemctl enable sshd`
+    - `systemctl enable sshd`
 16. Atur konfigurasi frekuensi prosesor selalu maksimum setiap saat dengan `nano /etc/default/cpupower` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
@@ -116,19 +116,19 @@ Dengan instalasi sistem operasi tipe C ini, perangkat penyimpanan akan didedikas
     </details>
 17. Otomatis mulai cpupower saat penyalaan mesin:
 
-   - `systemctl enable cpupower`
+    - `systemctl enable cpupower`
 18. Kompilasikan kernel:
 
-   - `mkinitcpio -p linux`
+    - `mkinitcpio -p linux`
 19. Atur kata sandi pengguna root:
 
-   - `passwd`
+    - `passwd`
 20. Buat pengguna baru non root:
 
-   - `useradd -m -g users -G wheel kevintaswin`
+    - `useradd -m -g users -G wheel kevintaswin`
 21. Atur kata sandi untuk pengguna baru:
 
-   - `passwd kevintaswin`
+    - `passwd kevintaswin`
 22. Izinkan pengguna baru mengakses perintah istimewa dengan `EDITOR=nano visudo` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
@@ -146,7 +146,7 @@ Dengan instalasi sistem operasi tipe C ini, perangkat penyimpanan akan didedikas
     </details>
 23. Instal pemuat boot berbasis EFI:
 
-   - `grub-install --target=x86_64-efi --bootloader-id="Arch Linux" --recheck`
+    - `grub-install --target=x86_64-efi --bootloader-id="Arch Linux" --recheck`
 24. Instankan proses hitung mundur saat boot dengan `nano /etc/default/grub` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
@@ -164,7 +164,7 @@ Dengan instalasi sistem operasi tipe C ini, perangkat penyimpanan akan didedikas
     </details>
 25. Finalisasikan pembuatan GRUB:
 
-   - `grub-mkconfig -o /boot/grub/grub.cfg`
+    - `grub-mkconfig -o /boot/grub/grub.cfg`
 26. Nonaktifkan logging Journald dengan `nano /etc/systemd/journald.conf` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
@@ -182,24 +182,24 @@ Dengan instalasi sistem operasi tipe C ini, perangkat penyimpanan akan didedikas
     </details>
 
 27. Bersihkan berkas log pacman dan cegah pembuatan berkas-berkas log oleh lastlogin dan Journald:
-   - `rm /var/log/pacman.log`
-   - `rm /var/log/btmp && ln -s /dev/null /var/log/btmp`
-   - `rm /var/log/lastlog && ln -s /dev/null /var/log/lastlog`
-   - `ln -s /dev/null /var/log/utmp`
-   - `rm /var/log/wtmp && ln -s /dev/null /var/log/wtmp`
+    - `rm /var/log/pacman.log`
+    - `rm /var/log/btmp && ln -s /dev/null /var/log/btmp`
+    - `rm /var/log/lastlog && ln -s /dev/null /var/log/lastlog`
+    - `ln -s /dev/null /var/log/utmp`
+    - `rm /var/log/wtmp && ln -s /dev/null /var/log/wtmp`
 
-     > Rujukan: https://serverfault.com/a/1123625
+      > Rujukan: https://serverfault.com/a/1123625
 
 28. Bersihkan histori perintah dan periksa pemakaian penyimpanan sistem setelah dikonfigurasi:
-   - `history -c && history -w && df -B1`
+    - `history -c && history -w && df -B1`
 
-     > Kiat: Penyimpanan tersisa sejumlah 7,081,984 Byte per 2 April 2024.
+      > Kiat: Penyimpanan tersisa sejumlah 7,081,984 Byte per 2 April 2024.
 
 29. Mulai ulang ke sistem operasi Arch Linux yang baru saja dikonfigurasi:
 
-   - `exit`
-   - `umount -a`
-   - `reboot`
+    - `exit`
+    - `umount -a`
+    - `reboot`
 ### Pascainstalasi
 1. Setel penyedia DNS dengan `nano /etc/resolv.conf` lalu konfigurasi sebagai berikut:
 
