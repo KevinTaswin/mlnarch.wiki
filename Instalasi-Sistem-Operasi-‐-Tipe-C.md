@@ -1,5 +1,5 @@
 ### Deskripsi
-Dengan instalasi sistem operasi tipe C ini, perangkat penyimpanan akan sepenuhnya didedikasikan untuk instalasi sistem operasi Server Minecraft. Dengan struktur partisi sebagai berikut:
+Dengan instalasi sistem operasi tipe C ini, perangkat penyimpanan akan didedikasikan untuk instalasi sistem operasi Server Minecraft. Dengan struktur partisi sebagai berikut:
 - `/dev/sda1` merupakan partisi EFI.
 - `/dev/sda2` merupakan partisi root untuk Server Minecraft.
 - `/dev/sda3` merupakan partisi swap untuk Server Minecraft.
@@ -7,7 +7,7 @@ Dengan instalasi sistem operasi tipe C ini, perangkat penyimpanan akan sepenuhny
 ### Prasyarat
 - Unduh [ISO Arch Linux](https://archlinux.org/download/).
 ### Instalasi
-1. Mulai ulang perangkat ke ISO Arch Linux. Tunggu sampai sepenuhnya masuk ke Terminal.
+1. Mulai ulang perangkat ke ISO Arch Linux. Tunggu sampai masuk ke Terminal.
 2. Dapatkan daftar perangkat penyimpanan terhubung:
 
    - `lsblk`
@@ -165,7 +165,7 @@ Dengan instalasi sistem operasi tipe C ini, perangkat penyimpanan akan sepenuhny
 25. Finalisasikan pembuatan GRUB:
 
    - `grub-mkconfig -o /boot/grub/grub.cfg`
-26. Nonaktifkan sepenuhnya logging Journald dengan `nano /etc/systemd/journald.conf` lalu konfigurasi sebagai berikut:
+26. Nonaktifkan logging Journald dengan `nano /etc/systemd/journald.conf` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
 
