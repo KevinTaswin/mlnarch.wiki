@@ -1,5 +1,5 @@
 ### Selamat Datang!
-Boleh saja jikakalau mau diikuti.
+Boleh saja jika mau diikuti.
 ### Informasi Lebih Lanjut
 Lihat sebelah kanan laman ini.
 ### Mengkomitkan Perubahan Cabang Repositori
@@ -17,7 +17,7 @@ Lihat sebelah kanan laman ini.
    - `world world_nether world_the_end`
 
 
-3. Pindahkan beberapa direktori ke luar direktori Workspace demi mempercepat proses Commit:
+3. Pindahkan beberapa direktori ke luar direktori Workspace demi mempercepat proses Komit:
 
    - `mv world/ /tmp/`
    - `mv world_nether/ /tmp/`
