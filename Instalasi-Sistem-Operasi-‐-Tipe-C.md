@@ -46,14 +46,14 @@ Dengan instalasi sistem operasi tipe C ini, perangkat penyimpanan akan didedikas
       <summary>Sebelum</summary>
 
       ```
-      37:  #ParallelDownloads = 5
+      37:     #ParallelDownloads = 5
       ```
     </details>
     <details open>
       <summary>Sesudah</summary>
 
       ```
-      37:  ParallelDownloads = 1
+      37:     ParallelDownloads = 1
       ```
     </details>
 10. Pastikan internet terhubung:
@@ -82,14 +82,14 @@ Dengan instalasi sistem operasi tipe C ini, perangkat penyimpanan akan didedikas
       <summary>Sebelum</summary>
 
       ```
-      33:  #PermitRootLogin prohibit-password
+      33:     #PermitRootLogin prohibit-password
       ```
     </details>
     <details open>
       <summary>Sesudah</summary>
 
       ```
-      33:  PermitRootLogin yes
+      33:     PermitRootLogin yes
       ```
     </details>
 15. Otomatis mulai OpenSSH saat penyalaan mesin:
@@ -134,14 +134,14 @@ Dengan instalasi sistem operasi tipe C ini, perangkat penyimpanan akan didedikas
       <summary>Sebelum</summary>
 
       ```
-      108:  #%wheel ALL=(ALL:ALL) ALL
+      108:    #%wheel ALL=(ALL:ALL) ALL
       ```
     </details>
     <details open>
       <summary>Sesudah</summary>
 
       ```
-      108:  %wheel ALL=(ALL:ALL) ALL
+      108:    %wheel ALL=(ALL:ALL) ALL
       ```
     </details>
 23. Instal pemuat boot berbasis EFI:
@@ -152,14 +152,14 @@ Dengan instalasi sistem operasi tipe C ini, perangkat penyimpanan akan didedikas
       <summary>Sebelum</summary>
 
       ```
-      4:  GRUB_TIMEOUT=5
+      4:      GRUB_TIMEOUT=5
       ```
     </details>
     <details open>
       <summary>Sesudah</summary>
 
       ```
-      4:  GRUB_TIMEOUT=0
+      4:      GRUB_TIMEOUT=0
       ```
     </details>
 25. Finalisasikan pembuatan GRUB:
@@ -170,14 +170,14 @@ Dengan instalasi sistem operasi tipe C ini, perangkat penyimpanan akan didedikas
       <summary>Sebelum</summary>
 
       ```
-      20:  Storage=auto
+      20:     Storage=auto
       ```
     </details>
     <details open>
       <summary>Sesudah</summary>
 
       ```
-      20:  Storage=none
+      20:     Storage=none
       ```
     </details>
 
@@ -226,14 +226,14 @@ Dengan instalasi sistem operasi tipe C ini, perangkat penyimpanan akan didedikas
       <summary>Sebelum</summary>
 
       ```
-      171:  #en_US.UTF-8 UTF-8
+      171:    #en_US.UTF-8 UTF-8
       ```
     </details>
     <details open>
       <summary>Sesudah</summary>
 
       ```
-      171:  en_US.UTF-8 UTF-8
+      171:    en_US.UTF-8 UTF-8
       ```
     </details>
 6. Terapkan perubahan bahasa sekarang juga:
