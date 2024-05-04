@@ -1,4 +1,4 @@
-### papermc/server.properties
+### server.properties
 <details>
    <summary>Sebelum</summary>
 
@@ -30,7 +30,7 @@
 ```
 </details>
 
-### papermc/whitelist.json
+### whitelist.json
 <details>
    <summary>Sebelum</summary>
 
