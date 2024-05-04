@@ -37,9 +37,22 @@
 4. Memulai Server PaperMC:
 
     - `java -Xmx2881M -Xms2881M -Dpaper.playerconnection.keepalive=31556952 -jar paper-1.XX.X-XXX.jar nogui`
-5. Setujui Perjanjian Lisensi Pengguna Akhir:
+5. Setujui Perjanjian Lisensi Pengguna Akhir dengan `nano eula.txt` lalu konfigurasi sebagai berikut:
+   <details>
+      <summary>Sebelum</summary>
+   
+   ```yml
+   3:      eula=false
+   ```
+   </details>
+   <details open>
+   <summary>Sesudah</summary>
+   
+   ```yml
+   3:      eula=true
+   ```
+   </details>
 
-    - `nano eula.txt`
 6. Dorong 20 Plug In ke Server:
 
     - `scp "C:\Users\KevinTaswin\Downloads\PlugIn\*" kevintaswin@192.168.1.253:/home/kevintaswin/papermc/plugins`
