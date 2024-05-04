@@ -1620,14 +1620,14 @@ groups:
    <summary>Sebelum</summary>
 
 ```yml
-1:     update-check: true
+1:      update-check: true
 ```
 </details>
 <details open>
 <summary>Sesudah</summary>
 
 ```yml
-1:     update-check: false
+1:      update-check: false
 ```
 </details>
 
@@ -1636,13 +1636,13 @@ groups:
    <summary>Sebelum</summary>
 
 ```yml
-8:     silent: false
+8:      silent: false
 ```
 </details>
 <details open>
 <summary>Sesudah</summary>
 
 ```yml
-8:     silent: true
+8:      silent: true
 ```
 </details>
