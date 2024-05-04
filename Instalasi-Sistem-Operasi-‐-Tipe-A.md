@@ -21,7 +21,7 @@ Sehingga partisi `/dev/sda3` akan diciutkan ke partisi `/dev/sda5` yang didedika
    - `wpeutil reboot`
 4. Tunggu sampai Windows memuat dan mengenali semua perubahan yang terjadi.
 ### Instalasi
-1. Mulai ulang perangkat ke ISO Arch Linux. Tunggu sampai sepenuhnya masuk ke Terminal.
+1. Mulai ulang perangkat ke ISO Arch Linux. Tunggu sampai masuk ke Terminal.
 2. Dapatkan daftar perangkat penyimpanan terhubung:
 
    - `lsblk`
@@ -171,7 +171,7 @@ Sehingga partisi `/dev/sda3` akan diciutkan ke partisi `/dev/sda5` yang didedika
 23. Finalisasikan pembuatan GRUB:
 
    - `grub-mkconfig -o /boot/grub/grub.cfg`
-24. Nonaktifkan sepenuhnya logging Journald dengan `nano /etc/systemd/journald.conf` lalu konfigurasi sebagai berikut:
+24. Nonaktifkan logging Journald dengan `nano /etc/systemd/journald.conf` lalu konfigurasi sebagai berikut:
     <details>
       <summary>Sebelum</summary>
 
