@@ -2,18 +2,18 @@
 Mengingat pemain Java terkait setidaknya sudah mencoba bergabung satu kali dan mendapatkan pesan "You are not whitelisted on this server!"
 - `whitelist add KevinTaswin`
 
-   > Ubah KevinTaswin menjadi nama pemain Java yang ingin ditambahkan.
+   > Kiat: Ubah KevinTaswin menjadi nama pemain Java yang ingin ditambahkan.
 ### Tambah Pemain Bedrock Baru ke Daftar Putih
 Mengingat pemain Bedrock terkait setidaknya sudah mencoba bergabung satu kali dan mendapatkan pesan "You are not whitelisted on this server!"
 - Langkah pertama. Proses ini diakibatkan oleh konversi informasi pemain Bedrock (XUID) terkait menjadi informasi pemain Java (UUID).
 
    - `whitelist add KevinTaswin`
 
-      > Ubah **KevinTaswin** menjadi nama pemain (hasil konversi Bedrock ke Java) yang ingin ditambahkan.
+      > Kiat: Ubah **KevinTaswin** menjadi nama pemain (hasil konversi Bedrock ke Java) yang ingin ditambahkan.
 - Langkah kedua. Menambahkan nama pemain Bedrock supaya diperbolehkan bergabung.
    - `whitelist add .KevinTaswin`
 
-      > Ubah **.KevinTaswin** menjadi nama pemain Bedrock yang ingin ditambahkan.
+      > Kiat: Ubah **.KevinTaswin** menjadi nama pemain Bedrock yang ingin ditambahkan.
 - Langkah ketiga. Sunting UUID yang otomatis salah dibuat.
 
    - `nano whitelist.json`
@@ -25,7 +25,7 @@ Mengingat pemain Bedrock terkait setidaknya sudah mencoba bergabung satu kali da
      }
       ```
 
-      > Ubah **XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX** menjadi UUID yang dioutputkan Geyser pada Konsol Server.
+      > Kiat: Ubah **XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX** menjadi UUID yang dioutputkan Geyser pada Konsol Server.
 ### Ubah Grup Pemain Baru
 Mengingat pemain baru yang akan diubah grupnya dari **default** ke **member** bukanlah peretas atau pembuat onar.
 - Pada Konsol Server ketikkan:
